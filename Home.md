@@ -11,6 +11,7 @@ Website voor een house feest waar je verschillende feesten op hebt waar je uit k
 ##Job stories:
 
 ###Eigenaar:
+
 Als eigenaar wil ik feesten kunnen toevoegen zodat gebruikers kunnen zien wat we aan te bieden hebben.
 
 Als eigenaar wil ik kaartjes kunnen verkopen zodat mensen die kunnen kopen.
@@ -22,6 +23,7 @@ Als eigenaar, wil ik feesten kunnen aanpassen of verwijderen, zodat de informati
 Als eigenaar, wil ik afbeeldingen en video’s kunnen toevoegen aan feesten, zodat de sfeer duidelijk overkomt.
 
 ###Gebruiker:
+
 Als gebruiker, wil ik een overzicht zien van alle house feesten, zodat ik snel kan ontdekken wat er te doen is.
 
 Als gebruiker, wil ik kunnen filteren op datum, locatie, prijs en muziekstijl, zodat ik makkelijker een feest vind dat bij mij past.
