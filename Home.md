@@ -1,8 +1,8 @@
 ## Ideeën:
 
-•	Website voor een house feest waar je verschillende feesten op hebt waar je uit kan kiezen. 
-•	Een promoter website waar je kan inloggen en door middel van reposten  kan je dan kortingen / gastenlijsten krijgen.
-•	Website waardoor je kan zien waar mensen zitten te pilsen.
+* Website voor een house feest waar je verschillende feesten op hebt waar je uit kan kiezen. 
+* Een promoter website waar je kan inloggen en door middel van reposten  kan je dan kortingen / gastenlijsten krijgen.
+* Website waardoor je kan zien waar mensen zitten te pilsen.
 
 ## Gekozen idee:
 Website voor een house feest waar je verschillende feesten op hebt waar je uit kan kiezen. 
