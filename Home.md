@@ -1,16 +1,16 @@
-Ideeën:
+##Ideeën:
 
 •	Website voor een house feest waar je verschillende feesten op hebt waar je uit kan kiezen. 
 •	Een promoter website waar je kan inloggen en door middel van reposten  kan je dan kortingen / gastenlijsten krijgen.
 •	Website waardoor je kan zien waar mensen zitten te pilsen.
 
-Gekozen idee:
+##Gekozen idee:
 Website voor een house feest waar je verschillende feesten op hebt waar je uit kan kiezen. 
 
 
-Job stories:
+##Job stories:
 
-Eigenaar:
+###Eigenaar:
 Als eigenaar wil ik feesten kunnen toevoegen zodat gebruikers kunnen zien wat we aan te bieden hebben.
 
 Als eigenaar wil ik kaartjes kunnen verkopen zodat mensen die kunnen kopen.
@@ -21,7 +21,7 @@ Als eigenaar, wil ik feesten kunnen aanpassen of verwijderen, zodat de informati
 
 Als eigenaar, wil ik afbeeldingen en video’s kunnen toevoegen aan feesten, zodat de sfeer duidelijk overkomt.
 
-Gebruiker:
+###Gebruiker:
 Als gebruiker, wil ik een overzicht zien van alle house feesten, zodat ik snel kan ontdekken wat er te doen is.
 
 Als gebruiker, wil ik kunnen filteren op datum, locatie, prijs en muziekstijl, zodat ik makkelijker een feest vind dat bij mij past.
@@ -36,8 +36,8 @@ Als gebruiker, wil ik kunnen zien of een feest bijna is uitverkocht, zodat ik sn
 
 
 
-Visueel communiceren:
+##Visueel communiceren:
 
-Stijlgids:
+##Stijlgids:
 
-interactie ontwerp:
+##interactie ontwerp:
