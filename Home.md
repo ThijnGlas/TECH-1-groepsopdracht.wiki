@@ -100,25 +100,25 @@ Als gebruiker, wil ik kunnen zien of een feest bijna is uitverkocht, zodat ik sn
 <img width="842" height="595" alt="stijlblad" src="https://github.com/user-attachments/assets/3b48e44a-1ae0-41d3-aad0-48136cbb7e6c" />
 
 ## URL structuur
-/events
-/events/:eventId
-/events/:eventId/matches
-/events/:eventId/bezoekers
+- /events
+- /events/:eventId
+- /events/:eventId/matches
+- /events/:eventId/bezoekers
 
-/about
-/contact
-/login
-/register
+- /about
+- /contact
+- /login
+- /register
 
-/profile/:gebruikersnaam
-/profile/:gebruikersnaam/edit
-/profile/:gebruikersnaam/events
-/profile/:gebruikersnaam/matches
+- /profile/:gebruikersnaam
+- /profile/:gebruikersnaam/edit
+- /profile/:gebruikersnaam/events
+- /profile/:gebruikersnaam/matches
 
-/matches
-/matches/:matchId
+- /matches
+- /matches/:matchId
 
-/matches/:matchId/chat
+- /matches/:matchId/chat
 
 
 ## interactie ontwerp:
