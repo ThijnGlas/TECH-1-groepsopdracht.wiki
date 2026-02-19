@@ -99,6 +99,27 @@ Als gebruiker, wil ik kunnen zien of een feest bijna is uitverkocht, zodat ik sn
 ## Stijlgids:
 <img width="842" height="595" alt="stijlblad" src="https://github.com/user-attachments/assets/3b48e44a-1ae0-41d3-aad0-48136cbb7e6c" />
 
+## URL structuur
+/events
+/events/:eventId
+/events/:eventId/matches
+/events/:eventId/bezoekers
+
+/about
+/contact
+/login
+/register
+
+/profile/:gebruikersnaam
+/profile/:gebruikersnaam/edit
+/profile/:gebruikersnaam/events
+/profile/:gebruikersnaam/matches
+
+/matches
+/matches/:matchId
+
+/matches/:matchId/chat
+
 
 ## interactie ontwerp:
 ![Wireframes TECH1-01](https://github.com/user-attachments/assets/ec749851-dc45-4c49-b631-0d7af82c1fdc)
