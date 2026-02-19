@@ -15,10 +15,6 @@ Is een website/app waar House feestgangers die graag hun evenementen overzichtel
 
 
 
-
-
-
-
 ## Gebruikers belangen: 
 
 We hebben 2 verschillende gebruikers bij onze website. Namenlijk de House feestgangers en de Eigenaren/Organisatoren. We willen voor de Eigenaren/Organisatoren een inlog systeem maken & voor de House Feestgangers niet. Hierom hebben we de gebruikers belangen verdeeld over de 2 verschillende groepen
