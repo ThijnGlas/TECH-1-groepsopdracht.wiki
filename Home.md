@@ -94,6 +94,7 @@ Als gebruiker, wil ik kunnen zien of een feest bijna is uitverkocht, zodat ik sn
 ## Requirement list
 
 
+
 ## Visueel communiceren:
 
 ## Stijlgids:
