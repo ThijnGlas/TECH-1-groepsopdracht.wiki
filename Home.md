@@ -28,6 +28,7 @@ Onze gebruiker de House feestganger heeft natuurlijk een aantal gebruikers belan
 We hebben de gebruikersbelangen verdeeld over meerdere onderwerpen en daaronder de eisen van de gebruiker toegevoegd.
 
 **Gebruiksgemak**
+
 De website moet overzichtelijk en eenvoudig te begrijpen zijn.
 Feesten moeten snel vindbaar zijn.
 Filters moeten duidelijk en logisch werken.
@@ -37,6 +38,7 @@ Waarom is dit belangrijk?
 Feestgangers willen snel een keuze maken en niet lang zoeken.
 
 **Overzicht**
+
 Duidelijke informatie over:
 * Datum
 * Locatie
@@ -54,11 +56,13 @@ Gebruikers willen zekerheid voordat ze geld uitgeven aan ons event.
 Ook hier hebben we de gebruikersbelangen verdeeld over meerdere onderwerpen en daaronder de eisen van de gebruiker toegevoegd.
 
 **Eenvoudig beheer**
+
 Feesten makkelijk kunnen toevoegen.
 Feesten kunnen aanpassen of verwijderen.
 Media kunnen uploaden.
 
 **Inzicht**
+
 Zien hoeveel tickets verkocht zijn.
 Kunnen zien welke feesten populair zijn.
 
