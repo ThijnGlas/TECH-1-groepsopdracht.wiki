@@ -92,8 +92,7 @@ Als gebruiker, wil ik tickets kunnen kopen via de website, zodat ik verzekerd be
 Als gebruiker, wil ik kunnen zien of een feest bijna is uitverkocht, zodat ik sneller beslis om een ticket te kopen
 
 ## Requirement list
-
-
+<img width="1163" height="710" alt="Scherm­afbeelding 2026-02-19 om 11 55 40" src="https://github.com/user-attachments/assets/c3e5dd24-e386-42db-b01c-bf195baabf43" />
 
 ## Visueel communiceren:
 
@@ -104,3 +103,4 @@ Als gebruiker, wil ik kunnen zien of een feest bijna is uitverkocht, zodat ik sn
 ## interactie ontwerp:
 ![Wireframes TECH1-01](https://github.com/user-attachments/assets/ec749851-dc45-4c49-b631-0d7af82c1fdc)
 ![Wireframes TECH1-02](https://github.com/user-attachments/assets/589cfbbb-9cd2-41f9-8675-16b57b8b6729)
+
