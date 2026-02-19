@@ -7,6 +7,15 @@
 ## Gekozen idee:
 Website voor een house feest waar je verschillende feesten op hebt waar je uit kan kiezen. 
 
+## Uitgewerkte idee: 
+Is een website waar House feestgangers die graag nieuwe mensen willen ontmoeten bij evenementen waar ze heel graag willen gaan. 
+- Via de website kan de gebruiker zijn datum opgeven van wanneer hij/zij naar een house evenement wilt gaan. 
+
+
+
+## Gebruikers belangen: 
+
+
 
 ## Job stories:
 
