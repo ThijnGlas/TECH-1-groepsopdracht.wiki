@@ -81,11 +81,11 @@ Als eigenaar, wil ik afbeeldingen en video’s kunnen toevoegen aan feesten, zod
 
 Als gebruiker, wil ik een overzicht zien van alle house feesten, zodat ik snel kan ontdekken wat er te doen is.
 
-Als gebruiker, wil ik kunnen filteren op datum, locatie, prijs en muziekstijl, zodat ik makkelijker een feest vind dat bij mij past.
+Als gebruiker, wil ik kunnen filteren op datum, locatie, prijs en muziekstijl, zodat ik makkelijker een feest vind dat bij mijn voorkeuren past.
 
 Als gebruiker wil ik kunnen zien wat ik moet verwachten van de feesten zodat ik kan kiezen of ik dit leuk vind.
 
-Als gebruiker, wil ik details zien zoals line-up, sfeer, genre en leeftijdsgrens, zodat ik weet wat ik kan verwachten.
+Als gebruiker, wil ik details zien zoals line-ups en sfeer, zodat ik weet wat ik kan verwachten.
 
 Als gebruiker, wil ik tickets kunnen kopen via de website, zodat ik verzekerd ben van toegang.
 
