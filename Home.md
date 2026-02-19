@@ -21,6 +21,46 @@ Is een website/app waar House feestgangers die graag hun evenementen overzichtel
 
 ## Gebruikers belangen: 
 
+We hebben 2 verschillende gebruikers bij onze website. Namenlijk de House feestgangers en de Eigenaren/Organisatoren. We willen voor de Eigenaren/Organisatoren een inlog systeem maken & voor de House Feestgangers niet. Hierom hebben we de gebruikers belangen verdeeld over de 2 verschillende groepen
+
+### 1. House feestganger
+Onze gebruiker de House feestganger heeft natuurlijk een aantal gebruikers belangen ook wel gebruikerseisen.
+We hebben de gebruikersbelangen verdeeld over meerdere onderwerpen en daaronder de eisen van de gebruiker toegevoegd.
+
+**Gebruiksgemak**
+De website moet overzichtelijk en eenvoudig te begrijpen zijn.
+Feesten moeten snel vindbaar zijn.
+Filters moeten duidelijk en logisch werken.
+Tickets kopen moet in weinig stappen kunnen.
+
+Waarom is dit belangrijk?
+Feestgangers willen snel een keuze maken en niet lang zoeken.
+
+**Overzicht**
+Duidelijke informatie over:
+* Datum
+* Locatie
+* Line-up
+* Genre
+* Prijs
+* Leeftijdsgrens
+* Zien hoeveel tickets nog beschikbaar zijn.
+* Weten wat voor soort sfeer het feest heeft.
+
+Waarom is dit belangrijk?
+Gebruikers willen zekerheid voordat ze geld uitgeven aan ons event.
+
+### 2. Eigenaren/Organisatoren
+Ook hier hebben we de gebruikersbelangen verdeeld over meerdere onderwerpen en daaronder de eisen van de gebruiker toegevoegd.
+
+**Eenvoudig beheer**
+Feesten makkelijk kunnen toevoegen.
+Feesten kunnen aanpassen of verwijderen.
+Media kunnen uploaden.
+
+**Inzicht**
+Zien hoeveel tickets verkocht zijn.
+Kunnen zien welke feesten populair zijn.
 
 
 ## Job stories:
