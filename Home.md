@@ -8,8 +8,14 @@
 Website voor een house feest waar je verschillende feesten op hebt waar je uit kan kiezen. 
 
 ## Uitgewerkte idee: 
-Is een website waar House feestgangers die graag nieuwe mensen willen ontmoeten bij evenementen waar ze heel graag willen gaan. 
-- Via de website kan de gebruiker zijn datum opgeven van wanneer hij/zij naar een house evenement wilt gaan. 
+Is een website/app waar House feestgangers die graag hun evenementen overzichtelijk kunnen inplannen waar ze heel graag willen gaan. 
+- Voordat de gebruiker kunnen zoeken/filteren moet hij/zij eerst hun eigen gebruikers profiel aanmaken. Leeftijd, gender en foto's. 
+- Bij de filter functie krijg je de vraag wanneer je wilt gaan, waar je wilt gaan, binnen of buiten locatie, beschikbare tickets.
+- Het algemene doel van deze app/website is dat de feestgangers makkelijk en overzichtelijk hun feestjes kunnen inplannen. 
+
+
+
+
 
 
 
