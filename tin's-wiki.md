@@ -10,7 +10,7 @@ Toen we dit besloten hadden, bespraken we hoe we de website gaan bouwen. We kwam
 Toen alles duidelijk werd besproken gingen we beginnen met het ontwerpen van de website via Figma. 
 Het eerste ontwerp werd uiteindelijk dit:
 
-### Figma Ontwerpen
+### Conceptualiseren en verbeelden
 
 | ![Afbeelding 1](https://github.com/user-attachments/assets/f03ae08c-e52b-4f5d-9240-b47aa7204d6d) | ![Afbeelding 2](https://github.com/user-attachments/assets/e0f2290b-5a2d-43cf-b33e-8625dbdcec31) | ![Afbeelding 3](https://github.com/user-attachments/assets/0702a8b1-4f28-4ca3-aa70-8e9e31b5b8c3) |
 |---|---|---|
