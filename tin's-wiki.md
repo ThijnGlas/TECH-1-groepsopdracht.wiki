@@ -18,3 +18,19 @@ Het eerste ontwerp werd uiteindelijk dit:
 | ![Afbeelding 7](https://github.com/user-attachments/assets/dde673be-35e6-49c4-816f-2f3d08d2e2b7) | ![Afbeelding 8](https://github.com/user-attachments/assets/e1175d3d-9c53-4745-a335-e48f78b7a4b4) | ![Afbeelding 9](https://github.com/user-attachments/assets/0a7eff8e-599b-4b53-a7e8-6) |
 | ![Afbeelding 10](https://github.com/user-attachments/assets/0c20a716-49ce-4319-b624-4b730a5e2c54) | ![Afbeelding 11](https://github.com/user-attachments/assets/a472a02d-3550-4f7b-b2e8-792e54738180) | ![Afbeelding 12](https://github.com/user-attachments/assets/c36543b2-2071-4728-a6dc-f69860bb4138) |
 | ![Afbeelding 13](https://github.com/user-attachments/assets/06e25d7e-6b37-4d2d-ab55-8e1491ba98aa) |  |  |
+
+
+## Week 2 
+### Het coderen van de pagina's
+In deze week waren we al klaar met het ontwerpen van de schermen. We gingen uiteindelijk verdelen wie wat zou gaan doen. En hadden ook afgesproken om elke dag te gaan pushen. Ik kreeg voor de eerste week de taak om de FAQ en Houserules pagina te maken met html,css en js. Het proces ging lekker soepel en ik liep niet echt tegen problemen aan sinds ik al in de voorgaande blokken al met deze talen heb gewerkt.
+
+Na het afronden van die 2 pagina's maakte ik gelijk de detail evenement pagina. Het proces daarvan was erg simpel, maar ik merkte zelf wel dat er een lack of communication is. Ik was al bezig en had mijn naam boven de figma bord staan dat ik die pagina zou maken, maar Ruben heeft in de tussen tijd ook die pagina lopen te maken. Het was wel frustrerend aan mijn kant, omdat ik wel gewoon mijn tijd erin stak en uiteindelijk een ander persoon het heeft gedaan.
+Om dit te voorkomen bij een volgend team project laat ik mijn teamgenoten duidelijk weten welke pagina's ik ga coderen. 
+
+### Samenwerken via git 
+TIjdens de les leerde we hoe we via git samen in een team kunnen werken en op aparte branches onze eigen code schrijven en dan pushen naar de main. Mijn persoonlijke ervaring hiermee was erg frustrerend, want het komt ook doordat we later in de proces mongoDB gebruiken en moesten er natuurlijk code's in de server.js aangepast worden. Deze problemen zouden niet opgelost kunnen worden zonder gebruik van chatgpt, wat ik zelf wel jammer vindt natuurlijk. Daarnaast hield niet iedereen aan de regel om elke dag te pushen dus kon ik hierdoor mijn progressie niet pijlen met de andere van wat ze hadden gemaakt. 
+
+
+## Week 3 
+### Omzet fase
+Tijdens de derde week waren we grotendeels al klaar met alle pagina's het html,css en js gedeelte coderen. Mijn teamgenoot Thijn had een mongoDB orginisatie aangemaakt en alv gelinkt met ons project. We begonnen op dit moment meer de CMS gedeelte te coderen wat veel data vroeg. Sinds alles nog in basis html zat moesten we dat natuurlijk even weer aanpassen naar ".ejs" bestanden zodat we partials ook kunnen gebruiken. Hierdoor hoeven we niet constant dubbele code's te schrijven en kunnen we het gemakkelijk met 1 line of code de navigatie balk erin zetten. 
