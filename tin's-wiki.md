@@ -34,3 +34,5 @@ TIjdens de les leerde we hoe we via git samen in een team kunnen werken en op ap
 ## Week 3 
 ### Omzet fase
 Tijdens de derde week waren we grotendeels al klaar met alle pagina's het html,css en js gedeelte coderen. Mijn teamgenoot Thijn had een mongoDB orginisatie aangemaakt en alv gelinkt met ons project. We begonnen op dit moment meer de CMS gedeelte te coderen wat veel data vroeg. Sinds alles nog in basis html zat moesten we dat natuurlijk even weer aanpassen naar ".ejs" bestanden zodat we partials ook kunnen gebruiken. Hierdoor hoeven we niet constant dubbele code's te schrijven en kunnen we het gemakkelijk met 1 line of code de navigatie balk erin zetten. 
+
+### Mijn Back-end gedeelte 
