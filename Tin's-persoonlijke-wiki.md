@@ -35,4 +35,11 @@ TIjdens de les leerde we hoe we via git samen in een team kunnen werken en op ap
 ### Omzet fase
 Tijdens de derde week waren we grotendeels al klaar met alle pagina's het html,css en js gedeelte coderen. Mijn teamgenoot Thijn had een mongoDB orginisatie aangemaakt en alv gelinkt met ons project. We begonnen op dit moment meer de CMS gedeelte te coderen wat veel data vroeg. Sinds alles nog in basis html zat moesten we dat natuurlijk even weer aanpassen naar ".ejs" bestanden zodat we partials ook kunnen gebruiken. Hierdoor hoeven we niet constant dubbele code's te schrijven en kunnen we het gemakkelijk met 1 line of code de navigatie balk erin zetten. 
 
+### MongoDB issues
+Toen de mongoDB was aangemaakt was het al verbonden met de server.js bestanden etc. Na dat ik alle nieuwe bestanden had gepulled, merkte ik dat ik niet "npm start" kon uitvoeren in de terminal. Na het bekijken van de probleem samen met ivo bleek het misschien te zijn dat ik op een andere ip adres zou zitten en dat nog niet heb toegevoegd aan de orginisatie. We besloten daarnaast als oplossing een open ip adres te gebruiken dus de 0.0.0.0 zodat iedereen toegang kan krijgen. Na dat doen bleek het nogsteeds niet te werken. Na een lange observatie en chatgpt prompts bleek de oplossing heel simpel te zijn.
+
+Ik was blijkbaar in mijn eigen orginisatie en niet die van Thijn, na het wisselen en mijn ip adres hebben toegevoegd werkte alles helemaal top. 
+
+
+
 ### Mijn Back-end gedeelte 
