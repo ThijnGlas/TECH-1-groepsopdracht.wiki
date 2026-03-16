@@ -42,4 +42,9 @@ Ik was blijkbaar in mijn eigen orginisatie en niet die van Thijn, na het wissele
 
 
 
-### Mijn Back-end gedeelte 
+## Week 4 
+### Database events pagina
+Mijn taak was dus om de cms/events pagina werkend te maken met mongoDB. Dat wilt dus basically zeggen dat ik via de createEvents functie data invoer zoals, locatie, datum, en naam. Deze gegevens worden dan opgestuurd naar MongoDB en word dan ook meteen te zien op de cms/events pagina. Hieraan werken vond ik best moeilijk maar interessant. Het motiveerde me eigenlijk alleen meer om het werkend te maken. Ik zou zelf dit eigenlijk willen toepassen op persoonlijke projecten hiermee blijven oefenen sinds ik denk dat ik hier oprecht later iets aan heb. 
+<br> <img src="https://github.com/user-attachments/assets/d0509295-94e6-4def-87dd-44fa8ebdb092" width="500">
+
+
