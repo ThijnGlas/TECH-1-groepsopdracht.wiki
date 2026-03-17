@@ -30,6 +30,9 @@ Om dit te voorkomen bij een volgend team project laat ik mijn teamgenoten duidel
 ### Samenwerken via git 👥
 TIjdens de les leerde we hoe we via git samen in een team kunnen werken en op aparte branches onze eigen code schrijven en dan pushen naar de main. Mijn persoonlijke ervaring hiermee was erg frustrerend, want het komt ook doordat we later in de proces mongoDB gebruiken en moesten er natuurlijk code's in de server.js aangepast worden. Deze problemen zouden niet opgelost kunnen worden zonder gebruik van chatgpt, wat ik zelf wel jammer vindt natuurlijk. Daarnaast hield niet iedereen aan de regel om elke dag te pushen dus kon ik hierdoor mijn progressie niet pijlen met de andere van wat ze hadden gemaakt. 
 
+### Evaluatie 🗒️
+Feedback en tegenslagen:
+- 
 
 ## Week 3 
 ### Omzet fase 🔨
@@ -46,5 +49,15 @@ Ik was blijkbaar in mijn eigen orginisatie en niet die van Thijn, na het wissele
 ### Database events pagina
 Mijn taak was dus om de cms/events pagina werkend te maken met mongoDB. Dat wilt dus basically zeggen dat ik via de createEvents functie data invoer zoals, locatie, datum, en naam. Deze gegevens worden dan opgestuurd naar MongoDB en word dan ook meteen te zien op de cms/events pagina. Hieraan werken vond ik best moeilijk maar interessant. Het motiveerde me eigenlijk alleen meer om het werkend te maken. Ik zou zelf dit eigenlijk willen toepassen op persoonlijke projecten hiermee blijven oefenen sinds ik denk dat ik hier oprecht later iets aan heb. 
 <br> <img src="https://github.com/user-attachments/assets/d0509295-94e6-4def-87dd-44fa8ebdb092" width="500">
+
+
+### 17 maart 2026 tijdens de les 
+
+Wat moet er in een individuele logboek staan? Zodat het makkelijk overgezet kan worden als design rationale?
+- Orienteren en begrijpen 
+- Conceptualiseren 
+- Feedback en tegenslagen 
+- Evaluatie 
+- Hoogte punt tijdens het project van waar je het meest 
 
 
