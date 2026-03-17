@@ -6,4 +6,4 @@ Aan het begin van dit project had ik de volgende leerdoelen:
 - Mijn communicatie binnen een team verbeteren
 
 ##  **Week 1**
-Oriënteren en concept bedenken
+### Oriënteren en concept bedenken
