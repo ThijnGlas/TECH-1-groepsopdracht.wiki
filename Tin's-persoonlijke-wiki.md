@@ -51,8 +51,7 @@ Mijn taak was dus om de cms/events pagina werkend te maken met mongoDB. Dat wilt
 <br> <img src="https://github.com/user-attachments/assets/d0509295-94e6-4def-87dd-44fa8ebdb092" width="500">
 
 
-### 17 maart 2026 tijdens de les 
-
+### Wiki template 
 Wat moet er in een individuele logboek staan? Zodat het makkelijk overgezet kan worden als design rationale?
 - Orienteren en begrijpen 
 - Conceptualiseren 
