@@ -1,4 +1,4 @@
-# Welkom dit is Tin's wiki 🎯 
+# Welkom dit is Tin's logboek 🎯 
 In deze persoonlijke wiki reflecteer ik op mijn rol binnen het team en de persoonlijke ontwikkeling die ik doormaak.
 
 ## Week 1 
