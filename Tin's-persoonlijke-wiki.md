@@ -30,9 +30,7 @@ Om dit te voorkomen bij een volgend team project laat ik mijn teamgenoten duidel
 ### Samenwerken via git 👥
 TIjdens de les leerde we hoe we via git samen in een team kunnen werken en op aparte branches onze eigen code schrijven en dan pushen naar de main. Mijn persoonlijke ervaring hiermee was erg frustrerend, want het komt ook doordat we later in de proces mongoDB gebruiken en moesten er natuurlijk code's in de server.js aangepast worden. Deze problemen zouden niet opgelost kunnen worden zonder gebruik van chatgpt, wat ik zelf wel jammer vindt natuurlijk. Daarnaast hield niet iedereen aan de regel om elke dag te pushen dus kon ik hierdoor mijn progressie niet pijlen met de andere van wat ze hadden gemaakt. 
 
-### Evaluatie 🗒️
-Feedback en tegenslagen:
-- 
+
 
 ## Week 3 
 ### Omzet fase 🔨
