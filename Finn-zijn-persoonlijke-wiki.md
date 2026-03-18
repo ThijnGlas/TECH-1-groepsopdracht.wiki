@@ -17,3 +17,20 @@ Wat ik heb geleerd:
 
 Reflectie:
 Ik merkte dat ik nog niet heel actief was in het begin. Volgende keer wil ik meer initiatief nemen in de conceptfase.
+
+## Week 2
+Coderen van pagina’s 👨‍💻
+
+In deze week zijn we gestart met het bouwen van de website. We verdeelden de taken en spraken af om dagelijks te werken en te pushen naar GitHub.
+
+Ik werkte aan onderdelen zoals pagina’s (bijv. FAQ / detailpagina’s). Dit ging technisch goed, omdat ik al ervaring had met HTML, CSS en JavaScript.
+
+Probleem:
+- Er ontstond verwarring binnen het team over wie welke pagina maakte, waardoor er dubbel werk werd gedaan.
+
+Wat ik heb geleerd:
+- Duidelijke taakverdeling is essentieel
+- Communicatie voorkomt frustratie en tijdverlies
+
+Reflectie:
+Ik had dit zelf eerder kunnen voorkomen door duidelijker te communiceren wat ik aan het doen was.
