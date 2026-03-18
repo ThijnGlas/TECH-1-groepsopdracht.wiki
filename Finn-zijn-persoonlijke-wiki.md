@@ -34,3 +34,14 @@ Wat ik heb geleerd:
 
 Reflectie:
 Ik had dit zelf eerder kunnen voorkomen door duidelijker te communiceren wat ik aan het doen was.
+
+## Samenwerken met Git
+
+We leerden werken met branches en het samenwerken via Git. In de praktijk vond ik dit soms lastig, vooral bij merge conflicts en het werken aan dezelfde bestanden.
+
+Wat ik heb geleerd:
+- Hoe branches werken
+- Hoe belangrijk structuur en afspraken zijn binnen Git
+
+Reflectie:
+Ik wil beter worden in Git, zodat ik minder afhankelijk ben van anderen of hulpmiddelen.
