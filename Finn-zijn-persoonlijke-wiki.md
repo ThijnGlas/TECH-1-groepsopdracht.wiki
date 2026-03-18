@@ -12,10 +12,8 @@ In de eerste week hebben we als team een concept bedacht voor onze matching webs
 Daarna zijn we begonnen met het maken van ontwerpen in Figma. Dit hielp mij om inzicht te krijgen in de structuur van de website en welke functionaliteiten nodig zijn.
 
 Wat ik heb geleerd:
-
-Het belang van een goed concept als basis
-
-Hoe ontwerpen helpt bij het voorbereiden van development
+- Het belang van een goed concept als basis
+- Hoe ontwerpen helpt bij het voorbereiden van development
 
 Reflectie:
 Ik merkte dat ik nog niet heel actief was in het begin. Volgende keer wil ik meer initiatief nemen in de conceptfase.
