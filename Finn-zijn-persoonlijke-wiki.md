@@ -35,6 +35,18 @@ Wat ik heb geleerd:
 Reflectie:
 Ik had dit zelf eerder kunnen voorkomen door duidelijker te communiceren wat ik aan het doen was.
 
+## Week 3
+### Overgang naar backend
+
+In week 3 zijn we begonnen met het koppelen van de frontend aan de backend. We zijn gaan werken met Node.js en MongoDB.
+
+Ook hebben we onze bestanden omgezet naar .ejs, zodat we met partials konden werken. Dit maakte de code overzichtelijker.
+
+Wat ik heb geleerd:
+- Werken met templates (EJS)
+- Het koppelen van frontend en backend
+- Structuur aanbrengen in code
+
 ## Samenwerken met Git
 
 We leerden werken met branches en het samenwerken via Git. In de praktijk vond ik dit soms lastig, vooral bij merge conflicts en het werken aan dezelfde bestanden.
