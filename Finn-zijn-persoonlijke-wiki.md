@@ -19,7 +19,7 @@ Reflectie:
 Ik merkte dat ik nog niet heel actief was in het begin. Volgende keer wil ik meer initiatief nemen in de conceptfase.
 
 ## Week 2
-Coderen van pagina’s
+### Coderen van pagina’s
 
 In deze week zijn we gestart met het bouwen van de website. We verdeelden de taken en spraken af om dagelijks te werken en te pushen naar GitHub.
 
