@@ -145,7 +145,8 @@ Tijdens het hele proces heb ik rekening gehouden met professionele standaarden b
 
 Om deze afspraken te handhaven hebben we gebruikgemaakt van ESLint. Ik heb deze geïnstalleerd en geconfigureerd binnen het project, zodat code automatisch gecontroleerd werd op fouten en consistentie.
 
-FOTO VAN ESLINT BESTAND MOET NOG ERIN
+<img width="607" height="673" alt="Screenshot 2026-03-19 at 14 49 18" src="https://github.com/user-attachments/assets/8b04fb66-9111-41a2-a1fe-8a621e8139a7" />
+
 
 Daarnaast heb ik rekening gehouden met visuele hiërarchie en consistentie binnen het ontwerp, zodat belangrijke elementen duidelijk zichtbaar zijn voor de gebruiker. Ook heb ik gebruik gemaakt van witruimte om de interface overzichtelijk en gebruiksvriendelijk te houden.
 
