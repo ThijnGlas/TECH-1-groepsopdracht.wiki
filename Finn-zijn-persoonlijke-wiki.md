@@ -25,6 +25,8 @@ Ik heb gekozen om met partials te werken, omdat dit ervoor zorgt dat herbruikbar
 Reflectie:
 Doordat ik een deel van het proces heb gemist, moest ik meer zelfstandig uitzoeken. Dit heeft mij geholpen om beter te leren onderzoeken, maar ik had dit sneller kunnen oppakken door actiever contact te zoeken met mijn team.
 
+## Conceptualiseren & verbeelden
+
 ## Week 2
 ### Coderen van pagina’s
 
