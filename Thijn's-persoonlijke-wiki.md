@@ -17,3 +17,141 @@ We hebben daarna onderzoek gedaan naar de gebruikersbelangen, we hebben onderzoc
 De eigenaar wil juist eenvoudig evenementen kunnen toevoegen en beheren. De gebruikers die we hebben onderzocht zijn "de feestganger" en "eigenaar". Verder hebben we nog Job stories gemaakt van de verdere eisen, deze staan in de team wiki.
 
 
+## Conceptualiseren & verbeelden
+Op basis van deze job stories ben ik ideeën gaan ontwikkelen voor het concept. Hierbij heb ik nagedacht over hoe zowel de gebruiker als de beheerder (CMS) het systeem zouden gebruiken. 
+
+Voor het CMS heb ik verschillende ideeën bedacht voor hoe we evenementen en gebruikers konden weergeven. Uiteindelijk heb ik gekozen voor een simpele maar duidelijke tabelweergave. Deze keuze heb ik gemaakt omdat een tabel overzichtelijk is, makkelijk schaalbaar en goed aansluit bij de behoeften van de beheerder om snel informatie te kunnen bekijken en beheren.
+
+<img width="1511" height="860" alt="Screenshot 2026-03-19 at 14 19 26" src="https://github.com/user-attachments/assets/d1d0a592-307f-4d0c-bfb8-d3d9cbac774d" />
+
+
+Verder heb ik rekening gehouden met de gebruikersbelangen als het gaat om de huisstijl. Deze huisstijl heb ik zo ontworpen dat de belangrijkste informatie direct zichtbaar is. Hierbij heb ik gebruik gemaakt van visuele hiërarchie, zodat belangrijke elementen zoals titels en knoppen meer opvallen.
+ 
+<img width="1512" height="860" alt="Screenshot 2026-03-19 at 14 19 45" src="https://github.com/user-attachments/assets/542b542b-e961-4fbd-a063-03427ecb5fe9" />
+
+
+Verder heb ik nog nagedacht over de volledige CMS-structuur en welke data we moesten opslaan. Zo heb ik overwogen of we een aparte locatietabel nodig hadden. Uiteindelijk heb ik hiervoor gekozen, zodat locaties herbruikbaar zijn en we hier later eenvoudig op kunnen filteren binnen evenementen. 
+
+Ook moest er iets bedacht worden voor hoe we de lineup gingen toevoegen. Hiervoor heb ik gekozen om een simpele JavaScript-functie te maken waarmee we gemakkelijk namen kunnen toevoegen aan een array en deze vervolgens kunnen opslaan. Hierdoor werd het mogelijk om flexibel meerdere artiesten toe te voegen zonder dat de structuur van de database aangepast hoefde te worden.
+
+<img width="284" height="145" alt="Screenshot 2026-03-19 at 14 20 16" src="https://github.com/user-attachments/assets/eb69ffb6-098f-4271-a3eb-3330bbd3a257" />
+
+
+## Prototypen & uitwerken
+Nadat het concept was bepaald, ben ik dit gaan uitwerken tot een werkend prototype. In eerste instantie werkten we met HTML in plaats van EJS, omdat we nog niet bekend waren met partials. Uiteindelijk heb ik hier verder onderzoek naar gedaan door vragen te stellen aan de docent en zelf online research te doen. 
+
+Hieruit bleek dat het gebruik van EJS-partials efficiënter is, omdat herbruikbare onderdelen zoals headers en footers gemakkelijker beheerd kunnen worden. Daarom heb ik alle bestaande pagina’s omgezet naar EJS en geïmplementeerd met partials.
+
+header index pagina, met hamburger menu:
+<img width="533" height="657" alt="Screenshot 2026-03-19 at 14 21 10" src="https://github.com/user-attachments/assets/d3ca277b-3f34-4de9-b218-7021ce1ad26b" />
+
+<img width="1512" height="860" alt="Screenshot 2026-03-19 at 14 22 04" src="https://github.com/user-attachments/assets/e3ea7484-789d-4b52-9710-3a3d4402582c" />
+
+
+Binnen ons team hebben we een werkwijze afgesproken waarbij we eerst de frontend per pagina ontwikkelden en daarna pas de backend toevoegden, indien nodig. Deze aanpak zorgde ervoor dat we eerst een duidelijk visueel overzicht hadden voordat we de lastige functionaliteit toevoegden.
+
+Eerst heb ik dus de frontend van de evenementenpagina gemaakt. Hierbij heb ik de focus gelegd op een overzichtelijke weergave van evenementen en een duidelijke structuur voor de gebruiker.
+
+<img width="1512" height="859" alt="Screenshot 2026-03-19 at 14 23 30" src="https://github.com/user-attachments/assets/d2e40c73-0201-4979-89c1-f0cdfbb4afdb" />
+
+
+Daarna ben ik begonnen met het CMS. Ik heb eerst de CMS-partials gemaakt, zodat herbruikbare onderdelen centraal aangepast konden worden. 
+
+<img width="432" height="199" alt="Screenshot 2026-03-19 at 14 22 43" src="https://github.com/user-attachments/assets/e2da507b-b051-4eac-b40e-f4523e9c04f1" />
+
+<img width="678" height="743" alt="Screenshot 2026-03-19 at 14 21 35" src="https://github.com/user-attachments/assets/013cd2ac-a02a-4c0f-a2f8-fc03473c198d" />
+
+
+Vervolgens ben ik begonnen met het ontwikkelen van de users-functionaliteit, waarbij ik eerst de frontend heb gemaakt en daarna de backend heb gekoppeld.
+
+Voor de backend moest ik een nieuwe database aanmaken, omdat er problemen waren met mijn MongoDB-verbinding waardoor ik mijn tabellen niet kon zien. Dit heb ik opgelost door de database opnieuw te configureren en correct te verbinden met het project.
+
+### Users
+Bij het aanmaken van een user sla ik de volgende gegevens op:
+•	Username
+•	Password
+•	Email
+•	Created at
+•	Role
+
+Het wachtwoord wordt gehasht door bcrypt, waardoor het niet leesbaar is in de database en de veiligheid van gebruikers wordt verhoogd. Daarnaast heb ik een role-attribuut toegevoegd. Hoewel dit nu nog niet actief wordt gebruikt, maakt dit het mogelijk om in de toekomst verschillende rechten te geven aan gebruikers.
+	
+<img width="504" height="533" alt="Screenshot 2026-03-19 at 14 24 27" src="https://github.com/user-attachments/assets/1c2c3d65-6ce8-47ea-ab7f-a3603248528a" />
+
+
+
+Ook heb ik het mogelijk gemaakt om alle users op te halen en weer te geven in een tabel. In deze tabel wordt de belangrijkste informatie overzichtelijk weergegeven en kunnen gebruikers eenvoudig worden aangepast of verwijderd.
+
+<img width="485" height="215" alt="Screenshot 2026-03-19 at 14 25 00" src="https://github.com/user-attachments/assets/764b7bfb-82c3-4e11-ad8c-87f63873c93d" />
+
+
+Vervolgens heb ik door middel van een edit mode functionaliteit toegevoegd waarmee gebruikers aangepast kunnen worden. Door een edit mode mee te geven, kon ik dezelfde template hergebruiken als bij het aanmaken van een gebruiker, maar dan vooraf ingevuld met bestaande data.
+
+<img width="639" height="347" alt="Screenshot 2026-03-19 at 14 25 14" src="https://github.com/user-attachments/assets/1aec7a22-0d1c-426b-a4a8-8ecd3a412c79" />
+
+<img width="545" height="528" alt="Screenshot 2026-03-19 at 14 25 34" src="https://github.com/user-attachments/assets/3b732c94-5986-4c4b-8ccb-0b7c7336ae9e" />
+
+
+
+De laatste functie die ik heb toegevoegd was het verwijderen van gebruikers. Wanneer op de verwijderknop wordt geklikt, wordt een request gestuurd naar /delete/:id, waarbij de id van de geselecteerde gebruiker wordt meegegeven.
+
+<img width="562" height="259" alt="Screenshot 2026-03-19 at 14 25 48" src="https://github.com/user-attachments/assets/dcfd3f60-8b43-46b6-aed6-1be7c6082f27" />
+
+
+### Events
+Voor events heb ik eigenlijk dezelfde werkwijze aangehouden alleen is het enige wat anders is de create events.
+
+********HIER MOET NOG DINGEN KOMEN, NOG NIET KLAAR**********
+
+Tijdens het ontwikkelen heb ik naast deze dingen ook veel aan de andere pagina’s gewerkt aangezien er op sommige pagina’s problemen waren die lastig op te lossen waren.
+
+
+## Evalueren
+
+Tijdens het ontwikkelen van mijn functionaliteiten heb ik continu getest of alles correct werkte. Dit deed ik door verschillende scenario’s uit te proberen, zoals het invullen van formulieren met ontbrekende of foute data. Hierdoor kon ik controleren of de functionaliteiten goed omgingen met deze problemen.
+
+Daarnaast heb ik feedback ontvangen van de docent over de package.json. Deze moest professioneler worden ingericht door een juiste licentie te kiezen en de metadata correct in te vullen. Op basis van deze feedback heb ik de package.json aangepast, waardoor het project beter voldoet aan de professionele standaarden.
+
+FOTO VAN PACKAGE.JSON MOET NOG KOMEN
+
+Tijdens het ontwikkelen liepen we tegen een probleem aan waarbij slechts één gebruiker kon inloggen en gebruikers niet correct uit de database werden opgehaald. 
+
+Samen met Finn en Sonja heb ik dit onderzocht. In eerste instantie dachten zij dat het probleem lag bij de verwerking van e-mailadressen (email.trim().toLowerCase()), omdat het uitschakelen hiervan tijdelijk leek te werken.
+
+Na verder onderzoek bleek het probleem te liggen in de configuratie van het .env bestand, waarschijnlijk veroorzaakt tijdens het toevoegen van de secret key voor sessies. Nadat dit was opgelost, werkte de authenticatie correct en werden gebruikers weer goed opgehaald en weergegeven.
+
+Daarnaast heb ik gedurende het project meerdere technische problemen opgelost, zoals fouten die ontstonden door mergeconflicten of onvolledig werkende pagina’s. Door deze problemen systematisch te analyseren en op te lossen, heb ik de stabiliteit van de applicatie verbeterd.
+
+https://github.com/ThijnGlas/TECH-1-groepsopdracht/pulls?q=is%3Apr+is%3Aclosed
+
+
+## Samen ontwerpen
+Tijdens het project speelde samenwerking een belangrijke rol. We hebben gebruikgemaakt van GitHub om gezamenlijk aan de code te werken en wijzigingen te beheren. Binnen het team nam ik een leidende rol aan, waarbij ik verantwoordelijk was voor het mergen van pull requests en het oplossen van mergeconflicten.
+
+Pull requests werden gezamenlijk besproken, zowel tijdens contactmomenten als via WhatsApp. Hierdoor konden we keuzes onderbouwen en fouten tijdig signaleren.
+
+Daarnaast was er binnen het team sprake van continue communicatie over ontwerp- en technische keuzes. Door regelmatig feedback aan elkaar te vragen en elkaar te helpen bij problemen, hebben we als team efficiënter kunnen werken en de kwaliteit van het product verbeterd.
+
+
+## Professioneel & georganiseerd ontwerpen
+Om het project gestructureerd te laten verlopen, hebben we gebruikgemaakt van GitHub als centrale plek voor onze code en documentatie. Hierin hielden we onze voortgang bij en werkten we samen via branches en pull requests. Ook maakte we gebruik van de projects in github, hier hebben we taken die nog gedaan moesten worden bijgehouden voor een duidelijke planning.
+
+We maakten gebruik van een duidelijke werkwijze waarbij taken werden verdeeld binnen het team en iedereen verantwoordelijk was voor zijn eigen onderdelen. Door deze structuur konden we overzicht houden en effectief samenwerken aan het project.
+
+
+## Vakkundig en onderzoekend ontwerpen
+Tijdens het hele proces heb ik rekening gehouden met professionele standaarden binnen zowel design als development. We hebben als team afspraken gemaakt over codekwaliteit, zoals het gebruik van camelCase en het consistent toepassen van puntkomma’s.
+
+Om deze afspraken te handhaven hebben we gebruikgemaakt van ESLint. Ik heb deze geïnstalleerd en geconfigureerd binnen het project, zodat code automatisch gecontroleerd werd op fouten en consistentie.
+
+FOTO VAN ESLINT BESTAND MOET NOG ERIN
+
+Daarnaast heb ik rekening gehouden met visuele hiërarchie en consistentie binnen het ontwerp, zodat belangrijke elementen duidelijk zichtbaar zijn voor de gebruiker. Ook heb ik gebruik gemaakt van witruimte om de interface overzichtelijk en gebruiksvriendelijk te houden.
+
+Waar mogelijk heb ik ook rekening gehouden met toegankelijkheid, bijvoorbeeld door duidelijke structuur in HTML en logische opbouw van pagina’s.
+
+## Afsluiting
+Tijdens dit project heb ik mij vooral ontwikkeld op het gebied van backend development in JavaScript. Ik had al ervaring met backend development in een andere programmeertaal, namelijk PHP, maar heb tijdens dit project geleerd hoe ik dit kan toepassen binnen een JavaScript-omgeving met een database.
+
+Daarnaast heb ik mij ontwikkeld in het werken met GitHub en samenwerken binnen een team. Op het begin liepen we hier nog mee vast en vonden we dit echt lastig maar nu hebben we uiteindelijk toch goed samen kunnen werken hierin.
+
