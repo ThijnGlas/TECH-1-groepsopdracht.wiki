@@ -5,8 +5,7 @@ Aan het begin van dit project had ik de volgende leerdoelen:
 - Leren werken met Node.js en MongoDB
 - Mijn communicatie binnen een team verbeteren
 
-##  **Week 1**
-### Oriënteren en begrijpen
+## Oriënteren en begrijpen
 In de eerste week hebben we als team een concept bedacht voor onze matching website. We kozen voor een platform gericht op evenementen en feesten, omdat dit goed past bij het idee van matchen op interesses.
 
 Daarna zijn we begonnen met het maken van ontwerpen in Figma. Dit hielp mij om inzicht te krijgen in de structuur van de website en welke functionaliteiten nodig zijn.
