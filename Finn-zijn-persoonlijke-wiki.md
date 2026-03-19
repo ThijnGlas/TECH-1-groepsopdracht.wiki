@@ -10,12 +10,20 @@ In de eerste week hebben we als team een concept bedacht voor onze matching webs
 
 Daarna zijn we begonnen met het maken van ontwerpen in Figma. Dit hielp mij om inzicht te krijgen in de structuur van de website en welke functionaliteiten nodig zijn.
 
-Wat ik heb geleerd:
-- Het belang van een goed concept als basis
-- Hoe ontwerpen helpt bij het voorbereiden van development
+Tijdens het project heb ik mij verdiept in zowel frontend als backend technieken. Omdat ik in de week van het ontwerpproces ziek was, heb ik zelfstandig onderzoek gedaan om dit in te halen.
+
+Ik heb mij onder andere verdiept in:
+- Responsive design
+- Werken met partials (EJS)
+- De koppeling tussen frontend en database (MongoDB)
+
+Daarnaast heb ik onderzocht hoe de login-functionaliteit werkt en hoe gebruikersdata wordt opgeslagen en opgehaald uit de database.
+
+Keuze:
+Ik heb gekozen om met partials te werken, omdat dit ervoor zorgt dat herbruikbare onderdelen zoals het menu niet steeds opnieuw geschreven hoeven te worden.
 
 Reflectie:
-Ik merkte dat ik nog niet heel actief was in het begin. Volgende keer wil ik meer initiatief nemen in de conceptfase.
+Doordat ik een deel van het proces heb gemist, moest ik meer zelfstandig uitzoeken. Dit heeft mij geholpen om beter te leren onderzoeken, maar ik had dit sneller kunnen oppakken door actiever contact te zoeken met mijn team.
 
 ## Week 2
 ### Coderen van pagina’s
