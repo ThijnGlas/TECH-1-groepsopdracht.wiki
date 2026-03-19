@@ -8,7 +8,7 @@ We begonnen met het maken van een Hi-Fi prototype in Figma. Hierin hebben we all
 
 ### Onze pagina's zagen er uiteindeijk zo uit;
 
-### Mijn rol in het team
+### Mijn rol in het team;
 
 ### Wat waren mijn verantwoordelijkheden?
 
@@ -18,13 +18,15 @@ Begonnen met alle pagina’s coderen en stijlen. Ging wel goed, ik had alleen 1x
 ### Taakverdeling
 
 ### Problemen waar we tegen aan liepen 
-Git: 
+Git: In deze week hadden we een aantal problemen met Git, het pullen en pushen naar en van git werkten niet helemaal goed.
 
 ## Week 3
 In week 3 zat ik alleen in de les zonder teamgenoten, en ik kwam ergens echt niet uit waar dit kon ik ook niet aan me teamgenoten vragen. Toen heb ik hulp gevraagd aan Ivo. Ik had namelijk een probleem bij een pagina, we hebben namenlijk partials gemaakt voor de header en footer, zodat als we iets wilde aanpassen aan de header en footer we dit maar op 1 plek hoefden te doen en dus niet op elke pagina. Op een gegeven moment had ik de pre-register pagina gecodeerd. Hierbij had ik de partial code van de header in de body gezet boven de main. Op elke pagina gebruikten we dezelfde code voor de partial logisch natuurlijk maar op een pagina werkte de partial code wel, maar miste ik de hamburger button rechtsboven in de pagina. Ik vond dit gek en heb toen een aantal keer opnieuw de partial code gecheckt maar het lag niet aan de code van de partial hierin stond namelijk de wel de hamburger button. Dus er was een ander probleem maar ik kwam er zelf niet uit. En mijn teamgenoten waren ook niet aanwezig in de les, dus toen heb ik hulp gevraagd aan Ivo. Ivo ging samen met mij in de browser kijken via de inspector en hier zagen we wel door over de button heen te hoveren dat de button er wel stond maar dat deze niet zichtbaar werd. Na best een tijdje naar verschillende CSS code's te kijken kwam ook Ivo er niet direct uit, maar hij had me wel een goeie tip gegeven dat ik met /* */ code uit kon commenten en zo kon kijken in welk stukje CSS de fout zat, waardoor de hamburger button niet zichtbaar was. Zo ging ik zelf verder met steeds dingen uit commenten totdat de button zichtbaar werd. Toen werd me eindelijk duidelijk dat ik op de pre-zeg pagina een button had voor het indienen van je e-mail, en op deze button had ik een margin bottom staan, waardoor de button naar boven de header werd geschoven en zo niet zichtbaar was. dus toen heb ik voor de button waar ik deze margin-bottom wilde hebben een class gemaakt, zodat de code alleen voor die button zal gelden en hierdoor was me probleem opgelost.
 
 Te horen gekregen dat ik wel echt moest beginnen aan de wiki, ik was deze vergeten doordat ik gewoon druk bezig was met coderen wat ik eigenlijk leuker vindt dan zo een wiki maken.
 
+## Week 4
+In deze week ben ik begonnen aan het maken van mijn backend gedeelte. Zoals ik bij week 1 vertelde was alleen een weer API niet genoeg voor mijn persoonlijke backend gedeelte. Toen had ik bedacht om op de artiesten pagina iets veel vetters te maken. Namenlijk dat je in de CMS een pagina had waarbij je dus artiesten kan toevoegen en daarbij een foto upload. Deze foto moet dan in de database worden opgeslagen. en het idee was dus dat ik ging maken dat als je op de artiesten pagina over de naam van een artiest hovert dat daar de foto van de bijbehorende artiest tevoorschijn komt. Hier ben ik dus mee begonnen. 
 
 ## Feedbacksessies
 
