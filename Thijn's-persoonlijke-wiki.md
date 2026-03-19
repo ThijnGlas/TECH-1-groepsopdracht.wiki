@@ -22,12 +22,12 @@ Op basis van deze job stories ben ik ideeën gaan ontwikkelen voor het concept. 
 
 Voor het CMS heb ik verschillende ideeën bedacht voor hoe we evenementen en gebruikers konden weergeven. Uiteindelijk heb ik gekozen voor een simpele maar duidelijke tabelweergave. Deze keuze heb ik gemaakt omdat een tabel overzichtelijk is, makkelijk schaalbaar en goed aansluit bij de behoeften van de beheerder om snel informatie te kunnen bekijken en beheren.
 
-<img width="1511" height="860" alt="Screenshot 2026-03-19 at 14 19 26" src="https://github.com/user-attachments/assets/d1d0a592-307f-4d0c-bfb8-d3d9cbac774d" />
+<img width="1000" height="auto" alt="Screenshot 2026-03-19 at 14 19 26" src="https://github.com/user-attachments/assets/d1d0a592-307f-4d0c-bfb8-d3d9cbac774d" />
 
 
 Verder heb ik rekening gehouden met de gebruikersbelangen als het gaat om de huisstijl. Deze huisstijl heb ik zo ontworpen dat de belangrijkste informatie direct zichtbaar is. Hierbij heb ik gebruik gemaakt van visuele hiërarchie, zodat belangrijke elementen zoals titels en knoppen meer opvallen.
  
-<img width="1512" height="860" alt="Screenshot 2026-03-19 at 14 19 45" src="https://github.com/user-attachments/assets/542b542b-e961-4fbd-a063-03427ecb5fe9" />
+<img width="1000" height="auto" alt="Screenshot 2026-03-19 at 14 19 45" src="https://github.com/user-attachments/assets/542b542b-e961-4fbd-a063-03427ecb5fe9" />
 
 
 Verder heb ik nog nagedacht over de volledige CMS-structuur en welke data we moesten opslaan. Zo heb ik overwogen of we een aparte locatietabel nodig hadden. Uiteindelijk heb ik hiervoor gekozen, zodat locaties herbruikbaar zijn en we hier later eenvoudig op kunnen filteren binnen evenementen. 
@@ -43,6 +43,7 @@ Nadat het concept was bepaald, ben ik dit gaan uitwerken tot een werkend prototy
 Hieruit bleek dat het gebruik van EJS-partials efficiënter is, omdat herbruikbare onderdelen zoals headers en footers gemakkelijker beheerd kunnen worden. Daarom heb ik alle bestaande pagina’s omgezet naar EJS en geïmplementeerd met partials.
 
 header index pagina, met hamburger menu:
+
 <img width="533" height="657" alt="Screenshot 2026-03-19 at 14 21 10" src="https://github.com/user-attachments/assets/d3ca277b-3f34-4de9-b218-7021ce1ad26b" />
 
 <img width="1512" height="860" alt="Screenshot 2026-03-19 at 14 22 04" src="https://github.com/user-attachments/assets/e3ea7484-789d-4b52-9710-3a3d4402582c" />
