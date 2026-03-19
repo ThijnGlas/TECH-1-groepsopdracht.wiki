@@ -26,7 +26,31 @@ In week 3 zat ik alleen in de les zonder teamgenoten, en ik kwam ergens echt nie
 Te horen gekregen dat ik wel echt moest beginnen aan de wiki, ik was deze vergeten doordat ik gewoon druk bezig was met coderen wat ik eigenlijk leuker vindt dan zo een wiki maken.
 
 ## Week 4
-In deze week ben ik begonnen aan het maken van mijn backend gedeelte. Zoals ik bij week 1 vertelde was alleen een weer API niet genoeg voor mijn persoonlijke backend gedeelte. Toen had ik bedacht om op de artiesten pagina iets veel vetters te maken. Namenlijk dat je in de CMS een pagina had waarbij je dus artiesten kan toevoegen en daarbij een foto upload. Deze foto moet dan in de database worden opgeslagen. en het idee was dus dat ik ging maken dat als je op de artiesten pagina over de naam van een artiest hovert dat daar de foto van de bijbehorende artiest tevoorschijn komt. Hier ben ik dus mee begonnen. 
+In deze week ben ik begonnen aan het maken van mijn backend gedeelte. Zoals ik bij week 1 vertelde was alleen een weer API niet genoeg voor mijn persoonlijke backend gedeelte. Toen had ik bedacht om op de artiesten pagina iets veel vetters te maken. Namenlijk dat je in de CMS een pagina had waarbij je dus artiesten kan toevoegen en daarbij een foto upload. Deze foto moet dan in de database worden opgeslagen. en het idee was dus dat ik ging maken dat als je op de artiesten pagina over de naam van een artiest hovert dat daar de foto van de bijbehorende artiest tevoorschijn komt. Hier ben ik dus mee begonnen. Ik ben begonnen met het maken van een `artists.js` bestand in mijn routes map. Voor het aanmaken van een artiest had ik multer gebruikt, dit is een package waarmee je bestanden kan uploaden. De foto werd opgeslagen in de map `public/uploads/artists/` en het pad naar de foto werd opgeslagen in de database samen met de naam van de artiest. Voor het ophalen van alle artiesten had ik een GET route gemaakt op `/` die alle artiesten uit de database ophaalde en ze gesorteerd op naam meegaf aan de `artists-cms.ejs`. In die EJS had ik al knoppen staan voor het wijzigen en verwijderen van een artiest, maar deze werkten nog niet omdat de routes er nog niet waren.
+
+Ik had dus nog geen mogelijkheid om artiesten te wijzigen of te verwijderen. Dit werkte wel al bij de locaties in `locations.js`, dus heb ik dat op dezelfde manier gedaan maar dan voor de artiesten. Ik heb drie routes toegevoegd aan `artists.js`:
+
+De eerste was een GET route op `/edit/:id` die de artiest opzocht in de database via zijn ID en de gegevens meegaf aan de `editArtist-cms.ejs` pagina zodat de velden al vooringevuld waren met de huidige naam.
+
+De tweede was een POST route op `/edit/:id` die de wijzigingen opsloeg in de database. Hierbij had ik ook multer weer gebruikt zodat je optioneel een nieuwe foto kon uploaden. Als je geen nieuwe foto uploadt blijft de oude gewoon behouden. Dit deed ik door alleen `photoPath` te updaten als er een nieuw bestand was geüpload.
+
+De derde was een POST route op `/delete/:id` die de artiest verwijderde uit de database. Na het verwijderen werd je teruggestuurd naar het overzicht.
+
+Hierbij importeerde ik ook `ObjectId` van mongodb bovenaan het bestand, want dat had ik nog niet gedaan en dat heb je nodig om een artiest op te zoeken via zijn ID in de database. Zonder dit kreeg ik een error omdat MongoDB de ID niet herkende.
+
+Daarna had ik ook een `editArtist-cms.ejs` pagina nodig zodat je de artiesten ook echt kon bewerken. Dit bestand was eerst leeg waardoor ik een witte pagina kreeg als ik op wijzigen klikte, dat was even schrikken. In dit bestand had ik een formulier gemaakt met een naamveld dat al vooringevuld was met de huidige naam van de artiest, en een optioneel fotoveld. Nadat ik de juiste inhoud erin had gezet werkte het gewoon.
+
+Daarna ben ik bezig gegaan met de artiesten pagina zelf. Ik wilde dat de namen uit de database kwamen in plaats van hardcoded in de HTML. Hiervoor moest ik de `/artists` route in `server.js` aanpassen zodat hij de artiesten ophaalde uit de database en meegaf aan de EJS. Dit moest wel binnen de `start()` functie staan anders kreeg ik een `db is not defined` error.
+
+In de `artists.ejs` heb ik de namen dynamisch gemaakt met een forEach. Ik wilde 5 artiesten per rij met een · ertussen, en de even artiesten binnen elke rij in het rood. Dit deed ik door de positie binnen de rij te berekenen met `index % 5`.
+
+Daarna ben ik begonnen aan het hover effect. Het idee was dat als je over de naam van een artiest hovert, de foto van die artiest tevoorschijn komt op de plek van je muis. Hiervoor heb ik een `data-photo` attribuut op elke naam gezet met het pad naar de foto. In het JavaScript heb ik dan met `mouseenter` en `mouseleave` events de foto zichtbaar en onzichtbaar gemaakt.
+
+Ik wilde ook dat de foto vloeiend de muis volgde met een kleine vertraging, alsof hij een beetje achter je muis aanloopt. Dit heb ik gedaan met `requestAnimationFrame` waarbij ik steeds een klein stukje van het verschil tussen de huidige positie van de foto en de muispositie optelde. Met `0.08` als snelheid voelt het lekker soepel aan.
+
+Voor de animatie van de foto heb ik een scale effect gemaakt in CSS met `transition`, zodat de foto klein begint en dan op grootte komt. Ook heb ik gezorgd dat als je van de ene naar de andere artiest gaat, de foto niet eerst verdwijnt en dan weer verschijnt maar gewoon blijft staan en alleen van foto wisselt. Dit deed ik met een `setTimeout` van 50ms en een `clearTimeout` bij `mouseenter`.
+
+Als laatste wilde ik dat de naam van de artiest wit werd met een zware drop shadow als de foto erachter zit, zodat de naam goed leesbaar blijft. Dit heb ik gedaan met een `hovered` class die ik via JavaScript toevoeg en verwijder, met in de CSS `color: white !important` en `filter: drop-shadow`.
 
 ## Feedbacksessies
 
