@@ -26,6 +26,17 @@ Reflectie:
 Doordat ik een deel van het proces heb gemist, moest ik meer zelfstandig uitzoeken. Dit heeft mij geholpen om beter te leren onderzoeken, maar ik had dit sneller kunnen oppakken door actiever contact te zoeken met mijn team.
 
 ## Conceptualiseren & verbeelden
+Hoewel ik een deel van het initiële ontwerp heb gemist, heb ik wel bijgedragen aan de verdere uitwerking van het design.
+
+Ik heb gewerkt aan:
+- De homepagina voor verschillende schermformaten
+- Het ontwerpen en uitwerken van het hamburger menu
+- Het design van de loginpagina
+
+Bij het maken van deze onderdelen heb ik rekening gehouden met gebruiksvriendelijkheid, zoals een duidelijke navigatie en een overzichtelijke structuur.
+
+Reflectie:
+Omdat ik later instroomde in het ontwerpproces, baseerde ik mijn keuzes vooral op bestaande designs. In de toekomst wil ik meer betrokken zijn bij het begin van het concept, zodat ik ook meer invloed heb op de richting van het ontwerp.
 
 ## Week 2
 ### Coderen van pagina’s
