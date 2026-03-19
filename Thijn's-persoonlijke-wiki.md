@@ -46,14 +46,14 @@ header index pagina, met hamburger menu:
 
 <img width="533" height="657" alt="Screenshot 2026-03-19 at 14 21 10" src="https://github.com/user-attachments/assets/d3ca277b-3f34-4de9-b218-7021ce1ad26b" />
 
-<img width="1512" height="860" alt="Screenshot 2026-03-19 at 14 22 04" src="https://github.com/user-attachments/assets/e3ea7484-789d-4b52-9710-3a3d4402582c" />
+<img width="1000" height="auto" alt="Screenshot 2026-03-19 at 14 22 04" src="https://github.com/user-attachments/assets/e3ea7484-789d-4b52-9710-3a3d4402582c" />
 
 
 Binnen ons team hebben we een werkwijze afgesproken waarbij we eerst de frontend per pagina ontwikkelden en daarna pas de backend toevoegden, indien nodig. Deze aanpak zorgde ervoor dat we eerst een duidelijk visueel overzicht hadden voordat we de lastige functionaliteit toevoegden.
 
 Eerst heb ik dus de frontend van de evenementenpagina gemaakt. Hierbij heb ik de focus gelegd op een overzichtelijke weergave van evenementen en een duidelijke structuur voor de gebruiker.
 
-<img width="1512" height="859" alt="Screenshot 2026-03-19 at 14 23 30" src="https://github.com/user-attachments/assets/d2e40c73-0201-4979-89c1-f0cdfbb4afdb" />
+<img width="1000" height="auto" alt="Screenshot 2026-03-19 at 14 23 30" src="https://github.com/user-attachments/assets/d2e40c73-0201-4979-89c1-f0cdfbb4afdb" />
 
 
 Daarna ben ik begonnen met het CMS. Ik heb eerst de CMS-partials gemaakt, zodat herbruikbare onderdelen centraal aangepast konden worden. 
