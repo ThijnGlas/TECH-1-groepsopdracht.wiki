@@ -110,6 +110,8 @@ Wat heb ik geleerd?
 - Technisch:
 - Samenwerken:
 
+## Feedback op me persoonlijke Wiki
+
 
 
 
