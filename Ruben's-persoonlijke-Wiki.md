@@ -70,7 +70,9 @@ Ik wilde ook dat de foto vloeiend de muis volgde met een kleine vertraging, also
 
 Voor de animatie van de foto heb ik een scale effect gemaakt in CSS met `transition`, zodat de foto klein begint en dan op grootte komt. Ook heb ik gezorgd dat als je van de ene naar de andere artiest gaat, de foto niet eerst verdwijnt en dan weer verschijnt maar gewoon blijft staan en alleen van foto wisselt. Dit deed ik met een `setTimeout` van 50ms en een `clearTimeout` bij `mouseenter`.
 
-Als laatste wilde ik dat de naam van de artiest wit werd met een zware drop shadow als de foto erachter zit, zodat de naam goed leesbaar blijft. Dit heb ik gedaan met een `hovered` class die ik via JavaScript toevoeg en verwijder, met in de CSS `color: white !important` en `filter: drop-shadow`.
+Ook wilde ik dat de naam van de artiest wit werd met een zware drop shadow als de foto erachter zit, zodat de naam goed leesbaar blijft. Dit heb ik gedaan met een `hovered` class die ik via JavaScript toevoeg en verwijder, met in de CSS `color: white !important` en `filter: drop-shadow`.
+
+Als laatste wilde ik dat alleen de naam van de artiest waar je op hovert boven de foto zichtbaar is, en de rest van de namen erachter. Dit bleek best lastig want z-index werkt niet zomaar op inline elementen zoals een <span>. Uiteindelijk heb ik dit opgelost via JavaScript, waarbij ik bij mouseenter alle andere namen een z-index van 0 geef en de gehoverde naam een z-index van 3. De foto zit op z-index: 2, dus precies tussen de gehoverde naam en de rest in. Bij mouseleave zet ik alle z-indexes weer terug zodat alles weer normaal staat.
 
 ## Feedbacksessies
 
