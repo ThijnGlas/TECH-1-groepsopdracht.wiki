@@ -7,6 +7,26 @@ In de eerste week moesten we als team bedenken wat voor een website we gingen ma
 We begonnen met het maken van een Hi-Fi prototype in Figma. Hierin hebben we alle pagina's die we dachten nodig te hebben uitgewerkt, zodat we wisten hoe we het gingen coderen uiteindelijk en dat iedereen wel een beetje dezelfde huisstijl aanhield. Daarom hadden we ook een huisstijlblad gemaakt in Figma, zodat iedereen hier kon kijken welke Fonts, Kleuren, etc. we konden gebruiken. We werkten naast de pagina's ook de hamburger menu's uit en het dashboard voor de backend. Thijn en ik hadden samen de pagina's voor de evenementen overzicht gemaakt, en de detail pagina van de evenementen zodra je dus op een evenement klikt. Ik maakte de FAQ pagina, Huisregels pagina, Artiesten pagina, Contact pagina & de pre-register pagina.
 
 ### Onze pagina's zagen er uiteindeijk zo uit;
+![Index finn](https://github.com/user-attachments/assets/04c282f3-48fc-4a19-98fb-b05870d877b4)
+![cms](https://github.com/user-attachments/assets/770aa0aa-c948-468d-a96c-a5a7010dd6be)
+![cms-1](https://github.com/user-attachments/assets/713a674f-b50c-4dc5-95ec-fc1c981abf69)
+![users](https://github.com/user-attachments/assets/6463bebd-770e-466c-9c20-8122f64e6195)
+![users-1](https://github.com/user-attachments/assets/d8393f0c-3e7d-4388-9c04-b0cf8ba751d7)
+![events](https://github.com/user-attachments/assets/f0a0a197-095a-4a05-a159-79c951704fd8)
+![events-1](https://github.com/user-attachments/assets/48baaa7c-45ef-4376-b659-a04fa79be4aa)
+![events aanmaken](https://github.com/user-attachments/assets/607e2052-4a72-4cd7-92da-7306c778dc72)
+![events aanmaken-1](https://github.com/user-attachments/assets/076556db-a01a-465f-a71f-5d1403844ef4)
+![FAQ Tin](https://github.com/user-attachments/assets/59160420-2ee9-4916-9309-c9b44f3e718a)
+![Vuistregels Ruben](https://github.com/user-attachments/assets/df8f4fc4-1f1d-472a-92ec-37f9926f0843)
+![Contact Ruben](https://github.com/user-attachments/assets/66fb21b0-a8ef-43ab-810f-34208338d664)
+![Pre-reg Ruben](https://github.com/user-attachments/assets/6b7e902c-cde1-4b00-a885-fc933b4dbc0d)
+![detail evenement tin](https://github.com/user-attachments/assets/504fe2c4-a791-4c5c-b848-c7a48501995e)
+![Frame 1](https://github.com/user-attachments/assets/b627b94a-a21b-4576-ac08-dbf62b93b04f)
+![Frame 5](https://github.com/user-attachments/assets/28762150-7c98-416c-a491-916a4b5bdb1b)
+![evenementen filter functie](https://github.com/user-attachments/assets/b9337a7e-93c8-4489-a4da-0d8999a12028)
+![Complete artists Ruben](https://github.com/user-attachments/assets/d69fa53d-e5cf-4cfd-be44-399daac62cd7)
+
+
 
 ### Mijn rol in het team;
 
