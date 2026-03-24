@@ -125,6 +125,14 @@ Daarnaast heb ik gedurende het project meerdere technische problemen opgelost, z
 
 https://github.com/ThijnGlas/TECH-1-groepsopdracht/pulls?q=is%3Apr+is%3Aclosed
 
+Ook kregen we nog feedback over dat onze package.json nog niet helemaal top was. Dit heb ik nog opgepakt om hier een verbetering in te maken.
+
+Dit was eerst de package.json:
+<img width="642" height="738" alt="Screenshot 2026-03-24 at 12 29 45" src="https://github.com/user-attachments/assets/4b13632a-1adc-4a4f-93ee-bcdfac040691" />
+
+En dit is de verbeterde versie:
+<img width="1191" height="620" alt="Screenshot 2026-03-24 at 12 43 37" src="https://github.com/user-attachments/assets/3979fef4-bbc4-42b1-82d4-4d4a721bc1b6" />
+
 
 ## Samen ontwerpen
 Tijdens het project speelde samenwerking een belangrijke rol. We hebben gebruikgemaakt van GitHub om gezamenlijk aan de code te werken en wijzigingen te beheren. Binnen het team nam ik een leidende rol aan, waarbij ik verantwoordelijk was voor het mergen van pull requests en het oplossen van mergeconflicten.
