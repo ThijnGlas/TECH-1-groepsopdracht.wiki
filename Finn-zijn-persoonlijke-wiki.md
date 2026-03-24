@@ -5,6 +5,52 @@ Aan het begin van dit project had ik de volgende leerdoelen:
 - Leren werken met Node.js en MongoDB
 - Mijn communicatie binnen een team verbeteren
 
+## Week 1
+### Coderen van pagina’s
+
+In deze week zijn we gestart met het bouwen van de website. We verdeelden de taken en spraken af om dagelijks te werken en te pushen naar GitHub.
+
+Ik werkte aan onderdelen zoals pagina’s (bijv. FAQ / detailpagina’s). Dit ging technisch goed, omdat ik al ervaring had met HTML, CSS en JavaScript.
+
+Probleem:
+- Er ontstond verwarring binnen het team over wie welke pagina maakte, waardoor er dubbel werk werd gedaan.
+
+Wat ik heb geleerd:
+- Duidelijke taakverdeling is essentieel
+- Communicatie voorkomt frustratie en tijdverlies
+
+Reflectie:
+Ik had dit zelf eerder kunnen voorkomen door duidelijker te communiceren wat ik aan het doen was.
+
+## Week 2
+### Coderen van pagina’s
+
+In deze week zijn we gestart met het bouwen van de website. We verdeelden de taken en spraken af om dagelijks te werken en te pushen naar GitHub.
+
+Ik werkte aan onderdelen zoals pagina’s (bijv. FAQ / detailpagina’s). Dit ging technisch goed, omdat ik al ervaring had met HTML, CSS en JavaScript.
+
+Probleem:
+- Er ontstond verwarring binnen het team over wie welke pagina maakte, waardoor er dubbel werk werd gedaan.
+
+Wat ik heb geleerd:
+- Duidelijke taakverdeling is essentieel
+- Communicatie voorkomt frustratie en tijdverlies
+
+Reflectie:
+Ik had dit zelf eerder kunnen voorkomen door duidelijker te communiceren wat ik aan het doen was.
+
+## Week 3
+### Overgang naar backend
+
+In week 3 zijn we begonnen met het koppelen van de frontend aan de backend. We zijn gaan werken met Node.js en MongoDB.
+
+Ook hebben we onze bestanden omgezet naar .ejs, zodat we met partials konden werken. Dit maakte de code overzichtelijker.
+
+Wat ik heb geleerd:
+- Werken met templates (EJS)
+- Het koppelen van frontend en backend
+- Structuur aanbrengen in code
+
 ## Oriënteren en begrijpen
 In de eerste week hebben we als team een concept bedacht voor onze matching website. We kozen voor een platform gericht op evenementen en feesten, omdat dit goed past bij het idee van matchen op interesses.
 
@@ -38,34 +84,6 @@ Bij het maken van deze onderdelen heb ik rekening gehouden met gebruiksvriendeli
 Reflectie:
 Omdat ik later instroomde in het ontwerpproces, baseerde ik mijn keuzes vooral op bestaande designs. In de toekomst wil ik meer betrokken zijn bij het begin van het concept, zodat ik ook meer invloed heb op de richting van het ontwerp.
 
-## Week 2
-### Coderen van pagina’s
-
-In deze week zijn we gestart met het bouwen van de website. We verdeelden de taken en spraken af om dagelijks te werken en te pushen naar GitHub.
-
-Ik werkte aan onderdelen zoals pagina’s (bijv. FAQ / detailpagina’s). Dit ging technisch goed, omdat ik al ervaring had met HTML, CSS en JavaScript.
-
-Probleem:
-- Er ontstond verwarring binnen het team over wie welke pagina maakte, waardoor er dubbel werk werd gedaan.
-
-Wat ik heb geleerd:
-- Duidelijke taakverdeling is essentieel
-- Communicatie voorkomt frustratie en tijdverlies
-
-Reflectie:
-Ik had dit zelf eerder kunnen voorkomen door duidelijker te communiceren wat ik aan het doen was.
-
-## Week 3
-### Overgang naar backend
-
-In week 3 zijn we begonnen met het koppelen van de frontend aan de backend. We zijn gaan werken met Node.js en MongoDB.
-
-Ook hebben we onze bestanden omgezet naar .ejs, zodat we met partials konden werken. Dit maakte de code overzichtelijker.
-
-Wat ik heb geleerd:
-- Werken met templates (EJS)
-- Het koppelen van frontend en backend
-- Structuur aanbrengen in code
 
 ## Samenwerken met Git
 
