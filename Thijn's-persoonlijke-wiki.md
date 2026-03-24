@@ -137,6 +137,9 @@ Daarnaast was er binnen het team sprake van continue communicatie over ontwerp- 
 ## Professioneel & georganiseerd ontwerpen
 Om het project gestructureerd te laten verlopen, hebben we gebruikgemaakt van GitHub als centrale plek voor onze code en documentatie. Hierin hielden we onze voortgang bij en werkten we samen via branches en pull requests. Ook maakte we gebruik van de projects in github, hier hebben we taken die nog gedaan moesten worden bijgehouden voor een duidelijke planning.
 
+<img width="1000" height="auto" alt="Screenshot 2026-03-24 at 12 19 50" src="https://github.com/user-attachments/assets/11eb4844-e387-4fa6-ac39-af1b05de8974" />
+
+
 We maakten gebruik van een duidelijke werkwijze waarbij taken werden verdeeld binnen het team en iedereen verantwoordelijk was voor zijn eigen onderdelen. Door deze structuur konden we overzicht houden en effectief samenwerken aan het project.
 
 
