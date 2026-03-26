@@ -9,8 +9,26 @@ frontend pagina’s bouwen
 het ontwikkelen van het Artists CMS (backend gedeelte)
 (foto teamoverleg of eerste schets van het projectidee)
 
-## Week 1
-In de eerste week moesten we als team bedenken wat voor een website we gingen maken. We waren er best snel uit want Thijn en ik hadden een tijd terug al een idee om een eigen House evenement op te richten. Toen we te horen kregen dat we bij Tech samen zouden kunnen werken aan een website met daarbij ook backend hadden we direct bedacht om in deze tijd een website op te richten voor ons eigen evenement. Dit idee hebben we voorgelegd bij Finn & Tin en die vonden dat ook wel een leuk idee. Ook bespraken we al wie welk gedeelte van de backend zou gaan maken. Ik zou verantwoordelijk zijn voor het maken van een werkende API op onze website. Het idee waar Ivo mee kwam was dat we misschien een weer API konden integreren, uiteindelijk in week 4 kwamen we erachter dat dit eigenlijk niet genoeg zou zijn voor mijn backend gedeelte dus hebben we uiteindelijk iets anders bedacht voor mijn backend gedeelte dat zal ik bij week 4 toelichten!
+## Competenties;
+## 1. Oriënteren & Begrijpen
+Begin van het project
+In het begin moesten we als team bedenken wat voor website we wilden maken. We waren hier eigenlijk vrij snel uit, omdat Thijn en ik al eerder hadden gesproken over een eigen house-event. Daardoor voelde het project meteen serieus en realistisch.
+We zijn samen gaan nadenken over vragen zoals:
+Welke pagina’s heeft een evenementenwebsite nodig?
+Wat moet een bezoeker kunnen doen op de website?
+Welke dingen moeten wij zelf kunnen aanpassen via een CMS?
+Door hierover te praten kregen we een duidelijk beeld van wat we wilden bouwen.
+(foto brainstorm of whiteboard met ideeën)
+
+Eerste technische idee
+Mijn eerste idee voor de backend was om een weer-API toe te voegen bij dit idee had Ivo geholpen. Dat leek mij leuk, omdat het weer natuurlijk invloed heeft op evenementen. Later kwamen we erachter dat dit eigenlijk te klein was als backendopdracht.
+Daarom heb ik opnieuw gekeken naar wat beter bij mijn rol zou passen. Ik wilde iets maken dat echt onderdeel werd van de website zelf. Zo ontstond het idee om een systeem te bouwen waarmee je artiesten kan toevoegen via een CMS.
+Hier leerde ik dat je soms je eerste idee moet loslaten om tot een betere oplossing te komen.
+Denken vanuit de gebruiker
+We dachten ook na over de bezoekers van de website. Bezoekers willen snel zien welke artiesten optreden en meteen een gevoel krijgen bij het evenement.
+Daarom wilde ik dat artiesten niet alleen als tekst zichtbaar waren, maar dat er ook iets interactiefs gebeurde wanneer je eroverheen hovert.
+(foto artiestenpagina ontwerp in Figma)
+
 
 ### Prototype bouwen in Figma
 We begonnen met het maken van een Hi-Fi prototype in Figma. Hierin hebben we alle pagina's die we dachten nodig te hebben uitgewerkt, zodat we wisten hoe we het gingen coderen uiteindelijk en dat iedereen wel een beetje dezelfde huisstijl aanhield. Daarom hadden we ook een huisstijlblad gemaakt in Figma, zodat iedereen hier kon kijken welke Fonts, Kleuren, etc. we konden gebruiken. We werkten naast de pagina's ook de hamburger menu's uit en het dashboard voor de backend. Thijn en ik hadden samen de pagina's voor de evenementen overzicht gemaakt, en de detail pagina van de evenementen zodra je dus op een evenement klikt. Ik maakte de FAQ pagina, Huisregels pagina, Artiesten pagina, Contact pagina & de pre-register pagina.
