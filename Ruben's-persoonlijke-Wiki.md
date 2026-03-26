@@ -55,6 +55,58 @@ je daar een foto bij uploadt;
 die foto verschijnt wanneer je over de naam hovert.
 Zo werd backend direct gekoppeld aan design en gebruikerservaring.
 
+### ## Backend — Artists CMS
+Dit was mijn grootste onderdeel binnen het project.
+Ik heb een systeem gebouwd waarmee je artiesten kan beheren via het CMS.
+Je kan:
+artiest toevoegen
+artiest aanpassen
+artiest verwijderen
+Elke artiest heeft een naam en een foto.
+Foto uploaden
+Voor het uploaden van foto’s gebruikte ik Multer. Dit zorgt ervoor dat bestanden via een formulier naar de server gestuurd kunnen worden.
+
+### Wat er gebeurt:
+de foto wordt opgeslagen in public/uploads/artists/;
+elke upload krijgt een unieke naam;
+het pad naar de foto wordt opgeslagen in MongoDB.
+Als je een artiest bewerkt hoef je niet verplicht een nieuwe foto te uploaden. Als je dat niet doet blijft de oude gewoon bestaan.
+(foto CMS artiest toevoegen)
+
+### Routes maken
+In artists.js heb ik routes gemaakt voor:
+artiesten ophalen
+nieuwe artiest aanmaken
+artiest bewerken
+artiest verwijderen
+Hiervoor gebruikte ik ObjectId zodat MongoDB wist welke artiest aangepast moest worden.
+Toen dit werkte voelde het voor mij alsof ik voor het eerst echt een complete backend feature had gemaakt.
+
+### Dynamische artiestenpagina
+Daarna heb ik de artiestenpagina gekoppeld aan de database.
+De namen stonden niet meer hardcoded in HTML maar kwamen automatisch uit de database.
+De layout:
+5 artiesten per rij
+puntjes tussen namen
+afwisselende kleuren
+Dit heb ik gemaakt met een forEach loop en index % 5.
+(foto artiestenlijst op website)
+
+### Hover effect en animatie
+Het leukste gedeelte vond ik het hover effect.
+Wanneer je over een artiestnaam gaat:
+verschijnt de artiestfoto bij je muis;
+volgt de foto je cursor;
+komt de afbeelding soepel in beeld.
+Ik gebruikte hiervoor requestAnimationFrame zodat de beweging vloeiend aanvoelt.
+
+Ook maakte ik dat:
+de actieve artiest wit wordt;
+andere namen achter de foto verdwijnen;
+alles netjes zichtbaar blijft met z-index.
+Dit was technisch best lastig maar uiteindelijk werkte het precies zoals ik wilde.
+(foto hover effect met artiestfoto)
+
 ## 3. Prototypen & Uitwerken
 ### Frontend pagina’s bouwen
 Na het prototype zijn we begonnen met coderen. Ik heb meerdere pagina’s gebouwd en gestyled.
