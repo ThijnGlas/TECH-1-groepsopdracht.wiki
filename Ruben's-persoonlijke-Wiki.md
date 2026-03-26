@@ -29,6 +29,32 @@ We dachten ook na over de bezoekers van de website. Bezoekers willen snel zien w
 Daarom wilde ik dat artiesten niet alleen als tekst zichtbaar waren, maar dat er ook iets interactiefs gebeurde wanneer je eroverheen hovert.
 (foto artiestenpagina ontwerp in Figma)
 
+## 2. Conceptualiseren & Verbeelden
+### Wireframes en prototype maken
+Voordat we begonnen met coderen hebben we eerst een Hi-Fi prototype gemaakt in Figma. Ik heb hier actief aan meegewerkt. Dit hielp ons enorm omdat we eerst konden zien hoe de website eruit zou gaan zien voordat we code gingen schrijven.
+Ik werkte mee aan onder andere:
+FAQ pagina
+Huisregels pagina
+Artiesten pagina
+Contact pagina
+Pre-register pagina
+Event detail pagina
+We maakten ook een huisstijlblad met kleuren, fonts en stijlafspraken. Hierdoor bleef de website overal hetzelfde aanvoelen.
+(foto Figma overzicht van alle pagina’s)
+
+Door eerst te ontwerpen wisten we:
+hoe de navigatie werkte;
+welke pagina’s iedereen ging bouwen;
+hoe de website eruit moest zien.
+Dit maakte het coderen later veel overzichtelijker.
+
+### Idee voor de artiestenfeature
+Tijdens het ontwerpen bedacht ik dat het vet zou zijn als:
+je artiesten in het CMS kan toevoegen;
+je daar een foto bij uploadt;
+die foto verschijnt wanneer je over de naam hovert.
+Zo werd backend direct gekoppeld aan design en gebruikerservaring.
+
 
 ### Prototype bouwen in Figma
 We begonnen met het maken van een Hi-Fi prototype in Figma. Hierin hebben we alle pagina's die we dachten nodig te hebben uitgewerkt, zodat we wisten hoe we het gingen coderen uiteindelijk en dat iedereen wel een beetje dezelfde huisstijl aanhield. Daarom hadden we ook een huisstijlblad gemaakt in Figma, zodat iedereen hier kon kijken welke Fonts, Kleuren, etc. we konden gebruiken. We werkten naast de pagina's ook de hamburger menu's uit en het dashboard voor de backend. Thijn en ik hadden samen de pagina's voor de evenementen overzicht gemaakt, en de detail pagina van de evenementen zodra je dus op een evenement klikt. Ik maakte de FAQ pagina, Huisregels pagina, Artiesten pagina, Contact pagina & de pre-register pagina.
