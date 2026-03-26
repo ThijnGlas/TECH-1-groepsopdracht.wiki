@@ -55,7 +55,7 @@ je daar een foto bij uploadt;
 die foto verschijnt wanneer je over de naam hovert.
 Zo werd backend direct gekoppeld aan design en gebruikerservaring.
 
-### ## Backend — Artists CMS
+### Backend Artists CMS
 Dit was mijn grootste onderdeel binnen het project.
 Ik heb een systeem gebouwd waarmee je artiesten kan beheren via het CMS.
 Je kan:
