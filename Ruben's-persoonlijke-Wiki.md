@@ -1,5 +1,14 @@
 # Wiki Ruben Verhoeven
 
+## Introductie
+Tijdens het Tech-project heb ik samen met mijn team gewerkt aan een website voor een house-evenement. Het idee hiervoor kwam omdat Thijn en ik al langer het plan hadden om ooit zelf een evenement te organiseren. Toen we hoorden dat we een website mochten bouwen mét backend, vonden we dit een goede kans om dat idee echt uit te werken.
+In deze wiki beschrijf ik mijn ontwikkeling aan de hand van de competenties. Ik vertel wat ik heb gedaan, wat ik heb geleerd en hoe ik binnen het team heb gewerkt.
+Mijn rol binnen het project was:
+meewerken aan wireframes en het prototype voordat we gingen coderen
+frontend pagina’s bouwen
+het ontwikkelen van het Artists CMS (backend gedeelte)
+(foto teamoverleg of eerste schets van het projectidee)
+
 ## Week 1
 In de eerste week moesten we als team bedenken wat voor een website we gingen maken. We waren er best snel uit want Thijn en ik hadden een tijd terug al een idee om een eigen House evenement op te richten. Toen we te horen kregen dat we bij Tech samen zouden kunnen werken aan een website met daarbij ook backend hadden we direct bedacht om in deze tijd een website op te richten voor ons eigen evenement. Dit idee hebben we voorgelegd bij Finn & Tin en die vonden dat ook wel een leuk idee. Ook bespraken we al wie welk gedeelte van de backend zou gaan maken. Ik zou verantwoordelijk zijn voor het maken van een werkende API op onze website. Het idee waar Ivo mee kwam was dat we misschien een weer API konden integreren, uiteindelijk in week 4 kwamen we erachter dat dit eigenlijk niet genoeg zou zijn voor mijn backend gedeelte dus hebben we uiteindelijk iets anders bedacht voor mijn backend gedeelte dat zal ik bij week 4 toelichten!
 
