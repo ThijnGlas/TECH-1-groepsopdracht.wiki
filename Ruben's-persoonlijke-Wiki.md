@@ -118,7 +118,83 @@ Dat was een goede les in samenwerken en plannen.
 Ik zat alleen in de les zonder teamgenoten, en ik er echt niet uit hoe dit kon, maar ik kon het ook niet aan me teamgenoten vragen. Toen heb ik hulp gevraagd aan Ivo. Ik had namelijk een probleem bij een pagina, we hebben namenlijk partials gemaakt voor de header en footer, zodat als we iets wilde aanpassen aan de header en footer we dit maar op 1 plek hoefden te doen en dus niet op elke pagina. Op een gegeven moment had ik de pre-register pagina gecodeerd. Hierbij had ik de partial code van de header in de body gezet boven de main. Op elke pagina gebruikten we dezelfde code voor de partial logisch natuurlijk maar op een pagina werkte de partial code wel, maar miste ik de hamburger button rechtsboven in de pagina. Ik vond dit gek en heb toen een aantal keer opnieuw de partial code gecheckt maar het lag niet aan de code van de partial hierin stond namelijk de wel de hamburger button. Dus er was een ander probleem maar ik kwam er zelf niet uit. En mijn teamgenoten waren ook niet aanwezig in de les, dus toen heb ik hulp gevraagd aan Ivo. Ivo ging samen met mij in de browser kijken via de inspector en hier zagen we wel door over de button heen te hoveren dat de button er wel stond maar dat deze niet zichtbaar werd. Na best een tijdje naar verschillende CSS code's te kijken kwam ook Ivo er niet direct uit, maar hij had me wel een goeie tip gegeven dat ik met /* */ code uit kon commenten en zo kon kijken in welk stukje CSS de fout zat, waardoor de hamburger button niet zichtbaar was. Zo ging ik zelf verder met steeds dingen uit commenten totdat de button zichtbaar werd. Toen werd me eindelijk duidelijk dat ik op de pre-zeg pagina een button had voor het indienen van je e-mail, en op deze button had ik een margin bottom staan, waardoor de button naar boven de header werd geschoven en zo niet zichtbaar was. dus toen heb ik voor de button waar ik deze margin-bottom wilde hebben een class gemaakt, zodat de code alleen voor die button zal gelden en hierdoor was me probleem opgelost.
 
 ## 4. Evalueren
-(Deze sectie vul ik later aan met evaluaties en feedbackmomenten.)
+
+Tijdens het ontwikkelen van mijn onderdelen heb ik regelmatig getest of alles goed bleef werken. Vooral bij het bouwen van het Artists CMS was dit belangrijk, omdat frontend, backend en database allemaal met elkaar verbonden zijn.
+
+### Testen tijdens ontwikkeling
+
+Ik heb mijn functionaliteiten vooral getest door zelf verschillende situaties uit te proberen, zoals:
+
+* een artiest toevoegen met en zonder foto;
+* een artiest aanpassen zonder nieuwe afbeelding te uploaden;
+* controleren of artiesten correct uit de database werden opgehaald;
+* kijken of de artiestenpagina automatisch werd bijgewerkt na wijzigingen.
+
+Door dit steeds tussendoor te testen kon ik fouten snel ontdekken en oplossen voordat ze grotere problemen werden.
+
+(foto artiest toevoegen in CMS)
+
+
+### Debuggen en verbeteren
+
+Tijdens het project liep ik tegen meerdere problemen aan. Een voorbeeld hiervan was het probleem met de header waarbij de hamburgerbutton niet zichtbaar was.
+
+Samen met Ivo heb ik dit onderzocht via de browser inspector. Uiteindelijk bleek dat een margin-bottom van een andere button de header omhoog duwde. Door systematisch CSS uit te commenten vond ik de oorzaak.
+
+Hierdoor leerde ik:
+
+* problemen stap voor stap analyseren;
+* niet meteen aannames doen;
+* gebruik maken van developer tools.
+
+(foto debug moment in browser inspector)
+
+
+### Evaluatie van backend functionaliteit
+
+Bij het bouwen van het Artists CMS heb ik gecontroleerd of:
+
+* uploads correct werden opgeslagen;
+* oude foto's behouden bleven bij edits;
+* routes goed werkten;
+* database queries geen errors gaven.
+
+Toen alles werkte heb ik getest of de artiestenpagina automatisch data uit de database haalde in plaats van hardcoded content.
+
+Dit bevestigde dat mijn backend en frontend goed samenwerkten.
+
+(foto werkende artiestenpagina)
+
+
+### Feedback verwerken
+
+Tijdens feedbackmomenten kreeg ik onder andere te horen dat documentatie en de wiki belangrijker waren dan ik eerst dacht. Ik was vooral bezig met coderen en begon daardoor te laat aan mijn wiki.
+
+Na deze feedback ben ik mijn werk beter gaan documenteren en ben ik mijn proces gaan beschrijven.
+
+
+### Reflectie
+
+Wat ging goed:
+
+* zelfstandig testen tijdens het bouwen;
+* fouten opsporen via inspect tools;
+* een complete feature werkend krijgen van CMS tot frontend.
+
+Wat kan beter:
+
+* eerder starten met documentatie;
+* vaker tussentijdse feedback vragen.
+
+
+### Verbeteringen voor een volgende iteratie
+
+Als ik het project opnieuw zou doen zou ik:
+
+* eerder gebruikerstesten uitvoeren;
+* testmomenten bewuster plannen;
+* mijn werk sneller documenteren zodat evalueren makkelijker wordt.
+
 
 ## 5. Samen Ontwerpen
 ### Samenwerking
