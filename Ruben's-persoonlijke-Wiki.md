@@ -112,7 +112,7 @@ de actieve artiest wit wordt;
 andere namen achter de foto verdwijnen;
 alles netjes zichtbaar blijft met z-index.
 Dit was technisch best lastig maar uiteindelijk werkte het precies zoals ik wilde.
-<img width="1440" height="742" alt="Scherm­afbeelding 2026-03-31 om 15 07 41" src="https://github.com/user-attachments/assets/0804d115-82aa-448e-8839-8f0824317963" />
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 07 41" src="https://github.com/user-attachments/assets/0804d115-82aa-448e-8839-8f0824317963" />
 
 
 ## 3. Prototypen & Uitwerken
