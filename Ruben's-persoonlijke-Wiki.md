@@ -61,12 +61,12 @@ Zo werd backend direct gekoppeld aan design en gebruikerservaring.
 Dit was mijn grootste onderdeel binnen het project.
 Ik heb een systeem gebouwd waarmee je artiesten kan beheren via het CMS.
 Je kan:
-artiest toevoegen
-artiest aanpassen
-artiest verwijderen
-Elke artiest heeft een naam en een foto.
-Foto uploaden
-Voor het uploaden van foto’s gebruikte ik Multer. Dit zorgt ervoor dat bestanden via een formulier naar de server gestuurd kunnen worden.
+* artiest toevoegen
+* artiest aanpassen
+* artiest verwijderen
+* Elke artiest heeft een naam en een foto.
+* Foto uploaden
+* Voor het uploaden van foto’s gebruikte ik Multer. Dit zorgt ervoor dat bestanden via een formulier naar de server gestuurd kunnen worden.
 
 <img width="716" height="486" alt="Scherm­afbeelding 2026-03-31 om 15 16 43" src="https://github.com/user-attachments/assets/5c1e056a-3eb8-47a9-be72-98ecb93ab0dd" />
 
