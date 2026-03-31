@@ -40,6 +40,7 @@ Contact pagina
 Pre-register pagina
 Event detail pagina
 We maakten ook een huisstijlblad met kleuren, fonts en stijlafspraken. Hierdoor bleef de website overal hetzelfde aanvoelen.
+
 <img width="641" height="480" alt="Scherm­afbeelding 2026-03-31 om 15 03 30" src="https://github.com/user-attachments/assets/ca5f52b5-797b-4053-a9be-31e00236e65b" />
 
 
@@ -72,7 +73,7 @@ de foto wordt opgeslagen in public/uploads/artists/;
 elke upload krijgt een unieke naam;
 het pad naar de foto wordt opgeslagen in MongoDB.
 Als je een artiest bewerkt hoef je niet verplicht een nieuwe foto te uploaden. Als je dat niet doet blijft de oude gewoon bestaan.
-<img width="1440" height="743" alt="Scherm­afbeelding 2026-03-31 om 15 04 19" src="https://github.com/user-attachments/assets/6e678260-bfce-4507-b97e-4b0004e3467b" />
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 04 19" src="https://github.com/user-attachments/assets/6e678260-bfce-4507-b97e-4b0004e3467b" />
 <img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 04 57" src="https://github.com/user-attachments/assets/12c09b68-23b9-4b06-a746-e44562060f7e" />
 
 
