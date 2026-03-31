@@ -158,7 +158,7 @@ https://github.com/ThijnGlas/TECH-1-groepsopdracht/pulls?q=is%3Apr+is%3Aclosed
 
 Ook kregen we nog feedback over dat onze package.json nog niet helemaal top was. Dit heb ik nog opgepakt om hier een verbetering in te maken.
 
-Dit was eerst de package.json:
+Dit was eerst de package.json:<br>
 <img width="642" height="738" alt="Screenshot 2026-03-24 at 12 29 45" src="https://github.com/user-attachments/assets/4b13632a-1adc-4a4f-93ee-bcdfac040691" />
 
 En dit is de verbeterde versie:
