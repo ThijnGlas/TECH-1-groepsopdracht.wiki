@@ -58,3 +58,13 @@ Wat moet er in een individuele logboek staan? Zodat het makkelijk overgezet kan 
 - Hoogte punt tijdens het project van waar je het meest 
 
 
+##week 5 
+###Filter functie op de evenement pagina maken
+Voor dat ik de filter functie werkend kon maken, moest ik in ieder geval alle data hebben die ik kan filteren. Hiervoor had ik verschillende data laten maken via de cms create event page vanuit die pagina sturen we data als locatie, evenement naam en datums op naar de database. Het idee is nu dat we op de evenementen pagina de filter functie de opties van filteren zich automatisch aanpast op beschikbare locaties. Dus als er alleen evenementen van amsterdam in de database zitten, dan zien we als gebruiker alleen de filter optie amsterdam. Zo voorkomen we dat we constant locaties moeten toevoegen en scheelt ons minder veel moeite als we bijvoorbeeld nog een nieuwe locatie erbij komt. 
+Dus kortaf: 
+- de filter opties komen uit de database 
+- Als er een nieuwe locatie wordt toegevoegd -> verschijnt automatisch in de filter 
+- de gebruiker kan dan filteren op beschikbare locaties. 
+
+
+
