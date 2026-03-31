@@ -73,7 +73,7 @@ elke upload krijgt een unieke naam;
 het pad naar de foto wordt opgeslagen in MongoDB.
 Als je een artiest bewerkt hoef je niet verplicht een nieuwe foto te uploaden. Als je dat niet doet blijft de oude gewoon bestaan.
 <img width="1440" height="743" alt="Scherm­afbeelding 2026-03-31 om 15 04 19" src="https://github.com/user-attachments/assets/6e678260-bfce-4507-b97e-4b0004e3467b" />
-<img width="1438" height="746" alt="Scherm­afbeelding 2026-03-31 om 15 04 57" src="https://github.com/user-attachments/assets/12c09b68-23b9-4b06-a746-e44562060f7e" />
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 04 57" src="https://github.com/user-attachments/assets/12c09b68-23b9-4b06-a746-e44562060f7e" />
 
 
 ### Routes maken
@@ -95,7 +95,7 @@ afwisselende kleuren
 Dit heb ik gemaakt met een forEach loop en index % 5.
 <img width="685" height="490" alt="Scherm­afbeelding 2026-03-31 om 15 06 43" src="https://github.com/user-attachments/assets/331ddb6a-d19e-44ac-b0c1-3c392a76bed1" />
 
-<img width="1440" height="742" alt="Scherm­afbeelding 2026-03-31 om 15 05 45" src="https://github.com/user-attachments/assets/a920a109-7316-46a0-a0a9-a920150fc7b6" />
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 05 45" src="https://github.com/user-attachments/assets/a920a109-7316-46a0-a0a9-a920150fc7b6" />
 
 
 
