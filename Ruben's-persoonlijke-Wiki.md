@@ -68,6 +68,9 @@ Elke artiest heeft een naam en een foto.
 Foto uploaden
 Voor het uploaden van foto’s gebruikte ik Multer. Dit zorgt ervoor dat bestanden via een formulier naar de server gestuurd kunnen worden.
 
+<img width="716" height="486" alt="Scherm­afbeelding 2026-03-31 om 15 16 43" src="https://github.com/user-attachments/assets/5c1e056a-3eb8-47a9-be72-98ecb93ab0dd" />
+
+
 ### Wat er gebeurt:
 de foto wordt opgeslagen in public/uploads/artists/;
 elke upload krijgt een unieke naam;
