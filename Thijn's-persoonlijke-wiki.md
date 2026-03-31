@@ -29,7 +29,7 @@ PHP is prima voor gewone websites. Het werkt snel per aanvraag en is stabiel. Vo
 
 Node.js is sterker als er veel gebruikers tegelijk zijn. Omdat het meerdere requests tegelijk kan verwerken zonder steeds opnieuw te starten, is het beter schaalbaar. Daarom wordt het vaak gebruikt voor API’s of apps met veel interactie. Een nadeel is dat zware berekeningen de boel kunnen vertragen, omdat alles op één hoofdproces draait.
 
-**Security**
+**Security**<br>
 Bij beide talen hangt security vooral af van hoe je code schrijft. PHP heeft veel ingebouwde functies en bestaat al lang, dus er zijn veel oplossingen en voorbeelden.
 
 Bij Node.js gebruik je vaak packages om dingen veilig te maken. Bijvoorbeeld bcrypt voor wachtwoorden en xss om invoer schoon te maken. Dat werkt goed, maar je moet zelf wel weten wat je doet en alles goed instellen.
