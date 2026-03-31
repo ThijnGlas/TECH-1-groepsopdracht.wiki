@@ -144,7 +144,11 @@ Tijdens het ontwikkelen van mijn functionaliteiten heb ik continu getest of alle
 
 Daarnaast heb ik feedback ontvangen van de docent over de package.json. Deze moest professioneler worden ingericht door een juiste licentie te kiezen en de metadata correct in te vullen. Op basis van deze feedback heb ik de package.json aangepast, waardoor het project beter voldoet aan de professionele standaarden.
 
-FOTO VAN PACKAGE.JSON MOET NOG KOMEN
+Dit was eerst de package.json:<br>
+<img width="642" height="738" alt="Screenshot 2026-03-24 at 12 29 45" src="https://github.com/user-attachments/assets/4b13632a-1adc-4a4f-93ee-bcdfac040691" />
+
+En dit is de verbeterde versie:
+<img width="1191" height="620" alt="Screenshot 2026-03-24 at 12 43 37" src="https://github.com/user-attachments/assets/3979fef4-bbc4-42b1-82d4-4d4a721bc1b6" />
 
 Tijdens het ontwikkelen liepen we tegen een probleem aan waarbij slechts één gebruiker kon inloggen en gebruikers niet correct uit de database werden opgehaald. 
 
@@ -155,14 +159,6 @@ Na verder onderzoek bleek het probleem te liggen in de configuratie van het .env
 Daarnaast heb ik gedurende het project meerdere technische problemen opgelost, zoals fouten die ontstonden door mergeconflicten of onvolledig werkende pagina’s. Door deze problemen systematisch te analyseren en op te lossen, heb ik de stabiliteit van de applicatie verbeterd.
 
 https://github.com/ThijnGlas/TECH-1-groepsopdracht/pulls?q=is%3Apr+is%3Aclosed
-
-Ook kregen we nog feedback over dat onze package.json nog niet helemaal top was. Dit heb ik nog opgepakt om hier een verbetering in te maken.
-
-Dit was eerst de package.json:<br>
-<img width="642" height="738" alt="Screenshot 2026-03-24 at 12 29 45" src="https://github.com/user-attachments/assets/4b13632a-1adc-4a4f-93ee-bcdfac040691" />
-
-En dit is de verbeterde versie:
-<img width="1191" height="620" alt="Screenshot 2026-03-24 at 12 43 37" src="https://github.com/user-attachments/assets/3979fef4-bbc4-42b1-82d4-4d4a721bc1b6" />
 
 
 ## Samen ontwerpen
