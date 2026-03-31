@@ -1,24 +1,23 @@
 # Wiki Ruben Verhoeven
 
 ## Introductie
-Tijdens het Tech-project heb ik samen met mijn team gewerkt aan een website voor een house-evenement. Het idee hiervoor kwam omdat Thijn en ik al langer het plan hadden om ooit zelf een evenement te organiseren. Toen we hoorden dat we een website mochten bouwen mét backend, vonden we dit een goede kans om dat idee echt uit te werken.
+Tijdens het project TECH heb ik samen met mijn team gewerkt aan een website voor een house-evenement. Het idee hiervoor kwam omdat Thijn en ik al langer het plan hadden om ooit zelf een evenement te organiseren. Toen we hoorden dat we een website mochten bouwen mét backend, vonden we dit een goede kans om dat idee echt uit te werken.
 In deze wiki beschrijf ik mijn ontwikkeling aan de hand van de competenties. Ik vertel wat ik heb gedaan, wat ik heb geleerd en hoe ik binnen het team heb gewerkt.
 Mijn rol binnen het project was:
-meewerken aan wireframes en het prototype voordat we gingen coderen
-frontend pagina’s bouwen
-het ontwikkelen van het Artists CMS (backend gedeelte)
-(foto teamoverleg of eerste schets van het projectidee)
+* meewerken aan wireframes en het prototype voordat we gingen coderen
+* frontend pagina’s bouwen
+* het ontwikkelen van het Artists CMS (backend gedeelte)
+
 
 ## Competenties;
 ## 1. Oriënteren & Begrijpen
 Begin van het project
 In het begin moesten we als team bedenken wat voor website we wilden maken. We waren hier eigenlijk vrij snel uit, omdat Thijn en ik al eerder hadden gesproken over een eigen house-event. Daardoor voelde het project meteen serieus en realistisch.
 We zijn samen gaan nadenken over vragen zoals:
-Welke pagina’s heeft een evenementenwebsite nodig?
 Wat moet een bezoeker kunnen doen op de website?
 Welke dingen moeten wij zelf kunnen aanpassen via een CMS?
 Door hierover te praten kregen we een duidelijk beeld van wat we wilden bouwen.
-(foto brainstorm of whiteboard met ideeën)
+<img width="713" height="187" alt="Scherm­afbeelding 2026-03-31 om 14 57 13" src="https://github.com/user-attachments/assets/a3b58127-1c7b-4ff6-b0c8-418c671d9377" />
 
 Eerste technische idee
 Mijn eerste idee voor de backend was om een weer-API toe te voegen bij dit idee had Ivo geholpen. Dat leek mij leuk, omdat het weer natuurlijk invloed heeft op evenementen. Later kwamen we erachter dat dit eigenlijk te klein was als backendopdracht.
@@ -27,7 +26,8 @@ Hier leerde ik dat je soms je eerste idee moet loslaten om tot een betere oploss
 Denken vanuit de gebruiker
 We dachten ook na over de bezoekers van de website. Bezoekers willen snel zien welke artiesten optreden en meteen een gevoel krijgen bij het evenement.
 Daarom wilde ik dat artiesten niet alleen als tekst zichtbaar waren, maar dat er ook iets interactiefs gebeurde wanneer je eroverheen hovert.
-(foto artiestenpagina ontwerp in Figma)
+<img width="864" height="619" alt="Scherm­afbeelding 2026-03-31 om 15 01 40" src="https://github.com/user-attachments/assets/62f2f004-052e-4902-98e1-467937bdbe5a" />
+
 
 ## 2. Conceptualiseren & Verbeelden
 ### Wireframes en prototype maken
@@ -40,7 +40,8 @@ Contact pagina
 Pre-register pagina
 Event detail pagina
 We maakten ook een huisstijlblad met kleuren, fonts en stijlafspraken. Hierdoor bleef de website overal hetzelfde aanvoelen.
-(foto Figma overzicht van alle pagina’s)
+<img width="641" height="480" alt="Scherm­afbeelding 2026-03-31 om 15 03 30" src="https://github.com/user-attachments/assets/ca5f52b5-797b-4053-a9be-31e00236e65b" />
+
 
 Door eerst te ontwerpen wisten we:
 hoe de navigatie werkte;
@@ -71,7 +72,9 @@ de foto wordt opgeslagen in public/uploads/artists/;
 elke upload krijgt een unieke naam;
 het pad naar de foto wordt opgeslagen in MongoDB.
 Als je een artiest bewerkt hoef je niet verplicht een nieuwe foto te uploaden. Als je dat niet doet blijft de oude gewoon bestaan.
-(foto CMS artiest toevoegen)
+<img width="1440" height="743" alt="Scherm­afbeelding 2026-03-31 om 15 04 19" src="https://github.com/user-attachments/assets/6e678260-bfce-4507-b97e-4b0004e3467b" />
+<img width="1438" height="746" alt="Scherm­afbeelding 2026-03-31 om 15 04 57" src="https://github.com/user-attachments/assets/12c09b68-23b9-4b06-a746-e44562060f7e" />
+
 
 ### Routes maken
 In artists.js heb ik routes gemaakt voor:
@@ -90,7 +93,11 @@ De layout:
 puntjes tussen namen
 afwisselende kleuren
 Dit heb ik gemaakt met een forEach loop en index % 5.
-(foto artiestenlijst op website)
+<img width="685" height="490" alt="Scherm­afbeelding 2026-03-31 om 15 06 43" src="https://github.com/user-attachments/assets/331ddb6a-d19e-44ac-b0c1-3c392a76bed1" />
+
+<img width="1440" height="742" alt="Scherm­afbeelding 2026-03-31 om 15 05 45" src="https://github.com/user-attachments/assets/a920a109-7316-46a0-a0a9-a920150fc7b6" />
+
+
 
 ### Hover effect en animatie
 Het leukste gedeelte vond ik het hover effect.
@@ -105,7 +112,8 @@ de actieve artiest wit wordt;
 andere namen achter de foto verdwijnen;
 alles netjes zichtbaar blijft met z-index.
 Dit was technisch best lastig maar uiteindelijk werkte het precies zoals ik wilde.
-(foto hover effect met artiestfoto)
+<img width="1440" height="742" alt="Scherm­afbeelding 2026-03-31 om 15 07 41" src="https://github.com/user-attachments/assets/0804d115-82aa-448e-8839-8f0824317963" />
+
 
 ## 3. Prototypen & Uitwerken
 ### Frontend pagina’s bouwen
