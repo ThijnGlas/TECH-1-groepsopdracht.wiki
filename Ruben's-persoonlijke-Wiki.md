@@ -124,7 +124,6 @@ Dit was technisch best lastig maar uiteindelijk werkte het precies zoals ik wild
 Na het prototype zijn we begonnen met coderen. Ik heb meerdere pagina’s gebouwd en gestyled.
 In het begin gebeurde het een keer dat ik een pagina maakte die Tin ook al had gebouwd. Omdat hij niet in de les was wist ik dat niet. Daarna hebben we afgesproken dat iedereen zijn naam boven een Figma-pagina zette zodat duidelijk was wie wat deed.
 Dat was een goede les in samenwerken en plannen.
-(foto van eerste gecodeerde pagina)
 
 ### Werken met partials
 Ik zat alleen in de les zonder teamgenoten, en ik er echt niet uit hoe dit kon, maar ik kon het ook niet aan me teamgenoten vragen. Toen heb ik hulp gevraagd aan Ivo. Ik had namelijk een probleem bij een pagina, we hebben namenlijk partials gemaakt voor de header en footer, zodat als we iets wilde aanpassen aan de header en footer we dit maar op 1 plek hoefden te doen en dus niet op elke pagina. Op een gegeven moment had ik de pre-register pagina gecodeerd. Hierbij had ik de partial code van de header in de body gezet boven de main. Op elke pagina gebruikten we dezelfde code voor de partial logisch natuurlijk maar op een pagina werkte de partial code wel, maar miste ik de hamburger button rechtsboven in de pagina. Ik vond dit gek en heb toen een aantal keer opnieuw de partial code gecheckt maar het lag niet aan de code van de partial hierin stond namelijk de wel de hamburger button. Dus er was een ander probleem maar ik kwam er zelf niet uit. En mijn teamgenoten waren ook niet aanwezig in de les, dus toen heb ik hulp gevraagd aan Ivo. Ivo ging samen met mij in de browser kijken via de inspector en hier zagen we wel door over de button heen te hoveren dat de button er wel stond maar dat deze niet zichtbaar werd. Na best een tijdje naar verschillende CSS code's te kijken kwam ook Ivo er niet direct uit, maar hij had me wel een goeie tip gegeven dat ik met /* */ code uit kon commenten en zo kon kijken in welk stukje CSS de fout zat, waardoor de hamburger button niet zichtbaar was. Zo ging ik zelf verder met steeds dingen uit commenten totdat de button zichtbaar werd. Toen werd me eindelijk duidelijk dat ik op de pre-zeg pagina een button had voor het indienen van je e-mail, en op deze button had ik een margin bottom staan, waardoor de button naar boven de header werd geschoven en zo niet zichtbaar was. dus toen heb ik voor de button waar ik deze margin-bottom wilde hebben een class gemaakt, zodat de code alleen voor die button zal gelden en hierdoor was me probleem opgelost.
@@ -144,8 +143,6 @@ Ik heb mijn functionaliteiten vooral getest door zelf verschillende situaties ui
 
 Door dit steeds tussendoor te testen kon ik fouten snel ontdekken en oplossen voordat ze grotere problemen werden.
 
-(foto artiest toevoegen in CMS)
-
 
 ### Debuggen en verbeteren
 
@@ -158,8 +155,6 @@ Hierdoor leerde ik:
 * problemen stap voor stap analyseren;
 * niet meteen aannames doen;
 * gebruik maken van developer tools.
-
-(foto debug moment in browser inspector)
 
 
 ### Evaluatie van backend functionaliteit
@@ -174,8 +169,6 @@ Bij het bouwen van het Artists CMS heb ik gecontroleerd of:
 Toen alles werkte heb ik getest of de artiestenpagina automatisch data uit de database haalde in plaats van hardcoded content.
 
 Dit bevestigde dat mijn backend en frontend goed samenwerkten.
-
-(foto werkende artiestenpagina)
 
 
 ### Feedback verwerken
@@ -217,7 +210,6 @@ wie welke pagina maakte;
 hoe we Git gebruikten;
 hoe onderdelen aan elkaar gekoppeld werden.
 Toen er Git-problemen waren met pullen en pushen moesten we samen uitzoeken hoe branches beter werkten.
-(foto teamwork of GitHub repository)
 
 ### Wat goed ging:
 samen ontwerpen voordat we begonnen;
