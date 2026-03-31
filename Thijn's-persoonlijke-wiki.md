@@ -16,6 +16,37 @@ Uiteindelijk hebben wij gekozen voor de eerste website, omdat deze het beste aan
 We hebben daarna onderzoek gedaan naar de gebruikersbelangen, we hebben onderzocht naar wat 2 verschillende gebruikers nodig zouden hebben van ons product. De feestganger heeft behoefte aan snel overzicht, filters en duidelijke informatie over evenementen.
 De eigenaar wil juist eenvoudig evenementen kunnen toevoegen en beheren. De gebruikers die we hebben onderzocht zijn "de feestganger" en "eigenaar". Verder hebben we nog Job stories gemaakt van de verdere eisen, deze staan in de team wiki.
 
+### Technisch onderzoek tussen PHP en JavaScript voor backend development
+Voor backend development heb ik gekeken naar de verschillen tussen PHP en JavaScript (via Node.js). Ik heb zelf vroeger met PHP gewerkt, maar werk nu met JavaScript voor dit project. Tijdens dit project hebben we gebruik gemaakt van verschillende packages. In de loop van dit project merkte ik dat er wel degelijk een verschil zit tussen deze talen, ookal gebruik je ze voor hetzelfde, backend development.
+
+**Algemene aanpak**
+PHP werkt eigenlijk vrij simpel. Elke keer als iemand een pagina opent, wordt de code uitgevoerd en daarna stopt het weer. Bij een volgende bezoek begint het opnieuw. Dat maakt het overzichtelijk en makkelijk te begrijpen, zeker als je net begint of kleinere projecten maakt.
+
+Bij JavaScript met Node.js werkt dat anders. Daar blijft de server eigenlijk constant draaien en kan hij meerdere dingen tegelijk afhandelen. Met frameworks zoals Express kun je routes en logica opbouwen. Het is flexibeler, maar je moet wel anders nadenken, vooral omdat veel dingen asynchroon gebeuren (dus niet stap voor stap zoals bij PHP).
+
+**Performance en schaalbaarheid**
+PHP is prima voor gewone websites. Het werkt snel per aanvraag en is stabiel. Voor simpele projecten merk je eigenlijk geen problemen.
+
+Node.js is sterker als er veel gebruikers tegelijk zijn. Omdat het meerdere requests tegelijk kan verwerken zonder steeds opnieuw te starten, is het beter schaalbaar. Daarom wordt het vaak gebruikt voor API’s of apps met veel interactie. Een nadeel is dat zware berekeningen de boel kunnen vertragen, omdat alles op één hoofdproces draait.
+
+**Security**
+Bij beide talen hangt security vooral af van hoe je code schrijft. PHP heeft veel ingebouwde functies en bestaat al lang, dus er zijn veel oplossingen en voorbeelden.
+
+Bij Node.js gebruik je vaak packages om dingen veilig te maken. Bijvoorbeeld bcrypt voor wachtwoorden en xss om invoer schoon te maken. Dat werkt goed, maar je moet zelf wel weten wat je doet en alles goed instellen.
+
+**Learning curve **
+PHP vond ik zelf makkelijker om te leren. Je kunt snel iets werkend krijgen zonder al te veel ingewikkelde concepten.
+
+JavaScript met Node.js is lastiger in het begin. Vooral het werken met async code kan verwarrend zijn. Maar als je het eenmaal snapt, werkt het wel fijn. 
+
+
+**Conclusie**
+Als ik alles vergelijk, zie ik dat PHP vooral handig is voor simpele of traditionele websites. Het is duidelijk en makkelijk in gebruik.
+
+JavaScript met Node.js is moderner en flexibeler. Het werkt beter voor grotere projecten, API’s en apps waar veel tegelijk gebeurt. Daarom wordt het tegenwoordig ook vaker gebruikt.
+
+Voor mij persoonlijk denk ik dat ik node vanaf nu wel vaker ga gebruiken. Dit aangezien ik het wel fijn vond om mee te werken. Ik denk wel dat ik PHP nog ga gebruiken voor simpele sites.
+
 
 ## Conceptualiseren & verbeelden
 Op basis van deze job stories ben ik ideeën gaan ontwikkelen voor het concept. Hierbij heb ik nagedacht over hoe zowel de gebruiker als de beheerder (CMS) het systeem zouden gebruiken. 
