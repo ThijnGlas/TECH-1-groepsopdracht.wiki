@@ -61,7 +61,7 @@ Verder heb ik rekening gehouden met de gebruikersbelangen als het gaat om de hui
 <img width="1000" height="auto" alt="Screenshot 2026-03-19 at 14 19 45" src="https://github.com/user-attachments/assets/542b542b-e961-4fbd-a063-03427ecb5fe9" />
 
 
-Verder heb ik nog nagedacht over de volledige CMS-structuur en welke data we moesten opslaan. Zo heb ik overwogen of we een aparte locatietabel nodig hadden. Uiteindelijk heb ik hiervoor gekozen, zodat locaties herbruikbaar zijn en we hier later eenvoudig op kunnen filteren binnen evenementen. 
+Ook heb ik nog nagedacht over de volledige CMS-structuur en welke data we moesten opslaan. Zo heb ik overwogen of we een aparte locatietabel nodig hadden. Uiteindelijk heb ik hiervoor gekozen, zodat locaties herbruikbaar zijn en we hier later eenvoudig op kunnen filteren binnen evenementen. 
 
 Ook moest er iets bedacht worden voor hoe we de lineup gingen toevoegen. Hiervoor heb ik gekozen om een simpele JavaScript-functie te maken waarmee we gemakkelijk namen kunnen toevoegen aan een array en deze vervolgens kunnen opslaan. Hierdoor werd het mogelijk om flexibel meerdere artiesten toe te voegen zonder dat de structuur van de database aangepast hoefde te worden.
 
@@ -131,9 +131,18 @@ De laatste functie die ik heb toegevoegd was het verwijderen van gebruikers. Wan
 
 
 ### Events
-Voor events heb ik eigenlijk dezelfde werkwijze aangehouden alleen is het enige wat anders is de create events.
+Voor events heb ik eigenlijk dezelfde werkwijze aangehouden alleen is het enige wat anders is de create events. Hier heb ik namelijk met frontend js de lineup toevoeg mogelijkheid gemaakt. Hier mee kan je verschillende namen toevoegen en in een array zetten. 
 
-********HIER MOET NOG DINGEN KOMEN, NOG NIET KLAAR**********
+Zie hier de frontend:
+<img width="503" height="156" alt="Screenshot 2026-03-31 at 16 23 29" src="https://github.com/user-attachments/assets/c5b2d244-afb1-4c71-a0c9-2869ae6a08a0" />
+
+En hier de code: 
+<img width="554" height="214" alt="Screenshot 2026-03-31 at 16 24 39" src="https://github.com/user-attachments/assets/82d66555-e404-49ab-a00c-6836d58f0839" />
+
+<img width="806" height="603" alt="Screenshot 2026-03-31 at 16 26 49" src="https://github.com/user-attachments/assets/5ccc07ea-f3a9-4716-a56c-e191c2723862" />
+
+We hebben ook een locaties collectie, hierdoor konden we bij events de juiste HIER MOETEN NOG DINGEN KOMEN:
+_+_+_+_+_+_+_+_+_+_+_+_+_+_+__+++++++++__+_+_+_+_+_++_
 
 Tijdens het ontwikkelen heb ik naast deze dingen ook veel aan de andere pagina’s gewerkt aangezien er op sommige pagina’s problemen waren die lastig op te lossen waren.
 
