@@ -199,7 +199,7 @@ Dit was eerst de package.json:<br>
 <img width="642" height="738" alt="Screenshot 2026-03-24 at 12 29 45" src="https://github.com/user-attachments/assets/4b13632a-1adc-4a4f-93ee-bcdfac040691" />
 
 En dit is de verbeterde versie:
-<img width="1191" height="620" alt="Screenshot 2026-03-24 at 12 43 37" src="https://github.com/user-attachments/assets/3979fef4-bbc4-42b1-82d4-4d4a721bc1b6" />
+<img width="1000" height="auto" alt="Screenshot 2026-03-24 at 12 43 37" src="https://github.com/user-attachments/assets/3979fef4-bbc4-42b1-82d4-4d4a721bc1b6" />
 
 Tijdens het ontwikkelen liepen we tegen een probleem aan waarbij slechts één gebruiker kon inloggen en gebruikers niet correct uit de database werden opgehaald. 
 
