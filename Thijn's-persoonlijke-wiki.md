@@ -178,7 +178,7 @@ Voor events heb ik eigenlijk dezelfde werkwijze aangehouden alleen is het enige 
 Zie hier de frontend:<br>
 <img width="503" height="156" alt="Screenshot 2026-03-31 at 16 23 29" src="https://github.com/user-attachments/assets/c5b2d244-afb1-4c71-a0c9-2869ae6a08a0" />
 
-En hier de code: 
+En hier de code: <br>
 <img width="554" height="214" alt="Screenshot 2026-03-31 at 16 24 39" src="https://github.com/user-attachments/assets/82d66555-e404-49ab-a00c-6836d58f0839" />
 
 <img width="806" height="603" alt="Screenshot 2026-03-31 at 16 26 49" src="https://github.com/user-attachments/assets/5ccc07ea-f3a9-4716-a56c-e191c2723862" />
