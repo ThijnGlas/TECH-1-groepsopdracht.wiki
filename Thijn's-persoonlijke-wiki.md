@@ -175,7 +175,7 @@ De laatste functie die ik heb toegevoegd was het verwijderen van gebruikers. Wan
 ### Events
 Voor events heb ik eigenlijk dezelfde werkwijze aangehouden alleen is het enige wat anders is de create events. Hier heb ik namelijk met frontend js de lineup toevoeg mogelijkheid gemaakt. Hier mee kan je verschillende namen toevoegen en in een array zetten. 
 
-Zie hier de frontend:
+Zie hier de frontend:<br>
 <img width="503" height="156" alt="Screenshot 2026-03-31 at 16 23 29" src="https://github.com/user-attachments/assets/c5b2d244-afb1-4c71-a0c9-2869ae6a08a0" />
 
 En hier de code: 
@@ -183,8 +183,11 @@ En hier de code:
 
 <img width="806" height="603" alt="Screenshot 2026-03-31 at 16 26 49" src="https://github.com/user-attachments/assets/5ccc07ea-f3a9-4716-a56c-e191c2723862" />
 
-We hebben ook een locaties collectie, hierdoor konden we bij events de juiste HIER MOETEN NOG DINGEN KOMEN:
-_+_+_+_+_+_+_+_+_+_+_+_+_+_+__+++++++++__+_+_+_+_+_++_
+We hebben ook een locaties collectie dit heb ik bewust zo bedacht aangezien we hierdoor kunnen filteren op locatie en gemakkelijk locaties kunnen herbruiken. Hiervoor heb ik de code geschreven bij events aanmaken om een select input te gebruiken.
+
+Zie hieronder de code:
+<img width="601" height="296" alt="image" src="https://github.com/user-attachments/assets/b9a6d67e-b56d-4af6-b323-b129c42303bf" />
+
 
 Tijdens het ontwikkelen heb ik naast deze dingen ook veel aan de andere pagina’s gewerkt aangezien er op sommige pagina’s problemen waren die lastig op te lossen waren.
 
