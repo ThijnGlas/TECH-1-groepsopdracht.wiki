@@ -5,7 +5,7 @@ In deze wiki laat ik zien hoe ik de verschillende competenties heb toegepast bin
 
 Binnen het team nam ik een leidende rol aan. Ik was verantwoordelijk voor het beheren van de GitHub-repository, waaronder het mergen van pull requests en het oplossen van mergeconflicten. Daarnaast heb ik meerdere pagina’s ontwikkeld en gewerkt aan de backend.
 
----
+
 
 # Oriënteren en begrijpen
 
@@ -19,7 +19,7 @@ Uiteindelijk hebben wij gekozen voor de eerste website, omdat deze het beste aan
 We hebben daarna onderzoek gedaan naar de gebruikersbelangen, we hebben onderzocht naar wat 2 verschillende gebruikers nodig zouden hebben van ons product. De feestganger heeft behoefte aan snel overzicht, filters en duidelijke informatie over evenementen.
 De eigenaar wil juist eenvoudig evenementen kunnen toevoegen en beheren. De gebruikers die we hebben onderzocht zijn "de feestganger" en "eigenaar". Verder hebben we nog Job stories gemaakt van de verdere eisen, deze staan in de team wiki.
 
----
+
 
 # Conceptualiseren & verbeelden
 
@@ -37,7 +37,7 @@ Daarnaast heb ik een oplossing bedacht voor het toevoegen van een line-up. Door 
 
 (foto van lineup code)
 
----
+
 
 # Prototypen & uitwerken
 
@@ -49,7 +49,7 @@ Hieruit bleek dat het gebruik van EJS-partials efficiënter is, omdat herbruikba
 
 Binnen ons team hebben we een werkwijze afgesproken waarbij we eerst de frontend per pagina ontwikkelden en daarna pas de backend toevoegden. Deze aanpak zorgde ervoor dat we eerst een duidelijk visueel overzicht hadden voordat we de functionaliteit toevoegden.
 
----
+
 
 ## Events pagina
 
@@ -62,7 +62,7 @@ Hierbij heb ik ervoor gezorgd dat:
 
 In het begin liep ik tegen problemen aan omdat de data niet goed overeenkwam (bijvoorbeeld stad vs locatie naam). Hierdoor werkte de filter niet goed. Door dit te debuggen heb ik geleerd hoe belangrijk het is om de juiste data met elkaar te vergelijken.
 
----
+
 
 ## CMS Events pagina (AJAX search)
 
@@ -77,7 +77,7 @@ Dit zorgde voor een betere gebruikerservaring omdat je direct resultaten ziet te
 
 (foto van ajax search)
 
----
+
 
 ## Problemen en leerpunten
 
@@ -89,7 +89,7 @@ Tijdens het ontwikkelen liep ik tegen meerdere problemen aan zoals:
 
 Door deze problemen zelf op te lossen ben ik beter geworden in debuggen en begrijp ik beter hoe frontend en backend samenwerken.
 
----
+
 
 # Samen ontwerpen
 
@@ -101,7 +101,7 @@ We bespraken pull requests samen tijdens de les en via WhatsApp. Hierdoor konden
 
 Ook hielpen we elkaar bij problemen. Wanneer iemand vastliep, keken we samen naar de code. Dit zorgde ervoor dat we sneller oplossingen vonden en van elkaar leerden.
 
----
+
 
 # Professioneel & georganiseerd ontwerpen
 
@@ -118,7 +118,7 @@ Ook maakten we gebruik van GitHub Projects om taken bij te houden.
 
 Hierdoor bleef het project overzichtelijk en wist iedereen wat hij moest doen.
 
----
+
 
 # Vakkundig en onderzoekend ontwerpen
 
@@ -135,7 +135,7 @@ Daarnaast heb ik rekening gehouden met:
 - gebruiksvriendelijkheid  
 - duidelijke structuur  
 
----
+
 
 # Feedback
 
@@ -144,21 +144,20 @@ Daarnaast heb ik rekening gehouden met:
 
 **Tip:** Het zou fijn zijn als Fin zijn werk vaker pusht en het team op de hoogte houdt van wat hij heeft gedaan. Zo blijft de samenwerking duidelijk en overzichtelijk.
 
----
+
 
 ## Feedback aan Thijn
 **Top:** Tijdens de lessen neem je een actieve rol in het plannen van het werk en het verdelen van taken. Hierdoor weet iedereen wat er gedaan moet worden en verloopt de samenwerking gestructureerd.
 
 **Tip:** Probeer naast het verdelen van taken ook regelmatig te checken of iedereen op schema ligt en of iemand hulp nodig heeft. Zo blijft het team nog beter samenwerken.
 
----
+
 
 ## Feedback aan Ruben
 **Top:** Je werkt ideeën van teamgenoten netjes en duidelijk uit. De uitwerking is verzorgd en draagt goed bij aan het eindresultaat.
 
 **Tip:** Probeer vaker zelf initiatief te nemen binnen het project, bijvoorbeeld door zelf met ideeën te komen of taken op te pakken. Zo draag je nog actiever bij aan het teamproces.
 
----
 
 # Afsluiting
 
