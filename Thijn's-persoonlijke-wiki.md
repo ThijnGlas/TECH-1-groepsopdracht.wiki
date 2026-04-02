@@ -47,6 +47,48 @@ JavaScript met Node.js is moderner en flexibeler. Het werkt beter voor grotere p
 
 Voor mij persoonlijk denk ik dat ik node vanaf nu wel vaker ga gebruiken. Dit aangezien ik het wel fijn vond om mee te werken. Ik denk wel dat ik PHP nog ga gebruiken voor simpele sites.
 
+### Onderzoek naar juiste license voor ons project
+Voor dit project heb ik onderzoek gedaan naar verschillende bestaande open-source licenties. Het doel was om een licentie te kiezen die past bij zowel het schoolproject als het feit dat de website daadwerkelijk gebruikt gaat worden voor echte evenementen.
+
+**MIT License**
+
+De MIT License is een veelgebruikte open-source licentie die het toestaat om code vrij te gebruiken, aan te passen en te verspreiden, zelfs voor commerciële doeleinden.
+
+Hoewel deze licentie eenvoudig en flexibel is, bleek deze niet geschikt voor dit project. De reden hiervoor is dat de MIT License anderen toestaat om de code zonder beperkingen te hergebruiken. Dit betekent dat andere de website zouden kunnen kopiëren en gebruiken voor eigen doeleinden, wat niet fijn zou zijn omdat het project ook echt ingezet wordt.
+
+**GNU General Public License (GPL)**
+
+De GPL-licentie is een strengere open-source licentie die vereist dat afgeleide projecten ook open-source moeten blijven.
+
+Hoewel dit enige bescherming zou betekenen, staat het nog steeds toe dat anderen de code gebruiken en aanpassen. Voor dit project is dit niet wat we zoeken, omdat we volledige controle willen behouden over hoe de code wordt gebruikt.
+
+**Apache License 2.0**
+
+De Apache License biedt extra bescherming, zoals patentrechten, en is uitgebreider dan de MIT License.
+
+Toch blijft dit een open-source licentie die het gebruik en aanpassen van de code door anderen toestaat. Hierdoor biedt deze licentie niet de beperking die nodig is voor dit project.
+
+Daarom is gezocht naar een duidelijkere manier om duidelijk aan te geven dat de code niet gebruikt mag worden.
+
+**Gekozen oplossing: Proprietary / UNLICENSED**
+
+Uiteindelijk is gekozen voor een proprietary licentie, oftewel “UNLICENSED”. Dit betekent dat alle rechten bij de makers liggen en dat het gebruik van de code zonder toestemming niet is toegestaan.
+
+Deze keuze is gemaakt omdat het project niet alleen een schoolopdracht is, maar ook daadwerkelijk gebruikt wordt voor echte evenementen. Hierdoor heeft het project een commercieel doel en is het belangrijk om te voorkomen dat anderen de code kunnen kopiëren of hergebruiken.
+
+Daarnaast wordt de code wel gedeeld met docenten voor beoordeling, maar dit valt onder educatief gebruik en niet onder vrije distributie.
+
+**Conclusie**
+
+Op basis van het onderzoek naar verschillende licenties is besloten om geen open-source licentie te gebruiken, maar te kiezen voor een proprietary oplossing.
+
+Deze keuze sluit het beste aan bij het project omdat:
+
+* het project commercieel gebruikt wordt
+* we controle willen houden over de code
+* we willen voorkomen dat anderen het project kopiëren
+* de code alleen bedoeld is voor beoordeling en eigen gebruik
+
 
 ## Conceptualiseren & verbeelden
 Op basis van deze job stories ben ik ideeën gaan ontwikkelen voor het concept. Hierbij heb ik nagedacht over hoe zowel de gebruiker als de beheerder (CMS) het systeem zouden gebruiken. 
