@@ -93,8 +93,12 @@ Deze keuze sluit het beste aan bij het project omdat:
 ## Conceptualiseren & verbeelden
 Op basis van deze job stories ben ik ideeën gaan ontwikkelen voor het concept. Hierbij heb ik nagedacht over hoe zowel de gebruiker als de beheerder (CMS) het systeem zouden gebruiken. 
 
-Voor het CMS heb ik verschillende ideeën bedacht voor hoe we evenementen en gebruikers konden weergeven. Uiteindelijk heb ik gekozen voor een simpele maar duidelijke tabelweergave. Deze keuze heb ik gemaakt omdat een tabel overzichtelijk is, makkelijk schaalbaar en goed aansluit bij de behoeften van de beheerder om snel informatie te kunnen bekijken en beheren.
+Voor het CMS heb ik verschillende ideeën bedacht voor hoe we evenementen en gebruikers konden weergeven. Uiteindelijk heb ik gekozen voor een simpele maar duidelijke tabelweergave. Deze keuze heb ik gemaakt omdat een tabel overzichtelijk is, makkelijk schaalbaar en goed aansluit bij de behoeften van de beheerder om snel informatie te kunnen bekijken en beheren, we wilden ook dat de cms dezelfde stijl heeft, door het uiteindelijk zo te doen hoefen we niet 2 verwschillende data weergaves te maken. De andere optie was om de evenementen hetzelfde te laten zien als de events public pagina (Zie hieronder de twee opties). 
 
+optie 1:<br>
+<img width="575" height="397" alt="image" src="https://github.com/user-attachments/assets/f6e2474b-b707-408e-9a87-0f96394071b1" />
+
+optie 2 (de uiteindelijke versie):
 <img width="1000" height="auto" alt="Screenshot 2026-03-19 at 14 19 26" src="https://github.com/user-attachments/assets/d1d0a592-307f-4d0c-bfb8-d3d9cbac774d" />
 
 
@@ -105,7 +109,7 @@ Verder heb ik rekening gehouden met de gebruikersbelangen als het gaat om de hui
 
 Ook heb ik nog nagedacht over de volledige CMS-structuur en welke data we moesten opslaan. Zo heb ik overwogen of we een aparte locatietabel nodig hadden. Uiteindelijk heb ik hiervoor gekozen, zodat locaties herbruikbaar zijn en we hier later eenvoudig op kunnen filteren binnen evenementen. 
 
-Ook moest er iets bedacht worden voor hoe we de lineup gingen toevoegen. Hiervoor heb ik gekozen om een simpele JavaScript-functie te maken waarmee we gemakkelijk namen kunnen toevoegen aan een array en deze vervolgens kunnen opslaan. Hierdoor werd het mogelijk om flexibel meerdere artiesten toe te voegen zonder dat de structuur van de database aangepast hoefde te worden.
+Er moest ook iets bedacht worden voor hoe we de lineup gingen toevoegen. Hiervoor heb ik gekozen om een simpele JavaScript-functie te maken waarmee we gemakkelijk namen kunnen toevoegen aan een array en deze vervolgens kunnen opslaan. Hierdoor werd het mogelijk om flexibel meerdere artiesten toe te voegen zonder dat de structuur van de database aangepast hoefde te worden.
 
 <img width="284" height="145" alt="Screenshot 2026-03-19 at 14 20 16" src="https://github.com/user-attachments/assets/eb69ffb6-098f-4271-a3eb-3330bbd3a257" />
 
