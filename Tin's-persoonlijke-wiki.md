@@ -57,7 +57,7 @@ Gebruikers willen zekerheid voordat ze geld uitgeven.
 - Ticketverkoop bekijken  
 - Populariteit van feesten zien  
 
----
+
 
 # Conceptualiseren & Verbeelden
 
@@ -110,7 +110,7 @@ Een platform waar:
 - /matches/:matchId  
 - /matches/:matchId/chat  
 
----
+
 
 # Prototypen & Uitwerken
 
@@ -127,30 +127,50 @@ Een platform waar:
 - Ticketinformatie tonen  
 - Detailpagina per event  
 
----
+
 
 # Evalueren
+## Feedback aan Fin 
+- Top: Fin levert goed werk en voert zijn taken netjes uit. De kwaliteit van wat hij oplevert is sterk en draagt goed bij aan het project.
 
-*(Nog geen informatie toegevoegd)*
+- Tip: Het zou fijn zijn als Fin zijn werk vaker pusht en het team op de hoogte houdt van wat hij heeft gedaan. Zo blijft de samenwerking duidelijk en overzichtelijk.
 
----
+
+## Feedback aan Thijn
+- Top: Tijdens de lessen neem je een actieve rol in het plannen van het werk en het verdelen van taken. Hierdoor weet iedereen wat er gedaan moet worden en verloopt de samenwerking gestructureerd.
+
+- Tip: Probeer naast het verdelen van taken ook regelmatig te checken of iedereen op schema ligt en of iemand hulp nodig heeft. Zo blijft het team nog beter samenwerken.
+
+## Feedback aan Ruben
+- Top: Je werkt ideeën van teamgenoten netjes en duidelijk uit. De uitwerking is verzorgd en draagt goed bij aan het eindresultaat.
+
+- Tip: Probeer vaker zelf initiatief te nemen binnen het project, bijvoorbeeld door zelf met ideeën te komen of taken op te pakken. Zo draag je nog actiever bij aan het teamproces.
+
+
 
 # Samen Ontwerpen
+Tijdens dit project hebben we samengewerkt als team om de website te maken. In de lessen hebben we samen gepland wat er gedaan moest worden en hebben we de taken verdeeld. Hierdoor wist iedereen waar hij of zij aan moest werken.
 
-- Taken worden verdeeld binnen het team  
-- Er wordt actief gepland tijdens de lessen  
-- Samenwerking tussen teamleden  
+We hebben ook gekeken naar waar iedereen goed in is. De één werkte meer aan het design en de ander meer aan de code. Hierdoor konden we sneller werken en elkaar helpen waar nodig.
 
----
+Tijdens het project hebben we regelmatig overlegd. We bespraken wat al af was, waar we tegenaan liepen en wat nog beter kon. Hierdoor bleef iedereen op de hoogte van de voortgang.
+
+Ook gaven we elkaar feedback op het werk. Door samen naar elkaars werk te kijken, konden we het verbeteren en zorgen dat het eindresultaat beter werd.
+
+Door deze manier van samenwerken verliep het project overzichtelijk en wist iedereen wat er moest gebeuren.
 
 # Professioneel & Georganiseerd Ontwerpen
 
-- Gebruik van duidelijke URL-structuur  
-- Werken met routes en backend structuur  
-- Gebruik van planning en taakverdeling  
-- Werken met Git (pushen en samenwerken)  
+Tijdens dit project heb ik gestructureerd gewerkt aan het ontwikkelen van de website. Ik heb gebruik gemaakt van een duidelijke opbouw in de code, zoals het werken met routes, bestanden en een logische mappenstructuur. Hierdoor bleef het project overzichtelijk.
 
----
+Ook heb ik gewerkt met een vaste URL-structuur, zodat de website logisch in elkaar zit en makkelijk te begrijpen is. Dit helpt zowel voor de gebruiker als voor de developer.
+
+Tijdens het werken heb ik mijn taken goed bijgehouden en geprobeerd mijn werk op tijd af te ronden. Daarnaast heb ik gebruik gemaakt van Git om mijn werk op te slaan en te delen met mijn team. Door regelmatig te pushen blijft het werk up-to-date en kan iedereen verder werken.
+
+Verder heb ik geprobeerd netjes en duidelijk te coderen, zodat mijn code voor anderen ook te begrijpen is. Dit is belangrijk wanneer je samenwerkt in een team.
+
+Door op deze manier te werken bleef het project georganiseerd en kon er efficiënt samengewerkt worden.
+
 
 # Vakkundig & Onderzoekend Ontwerpen
 
@@ -159,7 +179,7 @@ Een platform waar:
 - Inzicht in hoe data uit database wordt gebruikt (events en locaties)  
 - Toepassen van MongoDB queries en filtering  
 
----
+
 
 # Afsluiting
 
