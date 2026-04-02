@@ -185,7 +185,7 @@ En hier de code: <br>
 
 We hebben ook een locaties collectie dit heb ik bewust zo bedacht aangezien we hierdoor kunnen filteren op locatie en gemakkelijk locaties kunnen herbruiken. Hiervoor heb ik de code geschreven bij events aanmaken om een select input te gebruiken.
 
-Zie hieronder de code:
+Zie hieronder de code:<br>
 <img width="601" height="296" alt="image" src="https://github.com/user-attachments/assets/b9a6d67e-b56d-4af6-b323-b129c42303bf" />
 
 
