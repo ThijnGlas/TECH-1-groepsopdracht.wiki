@@ -3,8 +3,9 @@ In deze wiki beschrijf ik mijn ontwikkeling tijdens het project Tech. Tijdens di
 
 In deze wiki laat ik zien hoe ik de verschillende competenties heb toegepast binnen mijn proces, van onderzoek en conceptontwikkeling tot realisatie en evaluatie.
 
-Binnen het team nam ik een leidende rol aan. Ik was verantwoordelijk voor het beheren van de GitHub-repository, waaronder het mergen van pull requests en het oplossen van mergeconflicten. Daarnaast heb ik meerdere pagina’s ontwikkeld en gewerkt aan de backend.
+Binnen het team had ik geen officiële leidende rol, maar ik was wel één van de meest actieve leden. Ik werkte consistent aan het project en hield mij aan de afspraak om dagelijks mijn werk te pushen naar GitHub. Daarnaast zorgde ik ervoor dat ik altijd contact opnam met mijn team wanneer iets niet duidelijk was, zodat problemen snel opgelost konden worden.
 
+Ook heb ik meerdere pagina’s ontwikkeld en gewerkt aan de backend van de website.
 
 
 # Oriënteren en begrijpen
@@ -23,20 +24,19 @@ De eigenaar wil juist eenvoudig evenementen kunnen toevoegen en beheren. De gebr
 
 # Conceptualiseren & verbeelden
 
-Op basis van deze job stories ben ik ideeën gaan ontwikkelen voor het concept. Hierbij heb ik nagedacht over hoe zowel de gebruiker als de beheerder (CMS) het systeem zouden gebruiken. 
+Op basis van deze job stories zijn mijn team en ik samen ideeën gaan ontwikkelen voor het concept. Hierbij hebben we nagedacht over hoe zowel de gebruiker als de beheerder (CMS) het systeem zouden gebruiken.
 
-Voor het CMS heb ik verschillende ideeën bedacht voor hoe we evenementen en gebruikers konden weergeven. Uiteindelijk heb ik gekozen voor een simpele maar duidelijke tabelweergave. Deze keuze heb ik gemaakt omdat een tabel overzichtelijk is, makkelijk schaalbaar en goed aansluit bij de behoeften van de beheerder om snel informatie te kunnen bekijken en beheren.
+Voor het CMS hebben we samen verschillende ideeën bedacht voor hoe we evenementen en gebruikers konden weergeven. Uiteindelijk hebben we gekozen voor een simpele maar duidelijke tabelweergave. Deze keuze hebben we gemaakt omdat een tabel overzichtelijk is, makkelijk schaalbaar en goed aansluit bij de behoeften van de beheerder om snel informatie te kunnen bekijken en beheren.
 
-(foto van CMS tabel)
+<img width="816" height="528" alt="Scherm­afbeelding 2026-04-02 om 16 36 32" src="https://github.com/user-attachments/assets/ccda5418-212d-4233-abfd-fc0c3dd0ff36" />
 
-Verder heb ik rekening gehouden met de gebruikersbelangen als het gaat om de huisstijl. Hierbij heb ik gebruik gemaakt van visuele hiërarchie, zodat belangrijke elementen zoals titels en knoppen meer opvallen.
+<img width="816" height="528" alt="Scherm­afbeelding 2026-04-02 om 16 37 00" src="https://github.com/user-attachments/assets/a5398042-aee7-4d51-9982-faf4cb22ceab" />
 
-Ook heb ik nagedacht over de database structuur. Zo heb ik gekozen voor een aparte locaties collectie, zodat locaties herbruikbaar zijn en we hier later eenvoudig op kunnen filteren binnen evenementen.
+<img width="816" height="528" alt="Scherm­afbeelding 2026-04-02 om 16 37 46" src="https://github.com/user-attachments/assets/f2758ea8-4ba6-482d-82bb-1bc4239d2981" />
 
-Daarnaast heb ik een oplossing bedacht voor het toevoegen van een line-up. Door gebruik te maken van een array konden meerdere artiesten eenvoudig worden toegevoegd zonder dat de database structuur aangepast hoefde te worden.
+<img width="816" height="528" alt="Scherm­afbeelding 2026-04-02 om 16 38 18" src="https://github.com/user-attachments/assets/0fefeb62-85d0-45b8-9e85-90df13c1804e" />
 
-(foto van lineup code)
-
+<img width="816" height="528" alt="Scherm­afbeelding 2026-04-02 om 16 38 57" src="https://github.com/user-attachments/assets/95fce3b0-c136-4818-9d33-561ee815ef3a" />
 
 
 # Prototypen & uitwerken
@@ -46,6 +46,10 @@ Nadat het concept was bepaald, ben ik dit gaan uitwerken tot een werkend prototy
 Hieruit bleek dat het gebruik van EJS-partials efficiënter is, omdat herbruikbare onderdelen zoals headers en footers gemakkelijker beheerd kunnen worden. Daarom heb ik alle bestaande pagina’s omgezet naar EJS en geïmplementeerd met partials.
 
 (foto van header partial)
+
+<img width="297" height="94" alt="Scherm­afbeelding 2026-04-02 om 16 42 06" src="https://github.com/user-attachments/assets/a9ec1b71-917c-4869-9d70-2bd18a3d9466" />
+
+
 
 Binnen ons team hebben we een werkwijze afgesproken waarbij we eerst de frontend per pagina ontwikkelden en daarna pas de backend toevoegden. Deze aanpak zorgde ervoor dat we eerst een duidelijk visueel overzicht hadden voordat we de functionaliteit toevoegden.
 
@@ -60,8 +64,7 @@ Hierbij heb ik ervoor gezorgd dat:
 - de geselecteerde filters blijven staan  
 - de events dynamisch gefilterd worden  
 
-In het begin liep ik tegen problemen aan omdat de data niet goed overeenkwam (bijvoorbeeld stad vs locatie naam). Hierdoor werkte de filter niet goed. Door dit te debuggen heb ik geleerd hoe belangrijk het is om de juiste data met elkaar te vergelijken.
-
+In het begin liep ik tegen problemen aan omdat de filters niet bleven staan na het refreshen van de pagina. Hierdoor moest de gebruiker steeds opnieuw een filter selecteren. Door dit op te lossen heb ik geleerd hoe belangrijk het is om geselecteerde waarden mee te geven aan de view en opnieuw te renderen.
 
 
 ## CMS Events pagina (AJAX search)
@@ -75,7 +78,7 @@ Hierbij heb ik geleerd:
 
 Dit zorgde voor een betere gebruikerservaring omdat je direct resultaten ziet terwijl je typt.
 
-(foto van ajax search)
+<img width="617" height="676" alt="Scherm­afbeelding 2026-04-02 om 16 28 54" src="https://github.com/user-attachments/assets/ea56c484-1008-4130-a6da-2aa6ee0cd9a5" />
 
 
 
@@ -92,15 +95,13 @@ Door deze problemen zelf op te lossen ben ik beter geworden in debuggen en begri
 
 
 # Samen ontwerpen
-
 Tijdens het project hebben we intensief samengewerkt als team. We maakten gebruik van GitHub om samen aan de code te werken en overzicht te houden.
 
-Binnen het team had ik een leidende rol. Ik hield mij bezig met het mergen van pull requests en het oplossen van mergeconflicten. Dit was in het begin lastig, maar door het vaker te doen ben ik dit beter gaan begrijpen.
+Binnen het team had ik geen officiële leidende rol, maar ik was wel één van de meest actieve leden. Ik werkte consistent aan het project en hield mij aan de afspraak om dagelijks mijn werk te pushen naar GitHub. Daarnaast zorgde ik ervoor dat ik altijd contact opnam met mijn team wanneer iets niet duidelijk was, zodat problemen snel opgelost konden worden.
 
 We bespraken pull requests samen tijdens de les en via WhatsApp. Hierdoor konden we keuzes uitleggen en fouten sneller ontdekken.
 
 Ook hielpen we elkaar bij problemen. Wanneer iemand vastliep, keken we samen naar de code. Dit zorgde ervoor dat we sneller oplossingen vonden en van elkaar leerden.
-
 
 
 # Professioneel & georganiseerd ontwerpen
@@ -114,7 +115,7 @@ We werkten met:
 
 Ook maakten we gebruik van GitHub Projects om taken bij te houden.
 
-(foto van github project board)
+<img width="1119" height="629" alt="Scherm­afbeelding 2026-04-02 om 16 33 07" src="https://github.com/user-attachments/assets/83292e0b-1c64-41d2-a784-f4f02a6266bc" />
 
 Hierdoor bleef het project overzichtelijk en wist iedereen wat hij moest doen.
 
@@ -126,15 +127,10 @@ Tijdens het project hebben we gewerkt met code standaarden zoals:
 - camelCase  
 - consistente structuur  
 
-Ik heb ESLint geïnstalleerd om fouten te voorkomen en de code consistent te houden.
-
-(foto van eslint)
-
 Daarnaast heb ik rekening gehouden met:
 - visuele hiërarchie  
 - gebruiksvriendelijkheid  
 - duidelijke structuur  
-
 
 
 # Feedback
