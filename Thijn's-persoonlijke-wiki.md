@@ -218,6 +218,159 @@ Daarnaast heb ik gedurende het project meerdere technische problemen opgelost, z
 
 https://github.com/ThijnGlas/TECH-1-groepsopdracht/pulls?q=is%3Apr+is%3Aclosed
 
+### Gebruikerstesten van de website
+
+**Intro**
+Hallo, voor een project hebben wij een website ontwikkeld voor house evenementen. Op deze website kun je verschillende feesten bekijken en tickets vinden.
+
+We willen graag jouw hulp om te testen hoe gebruiksvriendelijk deze website is.
+Tijdens de test vragen we je om hardop te denken, zodat we begrijpen wat je doet en waarom.
+
+**Test 1**
+Naam: Sarah de Boer
+Leeftijd: 20
+
+**Algemene vragen:**
+Ga jij vaak naar feesten?
+_Ja zeker 2 keer per maand_
+
+Haal jij soms tickets voor feesten?
+_Ja voor sommige feesten, niet altijd want andere mensen halen ze ook soms._
+
+Via waar haal je meestal je tickets?
+_Als er goedkope tickets zijn op ticketswap daar maar anders via de website of in reseller groepen._
+
+**Scenario**
+Je hebt op social media een nieuw house evenement gevonden, je vrienden zijn hier ook in geintresseerd. Je gaat dus onderzoek doen naar het feest om te kijken wanneer het is en kaartjes te kopen.
+
+**Opdrachten:**
+Je komt aan op de website en ben benieuwd naar de verschillende evenementen die ze aan te bieden hebben. Wat is je volgende stap?
+_Ik ga naar “view our events”_
+
+Je bent aan het kijken naar het evenementen scherm. Je kan alleen in april naar een feest, wat is jouw volgende stap?
+_Ik gebruik de filter om te filteren op maanden._
+
+Je hebt besloten welk feest je heen wilt. Je bent erg benieuwd naar het adres zodat je weet waar je heen moet. Waar kan je dit vinden?
+_Ik klik op het feest voor meer informatie, daar zie ik het adres staan. (ze klikt er niet op aangezien ze niet door had dat je er op kon klikken.)_
+
+Je wilt nu een kaartje kopen, wat is je volgende stap?
+_Ik klik op get tickets, er gebeurd niks. ( dit klopt want die moet nog naar de externe eventix site gelinkt worden )_
+
+Je bent benieuwd naar de minimum leeftijd en regels. Waar kan je deze vinden?
+_Ik ga naar de FAQ en klik op de minimum age balk. _
+
+**Evaluatie**
+Wat vond je van de website?
+_De website was erg duidelijk en overzichtelijk._
+
+Was het makkelijk om een feest te vinden?
+_Ja heel erg._
+
+Past de website bij een house feest?
+_De video op de homepage maakt het wel duidelijk maar misschien kunnen jullie nog wat meer video’s toevoegen._
+
+Wat zou je veranderen? 
+_Niks denk ik, het is een duidelijke site alles was makkelijk te vinden._
+
+**Test 2**
+Naam: Sylvester Glas
+Leeftijd: 20
+
+**Algemene vragen:**
+Ga jij vaak naar feesten?
+_Ja elk weekend_
+
+Haal jij soms tickets voor feesten?
+_Ja_
+
+Via waar haal je meestal je tickets?
+_Ligt aan of het uitverkocht is, maar meestal op de website van de organisatie._
+
+**Scenario**
+Je hebt op social media een nieuw house evenement gevonden, je vrienden zijn hier ook in geintresseerd. Je gaat dus onderzoek doen naar het feest om te kijken wanneer het is en kaartjes te kopen.
+
+**Opdrachten:**
+Je komt aan op de website en ben benieuwd naar de verschillende evenementen die ze aan te bieden hebben. Wat is je volgende stap?
+_Ik klik op de knop._
+
+Je bent aan het kijken naar het evenementen scherm. Je kan alleen in april naar een feest, wat is jouw volgende stap?
+_Ik scroll naar de maand april._
+
+Je hebt besloten welk feest je heen wilt. Je bent erg benieuwd naar het adres zodat je weet waar je heen moet. Waar kan je dit vinden?
+_Ik klik op het feest en druk op het adres, deze brengt me naar google maps._
+
+Je wilt nu een kaartje kopen, wat is je volgende stap?
+_Ik klik op tickets._
+
+Je bent benieuwd naar de minimum leeftijd en regels. Waar kan je deze vinden?
+_Ik ga naar faq in de navigatie en zoek daar regels of zoiets. Daarna klik ik op FAQ daar zie ik de minimum age. _
+
+**Evaluatie**
+Wat vond je van de website?
+_Heel clean en duidelijk._
+
+Was het makkelijk om een feest te vinden?
+_Ja ik kon meteen wat vinden wat bij mij paste_
+
+Past de website bij een house feest?
+_Het is wel erg wit dus misschien kan je kijken naar meer kleur. _
+
+Wat zou je veranderen? 
+_Misschien meer kleur en foto’s erin verwerken._
+
+**Test 3**
+Naam: Luc Nijkamp
+Leeftijd: 21
+
+**Algemene vragen:**
+Ga jij vaak naar feesten?
+_Ja elke maand 1 x_
+
+Haal jij soms tickets voor feesten?
+_Ja, meestal zelf maar soms ook via vrienden._
+
+Via waar haal je meestal je tickets?
+_Meestal via de officiële website van het evenement of via TicketSwap als het uitverkocht is._
+
+**Scenario**
+Je hebt op social media een nieuw house evenement gevonden, je vrienden zijn hier ook in geintresseerd. Je gaat dus onderzoek doen naar het feest om te kijken wanneer het is en kaartjes te kopen.
+
+**Opdrachten:**
+Je komt aan op de website en ben benieuwd naar de verschillende evenementen die ze aan te bieden hebben. Wat is je volgende stap?
+_Ik kijk eerst even rond op de homepage en klik daarna op “view our events”._
+
+Je bent aan het kijken naar het evenementen scherm. Je kan alleen in april naar een feest, wat is jouw volgende stap?
+_Ik zoek of er een filter is en klik op april._
+
+Je hebt besloten welk feest je heen wilt. Je bent erg benieuwd naar het adres zodat je weet waar je heen moet. Waar kan je dit vinden?
+_Ik klik op het event een kijk bij de details, daar zie ik het adres staan. _
+
+Je wilt nu een kaartje kopen, wat is je volgende stap?
+_Ik klik op de ticket knop_
+
+Je bent benieuwd naar de minimum leeftijd en regels. Waar kan je deze vinden?
+_Ik kijk naar de FAQ en zie daar de minimum leeftijd._
+
+**Evaluatie**
+Wat vond je van de website?
+_Overzichtelijk en makkelijk te gebruiken._
+
+Was het makkelijk om een feest te vinden?
+_Ja dat ging snel._
+
+Past de website bij een house feest?
+_Het ziet er netjes uit maar mag misschien iets meer energie uitstralen._
+
+Wat zou je veranderen? 
+_Misschien meer video’s en foto’s_
+
+**Verbeterplan na testen**
+Na het uitvoeren van drie gebruikerstesten heb ik een aantal verbeterpunten vastgesteld.
+
+De website werd over het algemeen als duidelijk ervaren, maar meerdere testers gaven aan dat de stijl wat saai overkomt voor een house website. We gaan dus kijken of we dit kunnen verbeteren. Daarnaast was het niet duidelijk dat je op een adres kon klikken voor de googlemaps, dus maken we de klikbare elementen op de eventdetailpagina duidelijker.
+
+Verder gaan we zodra we edities hebben gehad foto's en video's hiervan toevoegen aan de website. Als laatste voegen we op de homepagina een knop toe om het geluid van de video aan te zetten.
+
 
 ## Samen ontwerpen
 Tijdens het project speelde samenwerking een belangrijke rol. We hebben gebruikgemaakt van GitHub om gezamenlijk aan de code te werken en wijzigingen te beheren. Binnen het team nam ik een leidende rol aan, waarbij ik verantwoordelijk was voor het mergen van pull requests en het oplossen van mergeconflicten.
