@@ -5,6 +5,20 @@ Aan het begin van dit project had ik de volgende leerdoelen:
 - Leren werken met Node.js en MongoDB
 - Mijn communicatie binnen een team verbeteren
 
+## Introductie
+
+## Competenties
+
+## Oriënteren & Begrijpen
+
+## Conceptualiseren & Verbeelden
+
+## Prototypen & Uitwerken
+
+## Evalueren
+
+## Samen ontwerpen
+
 ## Week 1
 ### Coderen van pagina’s
 
