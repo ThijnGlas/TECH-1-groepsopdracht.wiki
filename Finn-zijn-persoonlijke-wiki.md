@@ -54,7 +54,10 @@ Uiteindelijk hebben we ervoor gekozen om deze redesigns nu nog niet te gebruiken
 Door dit proces heb ik geleerd dat ontwerpen niet meteen perfect hoeft te zijn en dat er altijd ruimte is voor verbetering. Ook heb ik gemerkt dat het belangrijk is om rekening te houden met de planning, omdat je niet altijd alles kunt aanpassen wat je zou willen.
 <img width="1134" height="334" alt="Scherm­afbeelding 2026-04-04 om 17 49 03" src="https://github.com/user-attachments/assets/67fde33c-2ae6-4fd8-a287-b8dca798ff54" />
 <img width="1133" height="339" alt="Scherm­afbeelding 2026-04-04 om 17 48 53" src="https://github.com/user-attachments/assets/f6c8d049-c710-4770-9419-e125a38899fc" />
-<img width="675" height="435" alt="Scherm­afbeelding 2026-04-04 om 17 48 43" src="https://github.com/user-attachments/assets/b34775ef-8439-46bc-93ba-c7a62ec27168" />
+
+
+<img width="1189" height="407" alt="Scherm­afbeelding 2026-04-04 om 17 50 45" src="https://github.com/user-attachments/assets/91c1cd38-ecd0-4fe2-b368-838749f88744" />
+<img width="1091" height="519" alt="Scherm­afbeelding 2026-04-04 om 17 50 32" src="https://github.com/user-attachments/assets/be4ba87f-11cb-41dc-97dc-3faa319ed9d9" />
 
 
 
