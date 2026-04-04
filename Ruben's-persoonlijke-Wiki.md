@@ -32,29 +32,29 @@ Daarom wilde ik dat artiesten niet alleen als tekst zichtbaar waren, maar dat er
 ### Wireframes en prototype maken
 Voordat we begonnen met coderen hebben we eerst een Hi-Fi prototype gemaakt in Figma. Ik heb hier actief aan meegewerkt. Dit hielp ons enorm omdat we eerst konden zien hoe de website eruit zou gaan zien voordat we code gingen schrijven.
 Ik werkte mee aan onder andere:
-FAQ pagina
-Huisregels pagina
-Artiesten pagina
-Contact pagina
-Pre-register pagina
-Event detail pagina
+* FAQ pagina
+* Huisregels pagina
+* Artiesten pagina
+* Contact pagina
+* Pre-register pagina
+* Event detail pagina
 We maakten ook een huisstijlblad met kleuren, fonts en stijlafspraken. Hierdoor bleef de website overal hetzelfde aanvoelen.
 
 <img width="641" height="480" alt="Scherm­afbeelding 2026-03-31 om 15 03 30" src="https://github.com/user-attachments/assets/ca5f52b5-797b-4053-a9be-31e00236e65b" />
 
 
 Door eerst te ontwerpen wisten we:
-hoe de navigatie werkte;
-welke pagina’s iedereen ging bouwen;
-hoe de website eruit moest zien.
-Dit maakte het coderen later veel overzichtelijker.
+hoe de navigatie werkte
+welke pagina’s iedereen ging bouwen
+hoe de website eruit moest zien
+Dit maakte het coderen later veel overzichtelijker
 
 ### Idee voor de artiestenfeature
 Tijdens het ontwerpen bedacht ik dat het vet zou zijn als:
-je artiesten in het CMS kan toevoegen;
-je daar een foto bij uploadt;
-die foto verschijnt wanneer je over de naam hovert.
-Zo werd backend direct gekoppeld aan design en gebruikerservaring.
+je artiesten in het CMS kan toevoegen
+je daar een foto bij uploadt
+die foto verschijnt wanneer je over de naam hovert
+Zo werd backend direct gekoppeld aan design en gebruikerservaring
 
 ### Backend Artists CMS
 Dit was mijn grootste onderdeel binnen het project.
@@ -63,7 +63,7 @@ Je kan:
 * artiest toevoegen
 * artiest aanpassen
 * artiest verwijderen
-* Elke artiest heeft een naam en een foto.
+* Elke artiest heeft een naam en een foto
 * Foto uploaden
 * Voor het uploaden van foto’s gebruikte ik Multer. Dit zorgt ervoor dat bestanden via een formulier naar de server gestuurd kunnen worden.
 
@@ -103,17 +103,17 @@ Dit heb ik gemaakt met een forEach loop en index % 5.
 
 
 ### Hover effect en animatie
-Het leukste gedeelte vond ik het hover effect.
-Wanneer je over een artiestnaam gaat:
-verschijnt de artiestfoto bij je muis;
-volgt de foto je cursor;
-komt de afbeelding soepel in beeld.
+Het leukste gedeelte vond ik het hover effect
+* Wanneer je over een artiestnaam gaat
+* verschijnt de artiestfoto bij je muis
+* volgt de foto je cursor
+* komt de afbeelding soepel in beeld
 Ik gebruikte hiervoor requestAnimationFrame zodat de beweging vloeiend aanvoelt.
 
 Ook maakte ik dat:
-de actieve artiest wit wordt;
-andere namen achter de foto verdwijnen;
-alles netjes zichtbaar blijft met z-index.
+* de actieve artiest wit wordt
+* andere namen achter de foto verdwijnen
+* alles netjes zichtbaar blijft met z-index
 Dit was technisch best lastig maar uiteindelijk werkte het precies zoals ik wilde.
 <img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 07 41" src="https://github.com/user-attachments/assets/0804d115-82aa-448e-8839-8f0824317963" />
 
@@ -122,9 +122,9 @@ Dit was technisch best lastig maar uiteindelijk werkte het precies zoals ik wild
 ### Wireframes en prototype maken
 Voordat we begonnen met coderen hebben we als team eerst gewerkt aan het ontwerp van de website in Figma. Ik heb hier actief aan meegewerkt door mee te denken over de structuur, layout en gebruikerservaring van verschillende pagina’s.
 We maakten eerst wireframes om te bepalen:
-* hoe de navigatie zou werken;
-* welke informatie per pagina moest komen;
-* hoe bezoekers door de website zouden bewegen.
+* hoe de navigatie zou werken
+* welke informatie per pagina moest komen
+* hoe bezoekers door de website zouden bewegen
 
 Daarna hebben we dit uitgewerkt naar een Hi-Fi prototype waarin kleuren, typografie en stijlkeuzes werden vastgelegd.
 Ik werkte mee aan onder andere:
@@ -137,9 +137,9 @@ Ik werkte mee aan onder andere:
 <img width="713" height="187" alt="Scherm­afbeelding 2026-03-31 om 14 57 13" src="https://github.com/user-attachments/assets/a3b58127-1c7b-4ff6-b0c8-418c671d9377" />
 
 Door eerst te ontwerpen voordat we gingen coderen, wist iedereen:
-* hoe de website eruit moest zien;
-* welke pagina’s gebouwd moesten worden;
-* hoe frontend en backend later samen zouden werken.
+* hoe de website eruit moest zien
+* welke pagina’s gebouwd moesten worden
+* hoe frontend en backend later samen zouden werken
 
 Dit zorgde ervoor dat het coderen veel overzichtelijker werd en we minder fouten maakten.
 
@@ -154,9 +154,9 @@ Dit leerde mij hoe belangrijk duidelijke taakverdeling is binnen een development
 Tijdens het ontwerpen ontstond bij mij het idee om de artiestenpagina interactiever te maken. Ik wilde dat artiesten niet alleen zichtbaar waren als tekst, maar dat er een visuele ervaring ontstond wanneer je eroverheen hovert.
 Vanuit dit ontwerpidee ben ik het Artists CMS gaan ontwikkelen.
 Hiermee kon je:
-* artiesten toevoegen via het CMS;
-* een foto uploaden;
-* de artiest automatisch laten verschijnen op de website.
+* artiesten toevoegen via het CMS
+* een foto uploaden
+* de artiest automatisch laten verschijnen op de website
 
 Hier merkte ik voor het eerst hoe ontwerp en techniek samenkomen: een idee uit Figma werd uiteindelijk een echte werkende functionaliteit.
 (foto ontwerp artiestenpagina in Figma naast live website)
@@ -168,9 +168,9 @@ Samen onderzochten we het probleem via de browser inspector. Daar zagen we dat d
 Door stap voor stap CSS uit te commenten ontdekte ik uiteindelijk dat een margin-bottom van een andere button de layout verschoof, waardoor de header buiten beeld kwam.
 Ik loste dit op door een aparte class te maken zodat de styling alleen op de juiste button werd toegepast.
 Hierdoor leerde ik:
-* gestructureerd debuggen;
-* developer tools gebruiken;
-* layoutproblemen analyseren in plaats van direct code te herschrijven.
+* gestructureerd debuggen
+* developer tools gebruiken
+* layoutproblemen analyseren in plaats van direct code te herschrijven
 
 ## 4. Evalueren
 
@@ -180,10 +180,10 @@ Tijdens het ontwikkelen van mijn onderdelen heb ik regelmatig getest of alles go
 
 Ik heb mijn functionaliteiten vooral getest door zelf verschillende situaties uit te proberen, zoals:
 
-* een artiest toevoegen met en zonder foto;
-* een artiest aanpassen zonder nieuwe afbeelding te uploaden;
-* controleren of artiesten correct uit de database werden opgehaald;
-* kijken of de artiestenpagina automatisch werd bijgewerkt na wijzigingen.
+* een artiest toevoegen met en zonder foto
+* een artiest aanpassen zonder nieuwe afbeelding te uploaden
+* controleren of artiesten correct uit de database werden opgehaald
+* kijken of de artiestenpagina automatisch werd bijgewerkt na wijzigingen
 
 Door dit steeds tussendoor te testen kon ik fouten snel ontdekken en oplossen voordat ze grotere problemen werden.
 
@@ -196,19 +196,19 @@ Samen met Ivo heb ik dit onderzocht via de browser inspector. Uiteindelijk bleek
 
 Hierdoor leerde ik:
 
-* problemen stap voor stap analyseren;
-* niet meteen aannames doen;
-* gebruik maken van developer tools.
+* problemen stap voor stap analyseren
+* niet meteen aannames doen
+* gebruik maken van developer tools
 
 
 ### Evaluatie van backend functionaliteit
 
 Bij het bouwen van het Artists CMS heb ik gecontroleerd of:
 
-* uploads correct werden opgeslagen;
-* oude foto's behouden bleven bij edits;
-* routes goed werkten;
-* database queries geen errors gaven.
+* uploads correct werden opgeslagen
+* oude foto's behouden bleven bij edits
+* routes goed werkten
+* database queries geen errors gaven
 
 Toen alles werkte heb ik getest of de artiestenpagina automatisch data uit de database haalde in plaats van hardcoded content.
 
@@ -226,40 +226,58 @@ Na deze feedback ben ik mijn werk beter gaan documenteren en ben ik mijn proces 
 
 Wat ging goed:
 
-* zelfstandig testen tijdens het bouwen;
-* fouten opsporen via inspect tools;
-* een complete feature werkend krijgen van CMS tot frontend.
+* zelfstandig testen tijdens het bouwen
+* fouten opsporen via inspect tools
+* een complete feature werkend krijgen van CMS tot frontend
 
 Wat kan beter:
 
-* eerder starten met documentatie;
-* vaker tussentijdse feedback vragen.
+* eerder starten met documentatie
+* vaker tussentijdse feedback vragen
 
 
 ### Verbeteringen voor een volgende iteratie
 
 Als ik het project opnieuw zou doen zou ik:
 
-* eerder gebruikerstesten uitvoeren;
-* testmomenten bewuster plannen;
-* mijn werk sneller documenteren zodat evalueren makkelijker wordt.
+* eerder gebruikerstesten uitvoeren
+* testmomenten bewuster plannen
+* mijn werk sneller documenteren zodat evalueren makkelijker wordt
 
 
 ## 5. Samen Ontwerpen
-### Samenwerking
-Binnen het team hebben we veel samen gewerkt aan het ontwerp voordat we begonnen met coderen. Dit hielp omdat iedereen hetzelfde beeld had van het eindresultaat.
+### Samenwerking binnen het team
+Tijdens het project speelde samenwerking een belangrijke rol. Omdat we met meerdere mensen tegelijk aan dezelfde website werkten, was het belangrijk om goed te communiceren en duidelijke afspraken te maken.
+Voordat we begonnen met coderen hebben we eerst samen gewerkt aan het ontwerp in Figma. Hierdoor had iedereen hetzelfde beeld van hoe de website eruit moest komen te zien en konden we later efficiënter bouwen. We overlegden regelmatig over ontwerpkeuzes, pagina-indelingen en functionaliteiten.
+Door samen te ontwerpen voorkwamen we dat iedereen iets anders zou maken.
+(foto Figma bestand met meerdere teamleden actief)
 
-We overlegden regelmatig over:
-wie welke pagina maakte;
-hoe we Git gebruikten;
-hoe onderdelen aan elkaar gekoppeld werden.
-Toen er Git-problemen waren met pullen en pushen moesten we samen uitzoeken hoe branches beter werkten.
+### Werken met GitHub
+Voor de samenwerking aan de code maakten we gebruik van GitHub. Hiermee konden we allemaal aan onze eigen onderdelen werken zonder elkaars werk te overschrijven.
+Binnen het team nam ik een meer leidende rol aan bij het beheren van de repository. Ik was onder andere verantwoordelijk voor:
+het mergen van pull requests;
+controleren of code goed werkte voordat deze werd samengevoegd;
+het oplossen van mergeconflicten wanneer meerdere mensen aan dezelfde bestanden werkten.
+Pull requests werden niet zomaar gemerged. We bespraken deze vaak samen tijdens lessen of via WhatsApp. Hierdoor konden we keuzes uitleggen aan elkaar en werden fouten eerder ontdekt.
+(foto GitHub repository of pull request overzicht)
 
-### Wat goed ging:
-samen ontwerpen voordat we begonnen;
-elkaar helpen wanneer iets niet duidelijk was;
-open communicatie binnen het team.
+### Communicatie en elkaar helpen
+Tijdens het project was er veel onderlinge communicatie over zowel ontwerp- als technische keuzes. Wanneer iemand vastliep, probeerden we eerst samen naar het probleem te kijken.
+We hielpen elkaar bijvoorbeeld bij:
+* Git problemen
+* koppelingen tussen frontend en backend
+* styling of layout vragen
 
-### Wat beter kan:
-eerder duidelijke taakverdeling maken;
-vaker vaste feedbackmomenten plannen.
+Door actief feedback te vragen aan elkaar bleef iedereen betrokken bij het project en konden we sneller verder werken.
+
+### Reflectie op samenwerken
+* Wat ging goed:
+* duidelijke communicatie binnen het team
+* samen bespreken van pull requests
+* elkaar helpen bij technische problemen
+* gezamenlijk verantwoordelijkheid nemen voor de codebase
+
+### Wat kan beter:
+* eerder een vaste taakverdeling maken
+* vaste momenten plannen om voortgang te bespreken
+* planning consequenter bijhouden
