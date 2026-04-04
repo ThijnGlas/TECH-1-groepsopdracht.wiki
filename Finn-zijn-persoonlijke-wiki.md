@@ -80,14 +80,15 @@ Voor mijn eigen bijdrage heb ik onder andere de startpagina en de evenementenpag
 Door deze fase heb ik geleerd dat bouwen niet alleen om code gaat, maar ook om samenwerken, plannen en steeds kleine verbeteringen doorvoeren. Het prototype is hierbij een belangrijk hulpmiddel geweest, omdat het een duidelijk beeld geeft van hoe de uiteindelijke website eruit moet komen te zien.
 
 ### Index pagina met uitklapbaar menu en code
-
+<img width="895" height="506" alt="Scherm­afbeelding 2026-04-04 om 18 08 19" src="https://github.com/user-attachments/assets/09c72372-4d64-4f29-bdcd-1604b5fcd619" />
+<img width="532" height="658" alt="Scherm­afbeelding 2026-04-04 om 18 08 10" src="https://github.com/user-attachments/assets/90844e49-4e72-4325-b94c-456bead0a8f3" />
 
 ## Evalueren
-<img width="895" height="506" alt="Scherm­afbeelding 2026-04-04 om 18 08 19" src="https://github.com/user-attachments/assets/09c72372-4d64-4f29-bdcd-1604b5fcd619" />
+
 
 
 ## Samen ontwerpen
-<img width="532" height="658" alt="Scherm­afbeelding 2026-04-04 om 18 08 10" src="https://github.com/user-attachments/assets/90844e49-4e72-4325-b94c-456bead0a8f3" />
+
 
 
 
