@@ -16,17 +16,17 @@ Tijdens het project TECH heb ik samen met mijn team gewerkt aan een website voor
 ## Competenties
 
 ## Oriënteren & Begrijpen
-Tijdens de fase Oriënteren & Begrijpen hadden we het idee voor de website al vrij snel vastgesteld, omdat we dit al eerder hadden besproken. Vervolgens zijn we gaan nadenken over welke functionaliteiten de website moest bevatten en welke functionaliteiten binnen het CMS nodig waren.
+Tijdens de fase Oriënteren & Begrijpen hadden we het idee voor de website al snel duidelijk. Dit kwam omdat we hier eerder al over hadden gepraat. Daarna zijn we gaan bedenken welke functies de website moest hebben en welke functies in het CMS moesten komen.
 
-Om inspiratie op te doen hebben we verschillende bestaande websites bekeken en geanalyseerd. Hieruit hebben we functies geselecteerd die wij zelf wilden toepassen in ons project.
+We hebben ook naar andere websites gekeken om inspiratie op te doen. Daar hebben we gekeken welke functies zij gebruiken en welke daarvan handig zouden zijn voor ons project. Op basis daarvan hebben we gekozen wat wij wilden gebruiken.
 
-Mijn bijdrage binnen de backend begon met het ontwikkelen van een login-systeem. In de lessen hadden we al een basis login gemaakt waarbij ingevoerde gegevens zichtbaar waren in de terminal. Dit is natuurlijk niet veilig, omdat wachtwoorden nooit zichtbaar mogen zijn. Daarom kon ik deze code niet direct gebruiken en ben ik zelf verder onderzoek gaan doen naar een veilige oplossing.
+Mijn taak in de backend begon met het maken van een login-systeem. In de lessen hadden we al een simpel login-systeem gemaakt, maar daarbij werden de ingevoerde gegevens in de terminal getoond. Dit is natuurlijk niet veilig, omdat wachtwoorden privé moeten blijven. Daarom kon ik die code niet gebruiken en moest ik zelf op zoek naar een betere oplossing.
 
-Hierbij kwam ik uit op het gebruik van bcrypt hashing. Met deze techniek worden wachtwoorden versleuteld opgeslagen, zodat ze niet leesbaar zijn voor ontwikkelaars of derden. Op deze manier wordt de veiligheid van gebruikersgegevens gewaarborgd.
+Ik heb toen gevraagd hoe dit normaal wordt gedaan en ben zelf gaan zoeken naar informatie. Uiteindelijk kwam ik uit bij bcrypt hashing. Dit zorgt ervoor dat wachtwoorden versleuteld worden opgeslagen, zodat niemand ze kan lezen. Dit maakt het systeem een stuk veiliger.
 
-Hoewel we een login-systeem hebben onderzocht en deels uitgewerkt in het CMS, bleek het uiteindelijk niet noodzakelijk voor de eindgebruikers van de website om daadwerkelijk in te loggen.
+We hebben het idee van de login wel meegenomen naar het CMS, maar uiteindelijk bleek dat het niet echt nodig was voor de gebruikers van de website om in te loggen.
 
-Als tweede backend-functionaliteit heb ik gekozen voor een pre-register systeem. Dit houdt in dat gebruikers hun e-mailadres kunnen achterlaten, zodat zij automatisch een e-mail ontvangen wanneer er nieuwe informatie beschikbaar is. Persoonlijk vind ik dit een waardevolle functie, omdat het laagdrempelig is voor gebruikers en helpt om betrokkenheid te creëren.
+Als tweede backend-onderdeel heb ik gekozen voor een pre-register systeem. Dit betekent dat gebruikers hun e-mailadres kunnen invullen en later een mail krijgen als er nieuwe informatie beschikbaar is. Zelf vind ik dit een fijne functie, omdat het makkelijk is voor gebruikers en ervoor zorgt dat ze op de hoogte blijven.
 
 ## Conceptualiseren & Verbeelden
 
