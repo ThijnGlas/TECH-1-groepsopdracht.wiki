@@ -8,10 +8,10 @@ Aan het begin van dit project had ik de volgende leerdoelen:
 ## Introductie
 Tijdens het project TECH heb ik samen met mijn team gewerkt aan een website voor een house-evenement. Het idee hiervoor kwam omdat Thijn en Ruben langer het plan hadden om ooit zelf een evenement te organiseren. In deze wiki beschrijf ik mijn ontwikkeling aan de hand van de competenties. Ik vertel wat ik heb gedaan, wat ik heb geleerd en hoe ik binnen het team heb gewerkt. Mijn rol binnen het project was:
 
-meewerken aan wireframes en het prototype voordat we gingen coderen
-frontend pagina’s bouwen
-het ontwikkelen van het Login CMS (backend gedeelte)
-En het ontwikkelen van de pre-register functie, die de ingevoerde mails opslaat
+- meewerken aan wireframes en het prototype voordat we gingen coderen
+- frontend pagina’s bouwen
+- het ontwikkelen van het Login CMS (backend gedeelte)
+- En het ontwikkelen van de pre-register functie, die de ingevoerde mails opslaat
 
 ## Competenties
 
