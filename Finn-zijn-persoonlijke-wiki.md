@@ -16,6 +16,17 @@ Tijdens het project TECH heb ik samen met mijn team gewerkt aan een website voor
 ## Competenties
 
 ## Oriënteren & Begrijpen
+Tijdens de fase Oriënteren & Begrijpen hadden we het idee voor de website al vrij snel vastgesteld, omdat we dit al eerder hadden besproken. Vervolgens zijn we gaan nadenken over welke functionaliteiten de website moest bevatten en welke functionaliteiten binnen het CMS nodig waren.
+
+Om inspiratie op te doen hebben we verschillende bestaande websites bekeken en geanalyseerd. Hieruit hebben we functies geselecteerd die wij zelf wilden toepassen in ons project.
+
+Mijn bijdrage binnen de backend begon met het ontwikkelen van een login-systeem. In de lessen hadden we al een basis login gemaakt waarbij ingevoerde gegevens zichtbaar waren in de terminal. Dit is natuurlijk niet veilig, omdat wachtwoorden nooit zichtbaar mogen zijn. Daarom kon ik deze code niet direct gebruiken en ben ik zelf verder onderzoek gaan doen naar een veilige oplossing.
+
+Hierbij kwam ik uit op het gebruik van bcrypt hashing. Met deze techniek worden wachtwoorden versleuteld opgeslagen, zodat ze niet leesbaar zijn voor ontwikkelaars of derden. Op deze manier wordt de veiligheid van gebruikersgegevens gewaarborgd.
+
+Hoewel we een login-systeem hebben onderzocht en deels uitgewerkt in het CMS, bleek het uiteindelijk niet noodzakelijk voor de eindgebruikers van de website om daadwerkelijk in te loggen.
+
+Als tweede backend-functionaliteit heb ik gekozen voor een pre-register systeem. Dit houdt in dat gebruikers hun e-mailadres kunnen achterlaten, zodat zij automatisch een e-mail ontvangen wanneer er nieuwe informatie beschikbaar is. Persoonlijk vind ik dit een waardevolle functie, omdat het laagdrempelig is voor gebruikers en helpt om betrokkenheid te creëren.
 
 ## Conceptualiseren & Verbeelden
 
