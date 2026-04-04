@@ -55,13 +55,7 @@ Door dit proces heb ik geleerd dat ontwerpen niet meteen perfect hoeft te zijn e
 <img width="1134" height="334" alt="Scherm­afbeelding 2026-04-04 om 17 49 03" src="https://github.com/user-attachments/assets/67fde33c-2ae6-4fd8-a287-b8dca798ff54" />
 <img width="1133" height="339" alt="Scherm­afbeelding 2026-04-04 om 17 48 53" src="https://github.com/user-attachments/assets/f6c8d049-c710-4770-9419-e125a38899fc" />
 <img width="675" height="435" alt="Scherm­afbeelding 2026-04-04 om 17 48 43" src="https://github.com/user-attachments/assets/b34775ef-8439-46bc-93ba-c7a62ec27168" />
-<img width="513" height="718" alt="Scherm­afbeelding 2026-04-04 om 17 48 31" src="https://github.com/user-attachments/assets/e8f97a2a-4226-45cf-9a92-cd9c1
-<img width="500" height="299" alt="Scherm­afbeeldin
-<img width="501" height="842" alt="Scherm­afbeelding 2026-04-04 om 17 47 56" src="https://github.com/user-attachments/assets/090ad79b-1826-47bf-a6dc-8ff7425c6c77" />
-g 2026-04-04 om 17 48 03" src="https://github.com/user-attachments/assets/331f8f80-4c6e-4525-a909-570e65c962e7" />
 
-<img width="355" height="867" alt="Scherm­afbeelding 2026-04-04 om 17 48 16" src="https://github.com/user-attachments/assets/61596a0a-a5ac-44a5-869f-ed9f578bbf71" />
-31be3fc" />
 
 
 
