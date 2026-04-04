@@ -32,6 +32,15 @@ We hebben het idee van de login wel meegenomen naar het CMS, maar uiteindelijk b
 Als tweede backend-onderdeel heb ik gekozen voor een pre-register systeem. Dit betekent dat gebruikers hun e-mailadres kunnen invullen en later een mail krijgen als er nieuwe informatie beschikbaar is. Zelf vind ik dit een fijne functie, omdat het makkelijk is voor gebruikers en ervoor zorgt dat ze op de hoogte blijven.
 <img width="588" height="375" alt="Scherm­afbeelding 2026-04-04 om 17 32 01" src="https://github.com/user-attachments/assets/9abc3ebe-5af5-474b-a1b1-83190a939696" />
 
+Tijdens deze fase hebben we ook nagedacht over de doelgroep van onze website. We wilden dat de website duidelijk en makkelijk te gebruiken zou zijn, zodat iedereen snel kan vinden wat hij zoekt. Daarom hebben we ervoor gekozen om het ontwerp simpel en overzichtelijk te houden.
+
+Daarnaast hebben we gekeken naar het doel van de website. We wilden vooral informatie delen op een duidelijke manier. Daarom was het belangrijk dat de belangrijkste functies goed werken en niet te ingewikkeld zijn voor de gebruiker.
+
+In het begin hadden we ook nog wat twijfels over welke functies echt nodig waren. Sommige ideeën leken leuk, maar bleken uiteindelijk niet zo belangrijk voor de gebruiker. Daardoor hebben we geleerd dat het beter is om een paar goede functies te hebben, dan heel veel functies die niet echt gebruikt worden.
+
+Tijdens het oriënteren heb ik ook geleerd dat het belangrijk is om eerst goed onderzoek te doen voordat je begint met bouwen. Door eerst te kijken naar andere websites en informatie op te zoeken, krijg je een beter beeld van wat wel en niet werkt.
+
+Ook heb ik geleerd dat veiligheid een belangrijk onderdeel is van backend development. Vooral bij een login-systeem moet je goed nadenken over hoe je met gegevens omgaat. Hierdoor ben ik meer gaan begrijpen hoe belangrijk het is om dit goed aan te pakken.
 
 ## Conceptualiseren & Verbeelden
 
