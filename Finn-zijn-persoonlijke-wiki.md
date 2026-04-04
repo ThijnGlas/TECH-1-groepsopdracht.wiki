@@ -88,6 +88,18 @@ Tijdens het uitwerken van het prototype hebben we eerst de HTML- en CSS-structuu
 Toen de structuur klaar was, ben ik begonnen met de login voor het CMS. Het was handig dat de layout er al stond, want zo kon ik meteen testen of alles goed werkte en netjes in de pagina paste.
 
 Ik heb gemerkt dat het fijn is om eerst de basis van de pagina’s te maken voordat je ingewikkelde functies toevoegt. Zo kun je sneller zien wat wel en niet werkt en blijft alles overzichtelijk.
+
+### Login pagina
+Voor de loginpagina heb ik in meerdere bestanden gewerkt. Zo werkte ik onder andere in:
+
+- server.js – hier stond de logica voor het versturen en ontvangen van gegevens.
+- .env – hierin stonden belangrijke instellingen en geheimen, zoals sleutels voor beveiliging.
+- login-cms.ejs – dit is de frontend van de loginpagina, wat de gebruiker daadwerkelijk ziet.
+- users.js – hier werd de database van gebruikers beheerd en gecontroleerd.
+- login-cms.css – hierin stond de styling, zodat de pagina er netjes uitzag en overzichtelijk bleef.
+<img width="1789" height="964" alt="Scherm­afbeelding 2026-04-04 om 18 13 05" src="https://github.com/user-attachments/assets/777646bd-5747-4b47-9875-469a40f7eb38" />
+
+
 ## Evalueren
 
 
