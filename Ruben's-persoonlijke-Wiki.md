@@ -120,13 +120,59 @@ Dit was technisch best lastig maar uiteindelijk werkte het precies zoals ik wild
 
 
 ## 3. Prototypen & Uitwerken
-### Frontend pagina’s bouwen
-Na het prototype zijn we begonnen met coderen. Ik heb meerdere pagina’s gebouwd en gestyled.
-In het begin gebeurde het een keer dat ik een pagina maakte die Tin ook al had gebouwd. Omdat hij niet in de les was wist ik dat niet. Daarna hebben we afgesproken dat iedereen zijn naam boven een Figma-pagina zette zodat duidelijk was wie wat deed.
-Dat was een goede les in samenwerken en plannen.
+### Wireframes en prototype maken
+Voordat we begonnen met coderen hebben we als team eerst gewerkt aan het ontwerp van de website in Figma. Ik heb hier actief aan meegewerkt door mee te denken over de structuur, layout en gebruikerservaring van verschillende pagina’s.
+We maakten eerst wireframes om te bepalen:
+* hoe de navigatie zou werken;
+* welke informatie per pagina moest komen;
+* hoe bezoekers door de website zouden bewegen.
 
-### Werken met partials
-Ik zat alleen in de les zonder teamgenoten, en ik er echt niet uit hoe dit kon, maar ik kon het ook niet aan me teamgenoten vragen. Toen heb ik hulp gevraagd aan Ivo. Ik had namelijk een probleem bij een pagina, we hebben namenlijk partials gemaakt voor de header en footer, zodat als we iets wilde aanpassen aan de header en footer we dit maar op 1 plek hoefden te doen en dus niet op elke pagina. Op een gegeven moment had ik de pre-register pagina gecodeerd. Hierbij had ik de partial code van de header in de body gezet boven de main. Op elke pagina gebruikten we dezelfde code voor de partial logisch natuurlijk maar op een pagina werkte de partial code wel, maar miste ik de hamburger button rechtsboven in de pagina. Ik vond dit gek en heb toen een aantal keer opnieuw de partial code gecheckt maar het lag niet aan de code van de partial hierin stond namelijk de wel de hamburger button. Dus er was een ander probleem maar ik kwam er zelf niet uit. En mijn teamgenoten waren ook niet aanwezig in de les, dus toen heb ik hulp gevraagd aan Ivo. Ivo ging samen met mij in de browser kijken via de inspector en hier zagen we wel door over de button heen te hoveren dat de button er wel stond maar dat deze niet zichtbaar werd. Na best een tijdje naar verschillende CSS code's te kijken kwam ook Ivo er niet direct uit, maar hij had me wel een goeie tip gegeven dat ik met /* */ code uit kon commenten en zo kon kijken in welk stukje CSS de fout zat, waardoor de hamburger button niet zichtbaar was. Zo ging ik zelf verder met steeds dingen uit commenten totdat de button zichtbaar werd. Toen werd me eindelijk duidelijk dat ik op de pre-zeg pagina een button had voor het indienen van je e-mail, en op deze button had ik een margin bottom staan, waardoor de button naar boven de header werd geschoven en zo niet zichtbaar was. dus toen heb ik voor de button waar ik deze margin-bottom wilde hebben een class gemaakt, zodat de code alleen voor die button zal gelden en hierdoor was me probleem opgelost.
+Daarna hebben we dit uitgewerkt naar een Hi-Fi prototype waarin kleuren, typografie en stijlkeuzes werden vastgelegd.
+Ik werkte mee aan onder andere:
+* FAQ pagina
+* Huisregels pagina
+* Artiesten pagina
+* Contact pagina
+* Pre-register pagina
+* Event detail pagina
+(foto Figma wireframes)
+(foto Hi-Fi prototype in Figma)
+
+Door eerst te ontwerpen voordat we gingen coderen, wist iedereen:
+* hoe de website eruit moest zien;
+* welke pagina’s gebouwd moesten worden;
+* hoe frontend en backend later samen zouden werken.
+
+Dit zorgde ervoor dat het coderen veel overzichtelijker werd en we minder fouten maakten.
+
+### Van prototype naar code
+Na het afronden van het prototype zijn we begonnen met het bouwen van de website. Ik heb meerdere frontendpagina’s ontwikkeld op basis van het Figma ontwerp.
+In het begin gebeurde het dat ik een pagina bouwde die Tin ook al had gemaakt. Omdat hij die les niet aanwezig was, hadden we dit niet goed afgestemd. Hierdoor deden we dubbel werk.
+Daarna hebben we afgesproken dat iedereen zijn naam boven een Figma-pagina zette. Hierdoor werd meteen duidelijk wie verantwoordelijk was voor welke pagina.
+Dit leerde mij hoe belangrijk duidelijke taakverdeling is binnen een developmentteam.
+(foto eerste gecodeerde pagina)
+
+### Idee naar werkende feature: Artists CMS
+Tijdens het ontwerpen ontstond bij mij het idee om de artiestenpagina interactiever te maken. Ik wilde dat artiesten niet alleen zichtbaar waren als tekst, maar dat er een visuele ervaring ontstond wanneer je eroverheen hovert.
+Vanuit dit ontwerpidee ben ik het Artists CMS gaan ontwikkelen.
+Hiermee kon je:
+* artiesten toevoegen via het CMS;
+* een foto uploaden;
+* de artiest automatisch laten verschijnen op de website.
+
+Hier merkte ik voor het eerst hoe ontwerp en techniek samenkomen: een idee uit Figma werd uiteindelijk een echte werkende functionaliteit.
+(foto ontwerp artiestenpagina in Figma naast live website)
+
+### Werken met partials en debuggen
+Tijdens het bouwen werkten we met partials voor de header en footer, zodat deze onderdelen centraal beheerd konden worden.
+Bij het ontwikkelen van de pre-register pagina liep ik tegen een probleem aan waarbij de hamburgerbutton niet zichtbaar was. Omdat mijn teamgenoten niet aanwezig waren, heb ik hulp gevraagd aan Ivo.
+Samen onderzochten we het probleem via de browser inspector. Daar zagen we dat de button wel bestond, maar verborgen werd door CSS.
+Door stap voor stap CSS uit te commenten ontdekte ik uiteindelijk dat een margin-bottom van een andere button de layout verschoof, waardoor de header buiten beeld kwam.
+Ik loste dit op door een aparte class te maken zodat de styling alleen op de juiste button werd toegepast.
+Hierdoor leerde ik:
+* gestructureerd debuggen;
+* developer tools gebruiken;
+* layoutproblemen analyseren in plaats van direct code te herschrijven.
 
 ## 4. Evalueren
 
