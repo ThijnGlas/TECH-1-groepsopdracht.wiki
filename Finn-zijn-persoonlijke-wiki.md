@@ -67,6 +67,17 @@ Daarnaast hebben we gekozen voor een iets speelser en opvallender lettertype. Di
 
 
 ## Prototypen & Uitwerken
+Toen het prototype klaar was, zijn we begonnen met het daadwerkelijk bouwen van de website. Mijn taak lag vooral bij het maken van verschillende pagina’s en het zorgen dat ze er mooi en overzichtelijk uitzien. In het begin liep ik tegen een uitdaging aan: ik merkte dat sommige onderdelen die ik wilde maken al door een teamgenoot waren opgezet. Dit liet meteen zien hoe belangrijk het is om vooraf goed af te stemmen wie wat doet.
+
+Om dit beter te organiseren hebben we afgesproken dat iedereen in Figma duidelijk aangeeft welke pagina’s of onderdelen hij of zij maakt. Zo kan iedereen zien wie verantwoordelijk is en voorkomen we dubbel werk. Dit hielp mij ook om meer overzicht te krijgen van het project en mijn werk efficiënter in te plannen.
+
+Tijdens het bouwen van de pagina’s heb ik veel geleerd over het gebruik van herbruikbare onderdelen, zoals headers en footers. Door deze onderdelen als éénmalige modules te maken, konden we ze op meerdere pagina’s gebruiken. Dit maakt het makkelijker om aanpassingen te doen en zorgt voor een consistent design op de hele website.
+
+Bij het implementeren van sommige functies merkte ik dat het soms lastig kan zijn om de styling goed te krijgen. Door te experimenteren en stap voor stap te testen, kon ik problemen oplossen en de pagina’s netjes laten werken. Zo heb ik bijvoorbeeld geleerd dat kleine CSS-aanpassingen grote invloed kunnen hebben op hoe elementen worden weergegeven.
+
+Voor mijn eigen bijdrage heb ik onder andere de startpagina en de evenementenpagina gebouwd. Hierbij heb ik niet alleen de layout en styling gedaan, maar ook interactieve elementen toegevoegd, zoals uitklapbare menu’s. Het was interessant om te zien hoe een concept uit het prototype langzaam verandert in een werkende website.
+
+Door deze fase heb ik geleerd dat bouwen niet alleen om code gaat, maar ook om samenwerken, plannen en steeds kleine verbeteringen doorvoeren. Het prototype is hierbij een belangrijk hulpmiddel geweest, omdat het een duidelijk beeld geeft van hoe de uiteindelijke website eruit moet komen te zien.
 
 ## Evalueren
 
