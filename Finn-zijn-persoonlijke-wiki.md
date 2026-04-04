@@ -96,25 +96,6 @@ Wat ik heb geleerd:
 - Het koppelen van frontend en backend
 - Structuur aanbrengen in code
 
-## Oriënteren en begrijpen
-In de eerste week hebben we als team een concept bedacht voor onze matching website. We kozen voor een platform gericht op evenementen en feesten, omdat dit goed past bij het idee van matchen op interesses.
-
-Daarna zijn we begonnen met het maken van ontwerpen in Figma. Dit hielp mij om inzicht te krijgen in de structuur van de website en welke functionaliteiten nodig zijn.
-
-Tijdens het project heb ik mij verdiept in zowel frontend als backend technieken. Omdat ik in de week van het ontwerpproces ziek was, heb ik zelfstandig onderzoek gedaan om dit in te halen.
-
-Ik heb mij onder andere verdiept in:
-- Responsive design
-- Werken met partials (EJS)
-- De koppeling tussen frontend en database (MongoDB)
-
-Daarnaast heb ik onderzocht hoe de login-functionaliteit werkt en hoe gebruikersdata wordt opgeslagen en opgehaald uit de database.
-
-Keuze:
-Ik heb gekozen om met partials te werken, omdat dit ervoor zorgt dat herbruikbare onderdelen zoals het menu niet steeds opnieuw geschreven hoeven te worden.
-
-Reflectie:
-Doordat ik een deel van het proces heb gemist, moest ik meer zelfstandig uitzoeken. Dit heeft mij geholpen om beter te leren onderzoeken, maar ik had dit sneller kunnen oppakken door actiever contact te zoeken met mijn team.
 
 ## Conceptualiseren & verbeelden
 Hoewel ik een deel van het initiële ontwerp heb gemist, heb ik wel bijgedragen aan de verdere uitwerking van het design.
