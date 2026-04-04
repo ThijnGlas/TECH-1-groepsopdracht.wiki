@@ -281,3 +281,41 @@ Door actief feedback te vragen aan elkaar bleef iedereen betrokken bij het proje
 * eerder een vaste taakverdeling maken
 * vaste momenten plannen om voortgang te bespreken
 * planning consequenter bijhouden
+
+## 6. Professioneel & Georganiseerd Ontwerpen
+Structuur en planning binnen het project
+Tijdens het project hebben we geprobeerd zo georganiseerd mogelijk te werken, omdat we met meerdere developers tegelijk aan dezelfde website werkten. Om overzicht te houden gebruikten we GitHub als centrale plek voor de code, planning en samenwerking.
+Binnen GitHub maakten we gebruik van:
+een gezamenlijke repository;
+branches om apart aan features te werken;
+pull requests om wijzigingen eerst te controleren voordat ze werden samengevoegd;
+GitHub Projects om taken en voortgang bij te houden.
+Hier hielden we bij welke onderdelen nog gebouwd moesten worden en wie waar mee bezig was. Hierdoor werd duidelijk wat de volgende stappen waren binnen het project.
+(foto GitHub Projects bord / planning)
+Werken volgens een ontwikkelproces
+Het project verliep in verschillende fases:
+Oriëntatie – idee bepalen en functionaliteiten bedenken
+Ontwerp – wireframes en Hi-Fi prototype maken in Figma
+Uitwerking – frontend en backend bouwen
+Testen & verbeteren – bugs oplossen en functionaliteiten controleren
+Door deze stappen te volgen bleef het project overzichtelijk en wist iedereen waar we ons in het proces bevonden.
+Belangrijke keuzes en resultaten werden vastgelegd in:
+Figma ontwerpen;
+Git commits;
+pull requests;
+de wiki.
+Hierdoor is het ontwikkelproces achteraf goed terug te zien.
+(foto commit geschiedenis GitHub)
+Eigen verantwoordelijkheid
+Binnen deze structuur was ik zelf verantwoordelijk voor het Artists CMS en meerdere frontend pagina’s. Ik zorgde ervoor dat mijn onderdelen netjes geïntegreerd werden in het project en dat mijn code geen bestaande functionaliteiten brak.
+Ik heb geleerd dat professioneel werken niet alleen gaat over programmeren, maar ook over:
+overzicht houden;
+afspraken volgen;
+en je werk goed documenteren.
+
+## ### 7. Onderzoekend & Vakkundig Ontwerpen
+Tijdens dit project heb ik geprobeerd om bewust na te denken over de keuzes die ik maakte. Backend development was voor mij nieuw, dus ik moest veel uitzoeken en leren tijdens het maken van het project.
+Als ik ergens niet uitkwam, zocht ik eerst zelf informatie op in documentatie of tutorials. Daarna probeerde ik verschillende oplossingen uit om te kijken wat werkte. Wanneer ik nog twijfelde, besprak ik dit met mijn teamgenoten om samen tot een goede oplossing te komen.
+Ook bij het ontwerp heb ik gekeken naar hoe de website duidelijk en overzichtelijk kon blijven voor de gebruiker. Ik heb geprobeerd belangrijke onderdelen goed zichtbaar te maken en voldoende witruimte te gebruiken zodat alles rustig oogt.
+Binnen het team hadden we afspraken over hoe we code schrijven, zoals duidelijke naamgeving en een vaste structuur. We gebruikten ESLint om fouten sneller te zien en onze code netjes en consistent te houden.
+Door dit project heb ik geleerd om niet zomaar iets te maken, maar eerst na te denken over hoe en waarom iets werkt. Vooral omdat dit mijn eerste keer backend was, heb ik veel nieuwe dingen ontdekt en uitgeprobeerd.
