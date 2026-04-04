@@ -17,7 +17,6 @@ We zijn samen gaan nadenken over vragen zoals:
 Wat moet een bezoeker kunnen doen op de website?
 Welke dingen moeten wij zelf kunnen aanpassen via een CMS?
 Door hierover te praten kregen we een duidelijk beeld van wat we wilden bouwen.
-<img width="713" height="187" alt="Scherm­afbeelding 2026-03-31 om 14 57 13" src="https://github.com/user-attachments/assets/a3b58127-1c7b-4ff6-b0c8-418c671d9377" />
 
 Eerste technische idee
 Mijn eerste idee voor de backend was om een weer-API toe te voegen bij dit idee had Ivo geholpen. Dat leek mij leuk, omdat het weer natuurlijk invloed heeft op evenementen. Later kwamen we erachter dat dit eigenlijk te klein was als backendopdracht.
@@ -135,8 +134,7 @@ Ik werkte mee aan onder andere:
 * Contact pagina
 * Pre-register pagina
 * Event detail pagina
-(foto Figma wireframes)
-(foto Hi-Fi prototype in Figma)
+<img width="713" height="187" alt="Scherm­afbeelding 2026-03-31 om 14 57 13" src="https://github.com/user-attachments/assets/a3b58127-1c7b-4ff6-b0c8-418c671d9377" />
 
 Door eerst te ontwerpen voordat we gingen coderen, wist iedereen:
 * hoe de website eruit moest zien;
