@@ -59,7 +59,11 @@ Door dit proces heb ik geleerd dat ontwerpen niet meteen perfect hoeft te zijn e
 <img width="1189" height="407" alt="Scherm­afbeelding 2026-04-04 om 17 50 45" src="https://github.com/user-attachments/assets/91c1cd38-ecd0-4fe2-b368-838749f88744" />
 <img width="1091" height="519" alt="Scherm­afbeelding 2026-04-04 om 17 50 32" src="https://github.com/user-attachments/assets/be4ba87f-11cb-41dc-97dc-3faa319ed9d9" />
 
+Voor het design hebben we gekozen om warme kleuren te gebruiken. We wilden dat de website een fijne en uitnodigende uitstraling heeft. Daarom heb ik eerst gekozen voor een rood/oranje stijl. Dit paste goed bij het idee dat we warmte en energie wilden uitstralen.
 
+Later merkten we dat deze kleuren misschien iets te druk waren voor de gebruiker. Daarom hebben we het ontwerp aangepast en meer wit- en beige tinten toegevoegd. Hierdoor werd de website rustiger en overzichtelijker, terwijl de warme uitstraling nog wel een beetje bleef.
+
+Daarnaast hebben we gekozen voor een iets speelser en opvallender lettertype. Dit geeft de website een eigen stijl en maakt het minder standaard. Hierdoor past het beter bij wat wij willen uitstralen met onze website.
 
 
 ## Prototypen & Uitwerken
