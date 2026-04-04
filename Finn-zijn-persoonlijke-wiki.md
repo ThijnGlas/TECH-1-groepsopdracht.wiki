@@ -25,8 +25,13 @@ Mijn taak in de backend begon met het maken van een login-systeem. In de lessen 
 Ik heb toen gevraagd hoe dit normaal wordt gedaan en ben zelf gaan zoeken naar informatie. Uiteindelijk kwam ik uit bij bcrypt hashing. Dit zorgt ervoor dat wachtwoorden versleuteld worden opgeslagen, zodat niemand ze kan lezen. Dit maakt het systeem een stuk veiliger.
 
 We hebben het idee van de login wel meegenomen naar het CMS, maar uiteindelijk bleek dat het niet echt nodig was voor de gebruikers van de website om in te loggen.
+<img width="1137" height="311" alt="Scherm­afbeelding 2026-04-04 om 17 27 59" src="https://github.com/user-attachments/assets/1ecea4ab-e83d-410c-b2c5-26356fb55c3f" />
+<img width="520" height="334" alt="Scherm­afbeelding 2026-04-04 om 17 28 08" src="https://github.com/user-attachments/assets/87cd29b5-9c6f-4843-9627-6901238c6a47" />
+<img width="520" height="527" alt="Scherm­afbeelding 2026-04-04 om 17 28 17" src="https://github.com/user-attachments/assets/a19e642d-e6b4-4f95-ad65-ba1a607f221e" />
 
 Als tweede backend-onderdeel heb ik gekozen voor een pre-register systeem. Dit betekent dat gebruikers hun e-mailadres kunnen invullen en later een mail krijgen als er nieuwe informatie beschikbaar is. Zelf vind ik dit een fijne functie, omdat het makkelijk is voor gebruikers en ervoor zorgt dat ze op de hoogte blijven.
+<img width="588" height="375" alt="Scherm­afbeelding 2026-04-04 om 17 32 01" src="https://github.com/user-attachments/assets/9abc3ebe-5af5-474b-a1b1-83190a939696" />
+
 
 ## Conceptualiseren & Verbeelden
 
