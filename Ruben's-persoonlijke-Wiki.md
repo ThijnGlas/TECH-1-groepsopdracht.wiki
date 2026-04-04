@@ -313,7 +313,7 @@ overzicht houden;
 afspraken volgen;
 en je werk goed documenteren.
 
-## ### 7. Onderzoekend & Vakkundig Ontwerpen
+## 7. Onderzoekend & Vakkundig Ontwerpen
 Tijdens dit project heb ik geprobeerd om bewust na te denken over de keuzes die ik maakte. Backend development was voor mij nieuw, dus ik moest veel uitzoeken en leren tijdens het maken van het project.
 Als ik ergens niet uitkwam, zocht ik eerst zelf informatie op in documentatie of tutorials. Daarna probeerde ik verschillende oplossingen uit om te kijken wat werkte. Wanneer ik nog twijfelde, besprak ik dit met mijn teamgenoten om samen tot een goede oplossing te komen.
 Ook bij het ontwerp heb ik gekeken naar hoe de website duidelijk en overzichtelijk kon blijven voor de gebruiker. Ik heb geprobeerd belangrijke onderdelen goed zichtbaar te maken en voldoende witruimte te gebruiken zodat alles rustig oogt.
