@@ -83,6 +83,11 @@ Door deze fase heb ik geleerd dat bouwen niet alleen om code gaat, maar ook om s
 <img width="895" height="506" alt="Scherm­afbeelding 2026-04-04 om 18 08 19" src="https://github.com/user-attachments/assets/09c72372-4d64-4f29-bdcd-1604b5fcd619" />
 <img width="532" height="658" alt="Scherm­afbeelding 2026-04-04 om 18 08 10" src="https://github.com/user-attachments/assets/90844e49-4e72-4325-b94c-456bead0a8f3" />
 
+Tijdens het uitwerken van het prototype hebben we eerst de HTML- en CSS-structuur van de website opgezet. Zo konden we goed zien hoe de pagina’s eruit zouden komen te zien en welke backend-functionaliteiten we later konden toevoegen.
+
+Toen de structuur klaar was, ben ik begonnen met de login voor het CMS. Het was handig dat de layout er al stond, want zo kon ik meteen testen of alles goed werkte en netjes in de pagina paste.
+
+Ik heb gemerkt dat het fijn is om eerst de basis van de pagina’s te maken voordat je ingewikkelde functies toevoegt. Zo kun je sneller zien wat wel en niet werkt en blijft alles overzichtelijk.
 ## Evalueren
 
 
