@@ -43,6 +43,27 @@ Tijdens het oriënteren heb ik ook geleerd dat het belangrijk is om eerst goed o
 Ook heb ik geleerd dat veiligheid een belangrijk onderdeel is van backend development. Vooral bij een login-systeem moet je goed nadenken over hoe je met gegevens omgaat. Hierdoor ben ik meer gaan begrijpen hoe belangrijk het is om dit goed aan te pakken.
 
 ## Conceptualiseren & Verbeelden
+Tijdens de fase Conceptualiseren & Verbeelden was ik in het begin helaas ziek. Hierdoor heb ik een deel van het ontwerpproces gemist en was het eerste design al gemaakt toen ik weer terugkwam.
+
+Om toch mijn eigen ideeën toe te voegen aan het project, heb ik twee redesigns gemaakt. Hiermee heb ik geprobeerd het ontwerp beter te laten passen bij wat wij met de website willen uitstralen. Ik vond het originele design namelijk iets te saai en niet helemaal passen bij het idee van onze website.
+
+In mijn redesigns heb ik gekeken naar hoe het visueel aantrekkelijker kon worden, bijvoorbeeld door andere kleuren, indelingen en stijlen te gebruiken. Ik heb geprobeerd het ontwerp iets opvallender en duidelijker te maken voor de gebruiker.
+
+Uiteindelijk hebben we ervoor gekozen om deze redesigns nu nog niet te gebruiken, omdat het te veel tijd zou kosten om alles opnieuw aan te passen. Wel hebben we afgesproken dat we deze ideeën misschien in de toekomst nog kunnen gebruiken.
+
+Door dit proces heb ik geleerd dat ontwerpen niet meteen perfect hoeft te zijn en dat er altijd ruimte is voor verbetering. Ook heb ik gemerkt dat het belangrijk is om rekening te houden met de planning, omdat je niet altijd alles kunt aanpassen wat je zou willen.
+<img width="1134" height="334" alt="Scherm­afbeelding 2026-04-04 om 17 49 03" src="https://github.com/user-attachments/assets/67fde33c-2ae6-4fd8-a287-b8dca798ff54" />
+<img width="1133" height="339" alt="Scherm­afbeelding 2026-04-04 om 17 48 53" src="https://github.com/user-attachments/assets/f6c8d049-c710-4770-9419-e125a38899fc" />
+<img width="675" height="435" alt="Scherm­afbeelding 2026-04-04 om 17 48 43" src="https://github.com/user-attachments/assets/b34775ef-8439-46bc-93ba-c7a62ec27168" />
+<img width="513" height="718" alt="Scherm­afbeelding 2026-04-04 om 17 48 31" src="https://github.com/user-attachments/assets/e8f97a2a-4226-45cf-9a92-cd9c1
+<img width="500" height="299" alt="Scherm­afbeeldin
+<img width="501" height="842" alt="Scherm­afbeelding 2026-04-04 om 17 47 56" src="https://github.com/user-attachments/assets/090ad79b-1826-47bf-a6dc-8ff7425c6c77" />
+g 2026-04-04 om 17 48 03" src="https://github.com/user-attachments/assets/331f8f80-4c6e-4525-a909-570e65c962e7" />
+
+<img width="355" height="867" alt="Scherm­afbeelding 2026-04-04 om 17 48 16" src="https://github.com/user-attachments/assets/61596a0a-a5ac-44a5-869f-ed9f578bbf71" />
+31be3fc" />
+
+
 
 ## Prototypen & Uitwerken
 
