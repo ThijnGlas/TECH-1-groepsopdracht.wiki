@@ -72,51 +72,6 @@ Daarnaast hebben we gekozen voor een iets speelser en opvallender lettertype. Di
 
 ## Samen ontwerpen
 
-## Week 1
-### Coderen van pagina’s
-
-In deze week zijn we gestart met het bouwen van de website. We verdeelden de taken en spraken af om dagelijks te werken en te pushen naar GitHub.
-
-Ik werkte aan onderdelen zoals pagina’s (bijv. FAQ / detailpagina’s). Dit ging technisch goed, omdat ik al ervaring had met HTML, CSS en JavaScript.
-
-Probleem:
-- Er ontstond verwarring binnen het team over wie welke pagina maakte, waardoor er dubbel werk werd gedaan.
-
-Wat ik heb geleerd:
-- Duidelijke taakverdeling is essentieel
-- Communicatie voorkomt frustratie en tijdverlies
-
-Reflectie:
-Ik had dit zelf eerder kunnen voorkomen door duidelijker te communiceren wat ik aan het doen was.
-
-## Week 2
-### Coderen van pagina’s
-
-In deze week zijn we gestart met het bouwen van de website. We verdeelden de taken en spraken af om dagelijks te werken en te pushen naar GitHub.
-
-Ik werkte aan onderdelen zoals pagina’s (bijv. FAQ / detailpagina’s). Dit ging technisch goed, omdat ik al ervaring had met HTML, CSS en JavaScript.
-
-Probleem:
-- Er ontstond verwarring binnen het team over wie welke pagina maakte, waardoor er dubbel werk werd gedaan.
-
-Wat ik heb geleerd:
-- Duidelijke taakverdeling is essentieel
-- Communicatie voorkomt frustratie en tijdverlies
-
-Reflectie:
-Ik had dit zelf eerder kunnen voorkomen door duidelijker te communiceren wat ik aan het doen was.
-
-## Week 3
-### Overgang naar backend
-
-In week 3 zijn we begonnen met het koppelen van de frontend aan de backend. We zijn gaan werken met Node.js en MongoDB.
-
-Ook hebben we onze bestanden omgezet naar .ejs, zodat we met partials konden werken. Dit maakte de code overzichtelijker.
-
-Wat ik heb geleerd:
-- Werken met templates (EJS)
-- Het koppelen van frontend en backend
-- Structuur aanbrengen in code
 
 
 ## Conceptualiseren & verbeelden
