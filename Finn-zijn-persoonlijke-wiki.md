@@ -158,14 +158,36 @@ In server.js heb ik de nieuwe route gekoppeld: app.use("/cms", authRoutes(db)); 
 
 Daarna heb ik in server.js sessions toegevoegd met:
 
-express-session
-connect-mongo
+- express-session
+- connect-mongo
 
 Hiermee blijft een gebruiker ingelogd.
-
 Bij succesvolle login wordt opgeslagen:
-
 req.session.userId = user._id;
+
+Vervolgens heb ik bestaande CMS routes beveiligd: Bijvoorbeeld in:
+
+- /routes/users.js
+
+heb ik een checkAuth middleware toegevoegd:
+if (!req.session.userId) return res.redirect("/cms/login"); 
+Hierdoor kunnen alleen ingelogde gebruikers:
+- /cms/users
+- /cms/events
+- /cms/createuser
+bezoeken.
+
+In:
+/routes/auth.js
+
+heb ik een logout functie toegevoegd:
+- req.session.destroy()
+
+Hiermee wordt:
+- de session verwijderd
+- gebruiker uitgelogd
+- doorgestuurd naar login
+
 
 
 ## Evalueren
