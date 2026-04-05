@@ -99,6 +99,12 @@ Voor de loginpagina heb ik in meerdere bestanden gewerkt. Zo werkte ik onder and
 - login-cms.css – hierin stond de styling, zodat de pagina er netjes uitzag en overzichtelijk bleef.
 <img width="1789" height="964" alt="Scherm­afbeelding 2026-04-04 om 18 13 05" src="https://github.com/user-attachments/assets/777646bd-5747-4b47-9875-469a40f7eb38" />
 
+Voor het login systeem ben ik begonnen met een eenvoudige opzet in Express.js.
+In eerste instantie heb ik alleen een basisformulier gemaakt waarin een gebruiker een e-mailadres en wachtwoord kon invoeren. Dit formulier stuurde de data via een POST-request naar de server.
+
+In deze fase werd de ingevoerde data nog alleen gelogd in de console om te controleren of de verbinding tussen frontend en backend goed werkte. Daarna heb ik een verbinding opgezet met MongoDB om gebruikersgegevens op te slaan en op te halen.
+
+Vervolgens heb ik het registratiesysteem gekoppeld aan de database, waarbij wachtwoorden beveiligd werden opgeslagen met behulp van bcrypt. Hierdoor worden wachtwoorden niet in platte tekst opgeslagen.
 
 ## Evalueren
 
