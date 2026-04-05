@@ -189,6 +189,58 @@ Hiermee wordt:
 - doorgestuurd naar login
 
 ### Pre-Register
+Ik ben begonnen met het maken van de pre-register pagina in:
+
+/views/pre-register.ejs
+
+Hier heb ik een formulier geplaatst waarin gebruikers hun e-mailadres kunnen invoeren om zich vooraf te registreren voor updates en evenementen.
+
+In eerste instantie was het formulier alleen visueel en nog niet gekoppeld aan de backend.
+Daarom heb ik het formulier aangepast zodat het data verstuurt naar de server:
+
+<form method="POST" action="/pre-register">
+  <input type="email" name="email" required />
+  <button type="submit">Pre-Register</button>
+</form>
+
+Hierdoor wordt het e-mailadres via een POST-request naar de server gestuurd.
+
+Vervolgens heb ik in:
+- server.js
+
+een nieuwe route gemaakt om de data te verwerken:
+app.post("/pre-register", async (req, res) => { ... });
+Deze route ontvangt het e-mailadres via req.body.
+
+Daarna heb ik de route gekoppeld aan de MongoDB database.
+Binnen de start() functie heb ik verbinding gemaakt met de database:
+- const db = client.db("CENDO");
+
+Het e-mailadres wordt opgeslagen in een aparte collection:
+
+db.collection("preregister").insertOne({
+  email,
+  createdAt: new Date(),
+});
+
+Om te voorkomen dat dezelfde gebruiker zich meerdere keren registreert, heb ik een controle toegevoegd:
+- const existing = await db.collection("preregister").findOne({ email });
+
+Als het e-mailadres al bestaat, wordt de registratie niet opnieuw opgeslagen.
+Daarnaast wordt het e-mailadres opgeschoond met:
+- email = email.trim().toLowerCase();
+
+Tijdens het ontwikkelen werkte de route in eerste instantie niet goed, omdat de database buiten de start() functie werd aangeroepen.
+Dit heb ik opgelost door de route binnen de start() functie te plaatsen, zodat de databaseverbinding altijd actief is.
+
+In eerste instantie gebruikte ik:
+- res.send("Succesvol geregistreerd");
+
+Dit stuurde de gebruiker naar een lege pagina.
+Daarom heb ik dit aangepast naar:
+- res.redirect("/pre-register");
+
+Hierdoor blijft de gebruiker op dezelfde pagina na het versturen van het formulier.
 
 ## Evalueren
 
