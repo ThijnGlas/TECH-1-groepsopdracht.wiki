@@ -101,29 +101,27 @@ Voor de loginpagina heb ik in meerdere bestanden gewerkt. Zo werkte ik onder and
 
 Voor het login systeem ben ik begonnen met een eenvoudige opzet in Express.js.
 In eerste instantie heb ik alleen een basisformulier gemaakt waarin een gebruiker een e-mailadres en wachtwoord kon invoeren. Dit formulier stuurde de data via een POST-request naar de server.
-
 In deze fase werd de ingevoerde data nog alleen gelogd in de console om te controleren of de verbinding tussen frontend en backend goed werkte. Daarna heb ik een verbinding opgezet met MongoDB om gebruikersgegevens op te slaan en op te halen.
-
 Vervolgens heb ik het registratiesysteem gekoppeld aan de database, waarbij wachtwoorden beveiligd werden opgeslagen met behulp van bcrypt. Hierdoor worden wachtwoorden niet in platte tekst opgeslagen.
-
 Na het prototype heb ik het login systeem verder uitgewerkt naar een werkende en beveiligde functionaliteit.
-
 Ik heb een aparte route (/cms/login) gemaakt voor het inloggen in het CMS. Bij het inloggen wordt gecontroleerd of:
-
 De gebruiker bestaat in de database (op basis van e-mail)
 Het ingevoerde wachtwoord overeenkomt met het opgeslagen (gehashte) wachtwoord
-
 Als beide correct zijn, wordt er een sessie aangemaakt met behulp van express-session. Deze sessie slaat tijdelijk gegevens op, zoals de gebruiker-ID, zodat de gebruiker ingelogd blijft.
-
 Daarnaast wordt de sessie opgeslagen in connect-mongo, zodat de login persistent blijft en beter beveiligd is.
-
 Om de beveiliging te verbeteren heb ik:
-
 Beveiligde routes gemaakt (zoals /cms/users en /cms/events)
 Een middleware toegevoegd die controleert of een gebruiker is ingelogd
 Een logout functie gebouwd die de sessie vernietigt
-
 Hierdoor kunnen alleen ingelogde gebruikers toegang krijgen tot het CMS.
+
+Ik ben begonnen in server.js, waar de basis van de applicatie al stond.
+Hier heb ik gecontroleerd of routes en formulieren werkten en of data correct binnenkwam via req.body.
+<img width="489" height="347" alt="Scherm­afbeelding 2026-04-05 om 18 21 15" src="https://github.com/user-attachments/assets/6f261dc8-b816-417f-911d-a810ca801bae" />
+<img width="509" height="255" alt="Scherm­afbeelding 2026-04-05 om 18 19 50" src="https://github.com/user-attachments/assets/29cc691d-0fed-4bc8-a56e-bf23f643e2ec" />
+
+
+
 ## Evalueren
 
 
