@@ -106,6 +106,24 @@ In deze fase werd de ingevoerde data nog alleen gelogd in de console om te contr
 
 Vervolgens heb ik het registratiesysteem gekoppeld aan de database, waarbij wachtwoorden beveiligd werden opgeslagen met behulp van bcrypt. Hierdoor worden wachtwoorden niet in platte tekst opgeslagen.
 
+Na het prototype heb ik het login systeem verder uitgewerkt naar een werkende en beveiligde functionaliteit.
+
+Ik heb een aparte route (/cms/login) gemaakt voor het inloggen in het CMS. Bij het inloggen wordt gecontroleerd of:
+
+De gebruiker bestaat in de database (op basis van e-mail)
+Het ingevoerde wachtwoord overeenkomt met het opgeslagen (gehashte) wachtwoord
+
+Als beide correct zijn, wordt er een sessie aangemaakt met behulp van express-session. Deze sessie slaat tijdelijk gegevens op, zoals de gebruiker-ID, zodat de gebruiker ingelogd blijft.
+
+Daarnaast wordt de sessie opgeslagen in connect-mongo, zodat de login persistent blijft en beter beveiligd is.
+
+Om de beveiliging te verbeteren heb ik:
+
+Beveiligde routes gemaakt (zoals /cms/users en /cms/events)
+Een middleware toegevoegd die controleert of een gebruiker is ingelogd
+Een logout functie gebouwd die de sessie vernietigt
+
+Hierdoor kunnen alleen ingelogde gebruikers toegang krijgen tot het CMS.
 ## Evalueren
 
 
