@@ -117,9 +117,55 @@ Hierdoor kunnen alleen ingelogde gebruikers toegang krijgen tot het CMS.
 
 Ik ben begonnen in server.js, waar de basis van de applicatie al stond.
 Hier heb ik gecontroleerd of routes en formulieren werkten en of data correct binnenkwam via req.body.
+
 <img width="489" height="347" alt="Scherm­afbeelding 2026-04-05 om 18 21 15" src="https://github.com/user-attachments/assets/6f261dc8-b816-417f-911d-a810ca801bae" />
 <img width="509" height="255" alt="Scherm­afbeelding 2026-04-05 om 18 19 50" src="https://github.com/user-attachments/assets/29cc691d-0fed-4bc8-a56e-bf23f643e2ec" />
 
+Daarna heb ik gewerkt in de map users.js Hier zat al de functionaliteit voor:
+
+- gebruikers aanmaken
+- gebruikers ophalen
+- wachtwoorden hashen
+
+Dit was belangrijk omdat de login later deze data gebruikt.
+
+<img width="1261" height="900" alt="Scherm­afbeelding 2026-04-05 om 18 24 11" src="https://github.com/user-attachments/assets/e464c286-331f-42c5-a0bc-7edc1d1a37cf" />
+<img width="1274" height="819" alt="Scherm­afbeelding 2026-04-05 om 18 23 54" src="https://github.com/user-attachments/assets/1286bcee-298a-4858-91b1-b283b8ea8d90" />
+
+Vervolgens heb ik de login pagina gemaakt in login-cms.ejs Hier heb ik een formulier toegevoegd met:
+
+- email
+- wachtwoord
+
+En het formulier laten posten naar: cms/login
+<img width="1283" height="771" alt="Scherm­afbeelding 2026-04-05 om 18 26 34" src="https://github.com/user-attachments/assets/a233c613-4ff7-48e1-b6a2-907679355479" />
+
+Daarna heb ik een nieuwe file aangemaakt: auth.js Hier heb ik de login functionaliteit gebouwd:
+
+- gebruiker ophalen uit database via email
+- wachtwoord vergelijken met bcrypt
+- foutmeldingen tonen bij verkeerde login
+- bij succes → gebruiker doorsturen naar /cms/events
+
+<img width="1128" height="441" alt="Scherm­afbeelding 2026-04-05 om 18 28 14" src="https://github.com/user-attachments/assets/d3892645-7aae-4eef-a541-bcf2b023ff60" />
+
+<img width="1267" height="668" alt="Scherm­afbeelding 2026-04-05 om 18 28 07" src="https://github.com/user-attachments/assets/84e1291e-cdfa-4f22-84f6-e36595562be2" />
+
+In server.js heb ik de nieuwe route gekoppeld: app.use("/cms", authRoutes(db)); Hierdoor werken deze routes:
+
+- /cms/login
+- /cms/logout
+
+Daarna heb ik in server.js sessions toegevoegd met:
+
+express-session
+connect-mongo
+
+Hiermee blijft een gebruiker ingelogd.
+
+Bij succesvolle login wordt opgeslagen:
+
+req.session.userId = user._id;
 
 
 ## Evalueren
