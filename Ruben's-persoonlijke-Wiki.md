@@ -113,6 +113,12 @@ Hier merkte ik voor het eerst echt hoe een idee uit het ontwerp veranderde in ee
 * artiest bewerken
 * artiest verwijderen
 
+<img width="594" height="249" alt="Scherm­afbeelding 2026-04-06 om 22 03 44" src="https://github.com/user-attachments/assets/18739f2f-5d0a-4a95-9b74-49a5ac6b312a" />
+<img width="566" height="554" alt="Scherm­afbeelding 2026-04-06 om 22 03 33" src="https://github.com/user-attachments/assets/90bf40cc-73dd-4437-b784-e60b14e6f141" />
+<img width="499" height="391" alt="Scherm­afbeelding 2026-04-06 om 22 03 20" src="https://github.com/user-attachments/assets/7ebaee75-c4e4-49e6-a578-902ab68ca449" />
+<img width="530" height="428" alt="Scherm­afbeelding 2026-04-06 om 22 03 09" src="https://github.com/user-attachments/assets/f762dcd4-fc67-4f01-aca5-46adb47f072d" />
+<img width="667" height="568" alt="Scherm­afbeelding 2026-04-06 om 22 02 59" src="https://github.com/user-attachments/assets/198349ff-75c5-4098-9bf4-7bf4b6840eed" />
+
 Hiervoor gebruikte ik ObjectId, zodat MongoDB wist welke artiest aangepast moest worden.
 Toen dit werkte voelde het voor mij alsof ik voor het eerst een complete backend feature had gebouwd.
 
