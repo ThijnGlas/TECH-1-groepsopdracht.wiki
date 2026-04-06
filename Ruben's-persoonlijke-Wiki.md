@@ -226,7 +226,7 @@ Tijdens het project gebruikten we GitHub als centrale plek voor code en planning
 * pull requests
 * GitHub Projects voor taken
 
-(foto GitHub Projects bord / planning)
+<img width="1136" height="702" alt="Scherm­afbeelding 2026-04-06 om 20 27 05" src="https://github.com/user-attachments/assets/4156e735-d813-4020-b850-01e78fb8c873" />
 
 **Het project verliep in fases:**
 * Oriëntatie
