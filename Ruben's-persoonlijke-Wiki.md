@@ -252,3 +252,7 @@ duidelijke structuur in HTML
 overzichtelijke layout
 voldoende witruimte
 Door dit project heb ik geleerd om niet zomaar iets te bouwen, maar eerst na te denken over hoe en waarom iets werkt. Vooral omdat dit mijn eerste keer backend was, heb ik veel nieuwe dingen ontdekt en uitgeprobeerd.
+
+## Feedback teamgenoten
+
+## Eindreflectie
