@@ -194,7 +194,11 @@ Na deze feedback ben ik mijn werk beter gaan documenteren en ben ik mijn proces 
 ## 5. Samen Ontwerpen
 ### Samenwerking binnen het team
 Tijdens dit project was samenwerken essentieel. Voor het coderen moesten we eerst een ontwerp hebben, en we hebben daar samen over nagedacht. We maakten het ontwerp in Figma, een handig systeem waar je met z’n vieren goed kan samenwerken. Het meeste contact verliep via WhatsApp, waarin we elkaar op de hoogte hielden, vragen stelden en problemen bespraken.
+
 We zorgden ervoor dat iedereen wist wat hij of zij aan het doen was, zodat we niet in elkaars werk zaten. Soms was het even zoeken wie welke taak oppakte, maar dit werd steeds beter naarmate het project vorderde. Als iemand ergens niet uitkwam, hielpen we elkaar, waardoor we sneller verder konden en van elkaar leerden.
+
+<img width="1000" height="auto" alt=" " src="https://github.com/user-attachments/assets/8262d9ad-efb0-4c91-bfa0-e86b3b7701af" />
+(foto van alle deelnemers in onze gedeelde Figma)
 
 ### Wat ik heb geleerd:
 * * Het belang van duidelijke communicatie binnen een team
