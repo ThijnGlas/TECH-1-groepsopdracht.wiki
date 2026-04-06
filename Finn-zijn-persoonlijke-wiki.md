@@ -243,8 +243,41 @@ Daarom heb ik dit aangepast naar:
 Hierdoor blijft de gebruiker op dezelfde pagina na het versturen van het formulier.
 
 ## Evalueren
+Tijdens het maken van de login en pre-register heb ik steeds getest of alles goed werkte. Dit was belangrijk omdat deze onderdelen werken met gebruikersgegevens en validatie.
 
+Testen tijdens het bouwen
+Ik heb mijn werk getest door zelf dingen uit te proberen, zoals:
+- registreren met goede en foute gegevens
+- kijken of foutmeldingen verschijnen
+- testen of inloggen werkt
+- controleren wat er gebeurt bij een verkeerd wachtwoord
+Door dit vaak te doen, kon ik fouten snel vinden en oplossen.
 
+**Problemen oplossen**
+Tijdens het maken van de login ging er iets mis: er kon maar één gebruiker inloggen en andere gebruikers werden niet goed uit de database gehaald.
+Samen met Sonja heb ik dit onderzocht. Eerst dachten we dat het probleem lag bij het verwerken van e-mailadressen (zoals email.trim().toLowerCase()), omdat het even leek te werken toen we dat uitzetten.
+Later bleek dat het probleem ergens anders zat, namelijk in het .env bestand. Dit was waarschijnlijk fout gegaan toen we de secret key voor de sessies hadden toegevoegd.
+Nadat we dit hadden aangepast, werkte alles weer goed. Gebruikers konden normaal inloggen en werden correct uit de database opgehaald.
+
+**Feedback**
+Ik kreeg feedback dat ik beter moest documenteren. Eerst was ik vooral bezig met bouwen.
+Daarna ben ik mijn werk beter gaan bijhouden.
+
+**Reflectie**
+Wat ging goed:
+- veel testen tijdens het bouwen
+- fouten oplossen stap voor stap
+- login en registratie werkend gekregen
+
+Wat kan beter:
+- eerder beginnen met documenteren
+- vaker feedback vragen
+
+Volgende keer
+Als ik dit opnieuw doe, ga ik:
+- eerder documenteren
+- beter plannen wanneer ik test
+- sneller feedback vragen
 
 ## Samen ontwerpen
 
