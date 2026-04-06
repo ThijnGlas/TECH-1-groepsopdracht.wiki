@@ -289,6 +289,9 @@ Als iemand ergens niet uitkwam, hielpen we elkaar. Daardoor konden we sneller ve
 
 ### Werken met GitHub
 Voor het samenwerken aan de code gebruikten we GitHub. We werkten allemaal in onze eigen branch, zodat we tegelijk konden werken zonder elkaars code te overschrijven. Als iets af was, voegden we het samen met de main branch. Dit deden we niet zomaar, maar we keken eerst of alles goed werkte. We bespraken dingen ook samen, vaak tijdens de les of via WhatsApp. Daardoor konden we uitleggen wat we hadden gemaakt en fouten sneller vinden. Soms ontstonden er merge conflicts, vooral als we in dezelfde bestanden werkten. Die hebben we opgelost door goed naar de code te kijken en samen te overleggen.
+**Wat ik heb geleerd:**
+- Hoe branches werken
+- Hoe belangrijk structuur en afspraken zijn binnen Git
 
 ### Reflectie op samenwerken
 **Wat ging goed?**
@@ -300,18 +303,13 @@ Voor het samenwerken aan de code gebruikten we GitHub. We werkten allemaal in on
 - duidelijke taakverdeling van tevoren
 - gezamenlijke meetings op school
 
+## Professioneel & Georganiseerd Ontwerpen
+Om strcutuur te hebben in het project gebruikten we git voor onze documentatie, de pull request werden nauwkeurig bijgehouden en dat was fijn. We hebben gebruik gemaakt van github projects voor een duidelijke taakverdeling. 
+<img width="1113" height="531" alt="Scherm­afbeelding 2026-04-06 om 13 07 14" src="https://github.com/user-attachments/assets/30375ff7-c1f4-4436-a624-3eb7621184b6" />
 
-
-
-
-
-## Samenwerken met Git
-
-We leerden werken met branches en het samenwerken via Git. In de praktijk vond ik dit soms lastig, vooral bij merge conflicts en het werken aan dezelfde bestanden.
-
-Wat ik heb geleerd:
-- Hoe branches werken
-- Hoe belangrijk structuur en afspraken zijn binnen Git
-
-Reflectie:
-Ik wil beter worden in Git, zodat ik minder afhankelijk ben van anderen of hulpmiddelen.
+## Vakkundig en onderzoekend ontwerpen
+Tijdens dit project probeerde ik goed na te denken over wat ik maakte. Backend was niet helemaal nieuw voor mij, maar ik heb er wel veel nieuwe dingen geleerd en uitgeprobeerd.
+Als iets niet lukte, zocht ik eerst zelf informatie op en probeerde ik verschillende oplossingen. Als ik er daarna nog niet uitkwam, besprak ik het met mijn teamgenoten.
+Bij het ontwerp lette ik erop dat de website duidelijk en overzichtelijk bleef. Belangrijke onderdelen maakte ik goed zichtbaar en ik zorgde voor genoeg witruimte, zodat het rustig oogt.
+We hadden ook afspraken over de code, zoals duidelijke namen en een vaste structuur. Met ESLint konden we fouten sneller vinden en onze code netjes houden.
+Door dit project heb ik geleerd eerst na te denken over hoe iets werkt en waarom, en heb ik veel nieuwe dingen ontdekt in backend en frontend.
