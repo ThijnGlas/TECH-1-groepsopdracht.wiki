@@ -38,6 +38,12 @@ Voor het CMS hebben we samen verschillende ideeën bedacht voor hoe we evenement
 
 <img width="816" height="528" alt="Scherm­afbeelding 2026-04-02 om 16 38 57" src="https://github.com/user-attachments/assets/95fce3b0-c136-4818-9d33-561ee815ef3a" />
 
+Ik had daarnaast ook een eigen inspiratie board gemaakt met wat voor opties er waren om de evenementen te laten zien. En 2 variaties gemaakt van de evenementen pagina zodat mijn team en ik meer konden kiezen welke het meest gepast was. 
+<img width="754" height="258" alt="Scherm­afbeelding 2026-04-06 om 22 59 48" src="https://github.com/user-attachments/assets/f0535adf-3a80-4498-8cfe-f399bd1b9877" />
+<img width="1024" height="1536" alt="Cendo Event page" src="https://github.com/user-attachments/assets/b50a7744-fafc-415c-a8f3-ecfc5bf17248" />
+<img width="1024" height="1536" alt="Cendo Event Page2" src="https://github.com/user-attachments/assets/f34780dc-0431-4b37-ae39-e235062483e9" />
+
+
 
 # Prototypen & uitwerken
 
