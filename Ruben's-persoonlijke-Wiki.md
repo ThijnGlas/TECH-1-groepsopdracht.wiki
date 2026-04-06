@@ -192,23 +192,31 @@ Na deze feedback ben ik mijn werk beter gaan documenteren en ben ik mijn proces 
 
 ## 5. Samen Ontwerpen
 ### Samenwerking binnen het team
-Tijdens het project speelde samenwerking een belangrijke rol. We werkten eerst samen in Figma zodat iedereen hetzelfde beeld had van de website.
+Tijdens dit project was samenwerken natuurlijk essentieel. We werkten in verschillende branches, maar moesten wel weten wat en waar iets gebeurde.
+Voor het coderen moesten we eerst een ontwerp hebben en hebben we daar samen over nagedacht. We maakten dat ontwerp in Figma, dat is een handig systeem waar je met z’n vieren goed kan samenwerken.
+We hadden het meeste contact via WhatsApp. Daarin hielden we elkaar op de hoogte en stelden we vragen als iets niet duidelijk was. We hielden elkaar ook op de hoogte van wat we deden, zodat we niet in elkaars werk gingen zitten. Soms was het even zoeken wie wat oppakte, maar uiteindelijk ging dat steeds beter. Als iemand ergens niet uitkwam, hielpen we elkaar. Daardoor konden we sneller verder en leerden we ook van elkaar.
+
 (foto Figma bestand met meerdere teamleden actief)
 
 ### Werken met GitHub
-Voor samenwerking gebruikten we GitHub.
+Voor het samenwerken aan de code gebruikten we GitHub. We werkten allemaal in onze eigen branch, zodat we tegelijk konden werken zonder elkaars code te overschrijven.
+Als iets af was, voegden we het samen met de main branch. Dit deden we niet zomaar, maar we keken eerst of alles goed werkte. We bespraken dingen ook samen, vaak tijdens de les of via WhatsApp. Daardoor konden we uitleggen wat we hadden gemaakt en fouten sneller vinden.
+Soms ontstonden er merge conflicts, vooral als we in dezelfde bestanden werkten. Deze hebben we opgelost door goed naar de code te kijken en samen te overleggen.
 
-**Voor pull requests te mergen**
-**code te controleren**
-**mergeconflicten op te lossen**
-**Pull requests werden vaak samen besproken tijdens lessen of via WhatsApp.**
-**(foto GitHub repository of pull request overzicht)**
-**Communicatie en elkaar helpen**
-**We hielpen elkaar regelmatig bij:**
-**Git problemen**
-**frontend/backend koppelingen**
-**styling vragen**
-**Dit zorgde ervoor dat iedereen betrokken bleef bij het project.**
+**Wat ik heb geleerd****
+* Hoe branches werken
+* Het belang van structuur en afspraken binnen Git
+* Samenwerken en elkaar helpen bij problemen
+* Pull requests bespreken en fouten sneller vinden
+
+### Reflectie op samenwerken
+**Wat ging goed?**
+* duidelijke communicatie
+* elkaar helpen bij problemen
+* pull requests bespreken
+* Wat kon beter?
+* duidelijke taakverdeling vooraf
+* gezamenlijke meetings plannen
 
 ## 6. Professioneel & Georganiseerd Ontwerpen
 Tijdens het project gebruikten we GitHub als centrale plek voor code en planning.
