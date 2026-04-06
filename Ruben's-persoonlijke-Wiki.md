@@ -258,8 +258,7 @@ Belangrijke keuzes en resultaten werden vastgelegd in commits, pull requests en 
 Backend development was voor mij nieuw tijdens dit project. Ik moest daarom veel zelf uitzoeken. Als ik ergens niet uitkwam, keek ik eerst in de lesstof, probeerde ik verschillende oplossingen en overlegde daarna met teamgenoten.
 We maakten met het team afspraken over de kwaliteit van de code en gebruikten ESLint om fouten sneller te zien en de code netjes te houden 
 
-<img width="525" height="524" alt="Scherm­afbeelding 2026-04-06 om 22 20 26" src="https://github.com/user-attachments/assets/62bec39c-7b8b-4262-9498-1a74d765f861" />
-
+<img width="711" height="806" alt="Scherm­afbeelding 2026-04-06 om 22 22 05" src="https://github.com/user-attachments/assets/263557bf-3c0f-4cdd-9d24-dcd14a6f53e9" />
 
 Ook dacht ik na over gebruiksvriendelijkheid: duidelijke structuur in HTML, overzichtelijke pagina’s en genoeg witruimte.
 Door dit project heb ik geleerd om niet zomaar iets te bouwen, maar eerst te bedenken hoe en waarom iets werkt. Vooral omdat dit mijn eerste keer backend was, heb ik veel nieuwe dingen geleerd en uitgeprobeerd.
