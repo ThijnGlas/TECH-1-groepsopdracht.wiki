@@ -319,16 +319,25 @@ Door dit project heb ik geleerd eerst na te denken over hoe iets werkt en waarom
 **Tip**
 
 Probeer een meer open houding aan te nemen wanneer anderen hun werk of ideeën delen. Het is niet altijd nodig om direct te laten zien dat jij denkt dat het beter kan; soms helpt het om eerst te luisteren en de ander de ruimte te geven.
+
 **Top**
 
 Je bent goed in het uitvoeren van je taken en begrijpt duidelijk wat er van je verwacht wordt. Je houdt overzicht over deadlines en weet goed wat er moet gebeuren. Daarnaast ben je behulpzaam en sta je klaar om anderen te helpen wanneer daarom gevraagd wor
 
 ### Ruben:
 **Tip**
+
+Soms zou je iets meer kunnen uitleggen of je ideeën delen, zodat het team nog sneller begrijpt wat je bedoelt
  
 **Top**
 
+Het is fijn om met je samen te werken. Je werkt goed in teamverband en probeert altijd oplossingsgericht te denken. Je bent vaak aanwezig, wat het samenwerken makkelijker maakt.
 
 ### Tin:
 **Tip**
+
+Probeer wat vaker aanwezig te zijn, zodat we dingen ook in het echt kunnen bespreken. Dat is soms net iets handiger voor het team.
+
 **Top**
+
+Het is fijn om met je samen te werken. Je werkt goed in teamverband en probeert oplossingsgericht te denken. Je voert je taken uitstekend uit en denkt mee met de planning
