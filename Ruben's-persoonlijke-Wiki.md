@@ -196,6 +196,7 @@ Tijdens dit project was samenwerken natuurlijk essentieel. We werkten in verschi
 Voor het coderen moesten we eerst een ontwerp hebben en hebben we daar samen over nagedacht. We maakten dat ontwerp in Figma, dat is een handig systeem waar je met z’n vieren goed kan samenwerken.
 We hadden het meeste contact via WhatsApp. Daarin hielden we elkaar op de hoogte en stelden we vragen als iets niet duidelijk was. We hielden elkaar ook op de hoogte van wat we deden, zodat we niet in elkaars werk gingen zitten. Soms was het even zoeken wie wat oppakte, maar uiteindelijk ging dat steeds beter. Als iemand ergens niet uitkwam, hielpen we elkaar. Daardoor konden we sneller verder en leerden we ook van elkaar.
 
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-04-06 om 20 32 48" src="https://github.com/user-attachments/assets/1c67d046-73d2-43cf-9572-21a37121d734" />
 (foto Figma bestand met meerdere teamleden actief)
 
 ### Werken met GitHub
