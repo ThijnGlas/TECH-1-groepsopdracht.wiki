@@ -259,6 +259,9 @@ Door dit project heb ik geleerd om niet zomaar iets te bouwen, maar eerst na te 
 
 <img width="906" height="300" alt="Scherm­afbeelding 2026-04-06 om 20 11 26" src="https://github.com/user-attachments/assets/7e334403-4f07-4aa0-87ff-3188ef446c02" />
 
+<img width="906" height="269" alt="Scherm­afbeelding 2026-04-06 om 20 19 55" src="https://github.com/user-attachments/assets/6868a8f2-75cc-405c-9f3d-2cdf6dc9062b" />
+
+
 ## Eindreflectie
 Het project TECH was voor mij een waardevolle ervaring waarin ik veel heb geleerd over zowel frontend als backend development, samenwerken in een team, en het ontwerpen van een gebruiksvriendelijke website.
 
