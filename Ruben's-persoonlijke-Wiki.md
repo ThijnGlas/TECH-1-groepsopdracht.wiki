@@ -259,6 +259,23 @@ Door dit project heb ik geleerd om niet zomaar iets te bouwen, maar eerst na te 
 
 <img width="906" height="300" alt="Scherm­afbeelding 2026-04-06 om 20 11 26" src="https://github.com/user-attachments/assets/7e334403-4f07-4aa0-87ff-3188ef446c02" />
 
-
-
 ## Eindreflectie
+Het project TECH was voor mij een waardevolle ervaring waarin ik veel heb geleerd over zowel frontend als backend development, samenwerken in een team, en het ontwerpen van een gebruiksvriendelijke website.
+
+Tijdens dit project heb ik ontdekt hoe belangrijk het is om een duidelijk ontwerp en plan te hebben voordat je begint met coderen. Door eerst wireframes en een Hi-Fi prototype te maken, konden we structuur aanbrengen en voorkwamen we dat we dubbel werk deden of verkeerde aannames maakten. Het koppelen van ontwerp aan techniek, bijvoorbeeld bij het Artists CMS, was een belangrijke stap waarbij ik leerde hoe een idee uit Figma kan uitgroeien tot een werkende functionaliteit op de website.
+
+Technisch gezien heb ik veel geleerd over backend development, zoals het werken met MongoDB, Multer, en het maken van dynamische routes. Het hover-effect voor artiesten was een uitdaging waarin ik ervaring heb opgedaan met animaties en interactieve functionaliteit. Daarnaast heb ik veel geleerd over gestructureerd debuggen en het oplossen van problemen door gebruik te maken van developer tools.
+
+Wat samenwerking betreft, heb ik ervaren hoe belangrijk communicatie is binnen een team. Door regelmatig contact via WhatsApp en het bespreken van voortgang, problemen en oplossingen, konden we efficiënt samenwerken en van elkaar leren. Het werken met GitHub leerde me hoe belangrijk het is om overzicht te houden over branches, pull requests en merge conflicts, ook als je niet de leiding hebt.
+
+**Wat goed ging:**
+* Zelfstandig testen en debuggen van code
+* Ideeën uit ontwerp omzetten naar werkende functionaliteit
+* Samenwerken en elkaar helpen bij technische problemen
+
+**Wat beter kan:**
+* Vroeger starten met documentatie en wiki
+* Duidelijkere taakverdeling en planning vooraf
+* Regelmatig tussentijdse feedbackmomenten inplannen
+
+Al met al heeft dit project mij niet alleen nieuwe technische vaardigheden bijgebracht, maar ook inzicht gegeven in hoe je effectief samenwerkt, problemen oplost en een project van begin tot eind organiseert. Voor toekomstige projecten neem ik deze ervaringen mee om nog gestructureerder te werken, feedback sneller te verwerken, en mijn werk beter te documenteren.
