@@ -72,7 +72,7 @@ We kozen een speelser en opvallender font zodat de website minder standaard aanv
 **Layout en indeling**
 Elementen werden duidelijker geplaatst zodat informatie sneller scanbaar werd voor de gebruiker.
 
-<img width="559" height="640" alt="Scherm­afbeelding 2026-04-06 om 20 39 22" src="https://github.com/user-attachments/assets/3546ea73-0d3f-43ef-bf8e-f137e5a1eb3f" />
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-04-06 om 20 39 22" src="https://github.com/user-attachments/assets/3546ea73-0d3f-43ef-bf8e-f137e5a1eb3f" />
 
 
 Uiteindelijk hebben we besloten deze redesigns nog niet door te voeren, omdat dit te veel tijd zou kosten binnen de planning van het project. Wel hebben we afgesproken dat deze ideeën later nog gebruikt kunnen worden.
