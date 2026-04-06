@@ -255,17 +255,14 @@ Belangrijke keuzes en resultaten werden vastgelegd in commits, pull requests en 
 <img width="1136" height="702" alt="Scherm­afbeelding 2026-04-06 om 20 27 05" src="https://github.com/user-attachments/assets/d796ea54-288f-48a1-99ed-4826362dbda6" />
 
 ## 7. Onderzoekend & Vakkundig Ontwerpen
-Backend development was voor mij nieuw tijdens dit project. Daardoor moest ik veel zelf uitzoeken.
-Wanneer ik ergens niet uitkwam:
-zocht ik documentatie op
-probeerde ik verschillende oplossingen
-overlegde ik daarna met teamgenoten
-We maakten binnen het team afspraken over codekwaliteit en gebruikten ESLint om fouten sneller te zien en consistent te werken.
-Ook dacht ik na over gebruiksvriendelijkheid:
-duidelijke structuur in HTML
-overzichtelijke layout
-voldoende witruimte
-Door dit project heb ik geleerd om niet zomaar iets te bouwen, maar eerst na te denken over hoe en waarom iets werkt. Vooral omdat dit mijn eerste keer backend was, heb ik veel nieuwe dingen ontdekt en uitgeprobeerd.
+Backend development was voor mij nieuw tijdens dit project. Ik moest daarom veel zelf uitzoeken. Als ik ergens niet uitkwam, keek ik eerst in de lesstof, probeerde ik verschillende oplossingen en overlegde daarna met teamgenoten.
+We maakten met het team afspraken over de kwaliteit van de code en gebruikten ESLint om fouten sneller te zien en de code netjes te houden 
+
+<img width="525" height="524" alt="Scherm­afbeelding 2026-04-06 om 22 20 26" src="https://github.com/user-attachments/assets/62bec39c-7b8b-4262-9498-1a74d765f861" />
+
+
+Ook dacht ik na over gebruiksvriendelijkheid: duidelijke structuur in HTML, overzichtelijke pagina’s en genoeg witruimte.
+Door dit project heb ik geleerd om niet zomaar iets te bouwen, maar eerst te bedenken hoe en waarom iets werkt. Vooral omdat dit mijn eerste keer backend was, heb ik veel nieuwe dingen geleerd en uitgeprobeerd.
 
 ## Feedback teamgenoten
 
