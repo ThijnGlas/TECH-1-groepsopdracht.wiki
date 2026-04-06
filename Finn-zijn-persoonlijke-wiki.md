@@ -313,3 +313,20 @@ Als iets niet lukte, zocht ik eerst zelf informatie op en probeerde ik verschill
 Bij het ontwerp lette ik erop dat de website duidelijk en overzichtelijk bleef. Belangrijke onderdelen maakte ik goed zichtbaar en ik zorgde voor genoeg witruimte, zodat het rustig oogt.
 We hadden ook afspraken over de code, zoals duidelijke namen en een vaste structuur. Met ESLint konden we fouten sneller vinden en onze code netjes houden.
 Door dit project heb ik geleerd eerst na te denken over hoe iets werkt en waarom, en heb ik veel nieuwe dingen ontdekt in backend en frontend.
+
+## Feedback
+### Thijn:
+**Tip**
+Probeer een meer open houding aan te nemen wanneer anderen hun werk of ideeën delen. Het is niet altijd nodig om direct te laten zien dat jij denkt dat het beter kan; soms helpt het om eerst te luisteren en de ander de ruimte te geven.
+**Top**
+Je bent goed in het uitvoeren van je taken en begrijpt duidelijk wat er van je verwacht wordt. Je houdt overzicht over deadlines en weet goed wat er moet gebeuren. Daarnaast ben je behulpzaam en sta je klaar om anderen te helpen wanneer daarom gevraagd wor
+
+### Ruben:
+**Tip**
+ 
+**Top**
+
+
+### Tin:
+**Tip**
+**Top**
