@@ -30,7 +30,7 @@ Daarom wilde ik dat artiesten niet alleen als tekst zichtbaar waren, maar dat er
 
 ## 2. Conceptualiseren & Verbeelden
 ### Wireframes en prototype maken
-Voordat we begonnen met coderen hebben we eerst een Hi-Fi prototype gemaakt in Figma. Ik heb hier actief aan meegewerkt. Dit hielp ons enorm omdat we eerst konden zien hoe de website eruit zou gaan zien voordat we code gingen schrijven.
+Voordat we begonnen met coderen hebben we eerst een Hi-Fi prototype gemaakt in Figma. Ik heb hier actief aan meegewerkt. Dit hielp ons enorm, omdat we eerst konden zien hoe de website eruit zou gaan zien voordat we code gingen schrijven.
 Ik werkte mee aan onder andere:
 * FAQ pagina
 * Huisregels pagina
@@ -38,23 +38,47 @@ Ik werkte mee aan onder andere:
 * Contact pagina
 * Pre-register pagina
 * Event detail pagina
-We maakten ook een huisstijlblad met kleuren, fonts en stijlafspraken. Hierdoor bleef de website overal hetzelfde aanvoelen.
 
+### Huisstijlblad
+We maakten ook een huisstijlblad met kleuren, fonts en stijlafspraken. Hierdoor bleef de website overal hetzelfde aanvoelen en kreeg het project een duidelijke identiteit.
 <img width="641" height="480" alt="Scherm­afbeelding 2026-03-31 om 15 03 30" src="https://github.com/user-attachments/assets/ca5f52b5-797b-4053-a9be-31e00236e65b" />
 
-
 Door eerst te ontwerpen wisten we:
-hoe de navigatie werkte
-welke pagina’s iedereen ging bouwen
-hoe de website eruit moest zien
-Dit maakte het coderen later veel overzichtelijker
+* hoe de navigatie werkte
+* welke pagina’s iedereen ging bouwen
+* hoe de website eruit moest zien
+
+Dit maakte het coderen later veel overzichtelijker en voorkwam dat we dingen dubbel of verkeerd zouden bouwen.
 
 ### Idee voor de artiestenfeature
 Tijdens het ontwerpen bedacht ik dat het vet zou zijn als:
-je artiesten in het CMS kan toevoegen
-je daar een foto bij uploadt
-die foto verschijnt wanneer je over de naam hovert
-Zo werd backend direct gekoppeld aan design en gebruikerservaring
+* je artiesten in het CMS kan toevoegen
+* je daar een foto bij uploadt
+* die foto verschijnt wanneer je over de naam hovert
+
+Hier ontstond voor mij voor het eerst de koppeling tussen design en backend. Het begon als een ontwerpidee in Figma, maar werd later een echte interactieve functionaliteit op de website.
+
+## Redesigns maken
+Samen met Finn heb ik later twee redesigns gemaakt om te onderzoeken of het ontwerp visueel sterker kon worden.
+We vonden dat het oorspronkelijke design nog iets te rustig was en niet helemaal de energie van een house-event uitstraalde. Daarom hebben we nieuwe varianten ontworpen waarin we experimenteerden met stijl en sfeer.
+Bij de redesigns heb ik gekeken naar:
+### Kleuren
+Eerst kozen we rood/oranje tinten om warmte en energie uit te stralen. Later voegden we meer wit- en beige tinten toe zodat het ontwerp rustiger en overzichtelijker werd.
+
+### Lettertype
+We kozen een speelser en opvallender font zodat de website minder standaard aanvoelde en beter bij het evenement paste.
+Layout en indeling
+Elementen werden duidelijker geplaatst zodat informatie sneller scanbaar werd voor de gebruiker.
+
+(foto redesign 1)
+(foto redesign 2)
+
+Uiteindelijk hebben we besloten deze redesigns nog niet door te voeren, omdat dit te veel tijd zou kosten binnen de planning van het project. Wel hebben we afgesproken dat deze ideeën later nog gebruikt kunnen worden.
+
+Door dit proces heb ik geleerd dat:
+* ontwerpen niet meteen perfect hoeft te zijn
+* itereren een normaal onderdeel van design is
+* planning soms bepaalt welke ideeën je wel of niet uitvoert
 
 ### Backend Artists CMS
 Dit was mijn grootste onderdeel binnen het project.
@@ -63,58 +87,56 @@ Je kan:
 * artiest toevoegen
 * artiest aanpassen
 * artiest verwijderen
-* Elke artiest heeft een naam en een foto
-* Foto uploaden
-* Voor het uploaden van foto’s gebruikte ik Multer. Dit zorgt ervoor dat bestanden via een formulier naar de server gestuurd kunnen worden.
-
+* elke artiest heeft een naam en een foto
+* foto uploaden via Multer
+Voor het uploaden van foto’s gebruikte ik Multer, waardoor bestanden via een formulier naar de server gestuurd kunnen worden.
 <img width="716" height="486" alt="Scherm­afbeelding 2026-03-31 om 15 16 43" src="https://github.com/user-attachments/assets/5c1e056a-3eb8-47a9-be72-98ecb93ab0dd" />
 
+### Wat er gebeurt
+de foto wordt opgeslagen in public/uploads/artists/
+elke upload krijgt een unieke naam
+het pad naar de foto wordt opgeslagen in MongoDB
+Als je een artiest bewerkt hoef je niet verplicht een nieuwe foto te uploaden. De oude afbeelding blijft dan gewoon bestaan.
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 04 19" src="https://github.com/user-attachments/assets/6e678260-bfce-4507-b97e-4b0004e3467b" /> <img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 04 57" src="https://github.com/user-attachments/assets/12c09b68-23b9-4b06-a746-e44562060f7e" />
 
-### Wat er gebeurt:
-de foto wordt opgeslagen in public/uploads/artists/;
-elke upload krijgt een unieke naam;
-het pad naar de foto wordt opgeslagen in MongoDB.
-Als je een artiest bewerkt hoef je niet verplicht een nieuwe foto te uploaden. Als je dat niet doet blijft de oude gewoon bestaan.
-<img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 04 19" src="https://github.com/user-attachments/assets/6e678260-bfce-4507-b97e-4b0004e3467b" />
-<img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 04 57" src="https://github.com/user-attachments/assets/12c09b68-23b9-4b06-a746-e44562060f7e" />
-
+Hier merkte ik voor het eerst echt hoe een idee uit het ontwerp veranderde in een werkende backend functionaliteit.
 
 ### Routes maken
 In artists.js heb ik routes gemaakt voor:
-artiesten ophalen
-nieuwe artiest aanmaken
-artiest bewerken
-artiest verwijderen
-Hiervoor gebruikte ik ObjectId zodat MongoDB wist welke artiest aangepast moest worden.
-Toen dit werkte voelde het voor mij alsof ik voor het eerst echt een complete backend feature had gemaakt.
+* artiesten ophalen
+* nieuwe artiest aanmaken
+* artiest bewerken
+* artiest verwijderen
+
+Hiervoor gebruikte ik ObjectId, zodat MongoDB wist welke artiest aangepast moest worden.
+Toen dit werkte voelde het voor mij alsof ik voor het eerst een complete backend feature had gebouwd.
 
 ### Dynamische artiestenpagina
 Daarna heb ik de artiestenpagina gekoppeld aan de database.
-De namen stonden niet meer hardcoded in HTML maar kwamen automatisch uit de database.
+De namen stonden niet meer hardcoded in HTML maar werden automatisch opgehaald.
 De layout:
-5 artiesten per rij
-puntjes tussen namen
-afwisselende kleuren
+* 5 artiesten per rij
+* puntjes tussen namen
+* afwisselende kleuren
+
 Dit heb ik gemaakt met een forEach loop en index % 5.
-<img width="685" height="490" alt="Scherm­afbeelding 2026-03-31 om 15 06 43" src="https://github.com/user-attachments/assets/331ddb6a-d19e-44ac-b0c1-3c392a76bed1" />
-
-<img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 05 45" src="https://github.com/user-attachments/assets/a920a109-7316-46a0-a0a9-a920150fc7b6" />
-
-
+<img width="685" height="490" alt="Scherm­afbeelding 2026-03-31 om 15 06 43" src="https://github.com/user-attachments/assets/331ddb6a-d19e-44ac-b0c1-3c392a76bed1" /> <img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 05 45" src="https://github.com/user-attachments/assets/a920a109-7316-46a0-a0a9-a920150fc7b6" />
 
 ### Hover effect en animatie
-Het leukste gedeelte vond ik het hover effect
-* Wanneer je over een artiestnaam gaat
+Het leukste gedeelte vond ik het hover effect.
+Wanneer je over een artiestnaam gaat:
 * verschijnt de artiestfoto bij je muis
 * volgt de foto je cursor
 * komt de afbeelding soepel in beeld
+
 Ik gebruikte hiervoor requestAnimationFrame zodat de beweging vloeiend aanvoelt.
 
-Ook maakte ik dat:
+Daarnaast zorgde ik ervoor dat:
 * de actieve artiest wit wordt
 * andere namen achter de foto verdwijnen
-* alles netjes zichtbaar blijft met z-index
-Dit was technisch best lastig maar uiteindelijk werkte het precies zoals ik wilde.
+* alles correct zichtbaar blijft met z-index
+
+Dit was technisch best lastig, maar uiteindelijk werkte het precies zoals ik het voor ogen had.
 <img width="1000" height="auto" alt="Scherm­afbeelding 2026-03-31 om 15 07 41" src="https://github.com/user-attachments/assets/0804d115-82aa-448e-8839-8f0824317963" />
 
 
