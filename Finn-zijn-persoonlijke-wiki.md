@@ -280,6 +280,27 @@ Als ik dit opnieuw doe, ga ik:
 - sneller feedback vragen
 
 ## Samen ontwerpen
+### Samenwerking binnen het team
+Tijdens dit project was samenwerken natuurlijk essentieel. We werkten in verschillende branches, maar we moesten wel weten wat en waar iets gebeurde.
+Voor het coderen moesten we natuurlijk een ontwerp hebben en hebben we daar samen over nagedacht. We maakten dat ontwerp in Figma, dat is een handig systeem waar je met z’n vieren goed kan samenwerken.
+We hadden het meeste contact via WhatsApp. Daarin hielden we elkaar op de hoogte en stelden we vragen als iets niet duidelijk was.
+We hielden elkaar ook op de hoogte van wat we deden, zodat we niet in elkaars werk gingen zitten. Soms was het even zoeken wie wat oppakte, maar uiteindelijk ging dat steeds beter.
+Als iemand ergens niet uitkwam, hielpen we elkaar. Daardoor konden we sneller verder en leerden we ook van elkaar.
+
+### Werken met GitHub
+Voor het samenwerken aan de code gebruikten we GitHub. We werkten allemaal in onze eigen branch, zodat we tegelijk konden werken zonder elkaars code te overschrijven. Als iets af was, voegden we het samen met de main branch. Dit deden we niet zomaar, maar we keken eerst of alles goed werkte. We bespraken dingen ook samen, vaak tijdens de les of via WhatsApp. Daardoor konden we uitleggen wat we hadden gemaakt en fouten sneller vinden. Soms ontstonden er merge conflicts, vooral als we in dezelfde bestanden werkten. Die hebben we opgelost door goed naar de code te kijken en samen te overleggen.
+
+### Reflectie op samenwerken
+**Wat ging goed?**
+- duidelijke comminucatie
+- elkaar helpen bij problemen
+- pull request bespreken
+
+**Wat ging minder goed?**
+- duidelijke taakverdeling van tevoren
+- gezamenlijke meetings op school
+
+
 
 
 
