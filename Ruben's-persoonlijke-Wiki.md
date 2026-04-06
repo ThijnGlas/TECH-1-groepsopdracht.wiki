@@ -238,6 +238,7 @@ Tijdens het project gebruikten we GitHub als centrale plek voor code en planning
 
 Belangrijke keuzes werden vastgelegd in commits, pull requests en deze wiki.
 
+<img width="903" height="806" alt="Scherm­afbeelding 2026-04-06 om 20 48 12" src="https://github.com/user-attachments/assets/59fa009d-46d5-40df-8a7f-0c09476359bf" />
 (foto commit geschiedenis GitHub)
 
 Ik leerde dat professioneel werken niet alleen programmeren is, maar ook plannen, samenwerken en documenteren.
