@@ -436,6 +436,32 @@ Pull requests werden gezamenlijk besproken, zowel tijdens contactmomenten als vi
 
 Daarnaast was er binnen het team sprake van continue communicatie over ontwerp- en technische keuzes. Door regelmatig feedback aan elkaar te vragen en elkaar te helpen bij problemen, hebben we als team efficiënter kunnen werken en de kwaliteit van het product verbeterd.
 
+We hebben ook een feedback sessie gehad waar we elkaar feedback gaven, dit is de feedback die ik heb gekregen per persoon:
+
+**Ruben**
+Top:
+Je neemt de leiding goed en hebt me met jouw kennis ook zeker verder geholpen als ik ergens vast liep, of we een technisch probleem hadden als team wist jij het vaak op te lossen!
+
+Tip:
+Probeer soms je eigen ideeën iets meer los te laten en ook in teamverband ruimte te geven aan andermans ideeën  
+
+
+**Finn**
+Top:
+Je bent goed in het uitvoeren van je taken en begrijpt duidelijk wat er van je verwacht wordt. Je houdt overzicht over deadlines en weet goed wat er moet gebeuren. Daarnaast ben je behulpzaam en sta je klaar om anderen te helpen wanneer daarom gevraagd wordt.
+
+Tip:
+Probeer een meer open houding aan te nemen wanneer anderen hun werk of ideeën delen. Het is niet altijd nodig om direct te laten zien dat jij denkt dat het beter kan; soms helpt het om eerst te luisteren en de ander de ruimte te geven.
+
+**Tin**
+Top:
+Tijdens de lessen neem je een actieve rol in het plannen van het werk en het verdelen van taken. Hierdoor weet iedereen wat er gedaan moet worden en verloopt de samenwerking gestructureerd.
+
+Tip:
+Probeer naast het verdelen van taken ook regelmatig te checken of iedereen op schema ligt en of iemand hulp nodig heeft. Zo blijft het team nog beter samenwerken.
+
+Uit deze feedback haal ik dus dat mijn sterke punten liggen in het nemen van leiding, het overzicht bewaken en het helpen van teamgenoten bij technische problemen. Een duidelijk verbeterpunt dat is genoemd is dat ik soms te snel mijn eigen ideeën doordruk en te weinig ruimte laat voor anderen. Dit is iets wat ik in een volgend project bewuster mee wil nemen.
+
 
 ## Professioneel & georganiseerd ontwerpen
 Om het project gestructureerd te laten verlopen, hebben we gebruikgemaakt van GitHub als centrale plek voor onze code en documentatie. Hierin hielden we onze voortgang bij en werkten we samen via branches en pull requests. Ook maakte we gebruik van de projects in github, hier hebben we taken die nog gedaan moesten worden bijgehouden voor een duidelijke planning.
