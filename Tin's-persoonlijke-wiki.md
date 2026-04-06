@@ -154,6 +154,15 @@ Daarnaast heb ik rekening gehouden met:
 
 **Tip:** Probeer vaker zelf initiatief te nemen binnen het project, bijvoorbeeld door zelf met ideeën te komen of taken op te pakken. Zo draag je nog actiever bij aan het teamproces.
 
+# Zelfreflectie op gekregen feedback/tips
+Een terugkerend punt in de feedback was dat ik vaker fysiek aanwezig zou moeten zijn op school, zodat ik mijn teamgenoten beter kan ondersteunen bij problemen en vragen. Ik begrijp deze feedback en zie in dat mijn aanwezigheid waardevol kan zijn, vooral wanneer anderen vastlopen en er direct hulp nodig is.
+
+Tegelijkertijd ben ik van mening dat ik, ondanks mijn beperkte aanwezigheid op school, een consistente bijdrage heb geleverd aan het project. Ik heb mijn taken uitgevoerd en mijn team via WhatsApp op de hoogte gehouden van mijn voortgang, waardoor de samenwerking ook buiten de lessen goed bleef verlopen.
+
+Daarnaast waren meerdere teamgenoten zelf ook niet altijd aanwezig op school en werd de lesstof niet altijd als even relevant of interessant ervaren binnen ons team. Dit heeft mogelijk ook invloed gehad op de gezamenlijke aanwezigheid.
+
+Voor de toekomst neem ik de feedback mee om vaker fysiek aanwezig te zijn, zodat ik mijn team beter kan ondersteunen en sneller kan helpen bij problemen.
+
 
 # Afsluiting
 
