@@ -156,6 +156,13 @@ Dit leerde mij hoe belangrijk duidelijke taakverdeling is binnen een team.
 
 ### Werken met partials en debuggen
 Tijdens het bouwen werkten we met partials voor de header en footer, zodat deze onderdelen centraal beheerd konden worden.
+
+<img width="592" height="264" alt="Scherm­afbeelding 2026-04-06 om 21 39 51" src="https://github.com/user-attachments/assets/0a9a66f3-2854-4cad-837e-5f9a4ec7b113" />
+<img width="620" height="616" alt="Scherm­afbeelding 2026-04-06 om 21 39 43" src="https://github.com/user-attachments/assets/d815d279-0985-4dd7-a542-dc10b8913641" />
+<img width="611" height="86" alt="Scherm­afbeelding 2026-04-06 om 21 39 30" src="https://github.com/user-attachments/assets/95e9bc5f-22ca-4e23-b368-b86670283174" />
+<img width="582" height="130" alt="Scherm­afbeelding 2026-04-06 om 21 39 24" src="https://github.com/user-attachments/assets/e2985323-66e4-43db-824d-efb4aee812fc" />
+<img width="292" height="115" alt="Scherm­afbeelding 2026-04-06 om 21 39 17" src="https://github.com/user-attachments/assets/7450220d-649b-40d3-bbfa-502875b3cfe8" />
+
 Bij het ontwikkelen van de pre-register pagina liep ik tegen een probleem aan waarbij de hamburgerbutton niet zichtbaar was. Omdat mijn teamgenoten niet aanwezig waren, heb ik hulp gevraagd aan Ivo.
 Samen onderzochten we het probleem via de browser inspector. Daar zagen we dat de button wel bestond, maar verborgen werd door CSS.
 Door stap voor stap CSS uit te commenten ontdekte ik uiteindelijk dat een margin-bottom van een andere button de layout verschoof, waardoor de header buiten beeld kwam.
