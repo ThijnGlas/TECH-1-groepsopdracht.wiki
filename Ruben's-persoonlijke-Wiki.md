@@ -255,4 +255,10 @@ Door dit project heb ik geleerd om niet zomaar iets te bouwen, maar eerst na te 
 
 ## Feedback teamgenoten
 
+<img width="875" height="167" alt="Scherm­afbeelding 2026-04-06 om 20 11 34" src="https://github.com/user-attachments/assets/72f5bd0d-904c-4915-b36e-90f2346d793f" />
+
+<img width="906" height="300" alt="Scherm­afbeelding 2026-04-06 om 20 11 26" src="https://github.com/user-attachments/assets/7e334403-4f07-4aa0-87ff-3188ef446c02" />
+
+
+
 ## Eindreflectie
