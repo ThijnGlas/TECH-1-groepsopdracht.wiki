@@ -155,7 +155,8 @@ Doel:
 * navigatie duidelijk maken
 * userflow bepalen
 
-(Zie wireframe afbeeldingen)
+<img width="1100" height="auto" alt="Scherm­afbeelding 2026-04-07 om 09 38 58" src="https://github.com/user-attachments/assets/e02296a7-756f-493e-bfb1-ad2e41bc6030" />
+
 
 
 ## Visueel ontwerp
@@ -184,7 +185,8 @@ Hierin stonden:
 **Waarom?**
 zodat de website één geheel blijft ondanks meerdere teamleden.
 
-(Foto stijlgids)
+<img width="603" height="424" alt="Scherm­afbeelding 2026-04-07 om 09 39 26" src="https://github.com/user-attachments/assets/6f121be3-fa7e-44a0-bf09-02efb6c734d9" />
+
 
 
 # 6. Technische Ontwikkeling
