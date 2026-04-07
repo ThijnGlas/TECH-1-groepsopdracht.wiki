@@ -1,127 +1,279 @@
-## Ideeën:
+# Team Wiki/ Productbiografie
 
-* Website voor een house feest waar je verschillende feesten op hebt waar je uit kan kiezen. 
-* Een promoter website waar je kan inloggen en door middel van reposten  kan je dan kortingen / gastenlijsten krijgen.
-* Website waardoor je kan zien waar mensen zitten te pilsen.
+## Team
 
-## Gekozen idee:
-Website voor een house feest waar je verschillende feesten op hebt waar je uit kan kiezen. 
-
-## Uitgewerkte idee: 
-Is een website/app waar House feestgangers die graag hun evenementen overzichtelijk kunnen inplannen waar ze heel graag willen gaan. 
-- Voordat de gebruiker kunnen zoeken/filteren moet hij/zij eerst hun eigen gebruikers profiel aanmaken. Leeftijd, gender en foto's. 
-- Bij de filter functie krijg je de vraag wanneer je wilt gaan, waar je wilt gaan, binnen of buiten locatie, beschikbare tickets.
-- Het algemene doel van deze app/website is dat de feestgangers makkelijk en overzichtelijk hun feestjes kunnen inplannen. 
+* Ruben Verhoeven
+* Thijn Glas
+* Finn Mulder
+* Tin Phan
 
 
+# 1. Projectoverzicht
 
-## Gebruikers belangen: 
+## Ideeën (Brainstormfase)
 
-We hebben 2 verschillende gebruikers bij onze website. Namenlijk de House feestgangers en de Eigenaren/Organisatoren. We willen voor de Eigenaren/Organisatoren een inlog systeem maken & voor de House Feestgangers niet. Hierom hebben we de gebruikers belangen verdeeld over de 2 verschillende groepen
+Aan het begin van het project hebben we verschillende ideeën bedacht:
 
-### 1. House feestganger
-Onze gebruiker de House feestganger heeft natuurlijk een aantal gebruikers belangen ook wel gebruikerseisen.
-We hebben de gebruikersbelangen verdeeld over meerdere onderwerpen en daaronder de eisen van de gebruiker toegevoegd.
+* Website voor housefeesten waar je events kan bekijken en kiezen.
+* Promoter website waarbij je kortingen krijgt door events te delen.
+* Website waarop je kan zien waar mensen samen uitgaan.
 
-**Gebruiksgemak**
+## Gekozen idee
 
-De website moet overzichtelijk en eenvoudig te begrijpen zijn.
-Feesten moeten snel vindbaar zijn.
-Filters moeten duidelijk en logisch werken.
-Tickets kopen moet in weinig stappen kunnen.
+We hebben gekozen voor:
 
-Waarom is dit belangrijk?
-Feestgangers willen snel een keuze maken en niet lang zoeken.
-
-**Overzicht**
-
-Duidelijke informatie over:
-* Datum
-* Locatie
-* Line-up
-* Genre
-* Prijs
-* Leeftijdsgrens
-* Zien hoeveel tickets nog beschikbaar zijn.
-* Weten wat voor soort sfeer het feest heeft.
-
-Waarom is dit belangrijk?
-Gebruikers willen zekerheid voordat ze geld uitgeven aan ons event.
-
-### 2. Eigenaren/Organisatoren
-Ook hier hebben we de gebruikersbelangen verdeeld over meerdere onderwerpen en daaronder de eisen van de gebruiker toegevoegd.
-
-**Eenvoudig beheer**
-
-Feesten makkelijk kunnen toevoegen.
-Feesten kunnen aanpassen of verwijderen.
-Media kunnen uploaden.
-
-**Inzicht**
-
-Zien hoeveel tickets verkocht zijn.
-Kunnen zien welke feesten populair zijn.
+**Een website waarop housefeestgangers makkelijk evenementen kunnen vinden waarbij datum en locatie goed zichtbaar zijn, plannen en tickets kopen en hierbij per event een duidelijk beeld krijgen welke dj's er op het event draaien. En hierbij hebben we gekozen om een inlog systeem te gaan maker voor de eigenaren van de websites zodat ze via hier makkelijk nieuwe events kunnen toevoegen.**
 
 
-## Job stories:
 
-### Eigenaar:
+## Uitwerking van het idee
 
-Als eigenaar wil ik feesten kunnen toevoegen zodat gebruikers kunnen zien wat we aan te bieden hebben.
+We hebben een webapp gemaakt voor mensen die graag naar housefeesten gaan en overzicht willen hebben van events.
 
-Als eigenaar wil ik kaartjes kunnen verkopen zodat mensen die kunnen kopen.
+Gebruikers kunnen:
 
-Als eigenaar, wil ik nieuwe feesten kunnen toevoegen met informatie zoals datum, locatie, line-up en prijs, zodat gebruikers weten wat we aanbieden.
+* evenementen bekijken
+* filteren op voorkeuren
+* informatie over feesten zien
+* tickets vinden
 
-Als eigenaar, wil ik feesten kunnen aanpassen of verwijderen, zodat de informatie altijd actueel blijft.
+Organisatoren kunnen:
 
-Als eigenaar, wil ik afbeeldingen en video’s kunnen toevoegen aan feesten, zodat de sfeer duidelijk overkomt.
-
-### Gebruiker:
-
-Als gebruiker, wil ik een overzicht zien van alle house feesten, zodat ik snel kan ontdekken wat er te doen is.
-
-Als gebruiker, wil ik kunnen filteren op datum, locatie, prijs en muziekstijl, zodat ik makkelijker een feest vind dat bij mijn voorkeuren past.
-
-Als gebruiker wil ik kunnen zien wat ik moet verwachten van de feesten zodat ik kan kiezen of ik dit leuk vind.
-
-Als gebruiker, wil ik details zien zoals line-ups en sfeer, zodat ik weet wat ik kan verwachten.
-
-Als gebruiker, wil ik tickets kunnen kopen via de website, zodat ik verzekerd ben van toegang.
-
-Als gebruiker, wil ik kunnen zien of een feest bijna is uitverkocht, zodat ik sneller beslis om een ticket te kopen
-
-## Requirement list
-<img width="1163" height="710" alt="Scherm­afbeelding 2026-02-19 om 11 55 40" src="https://github.com/user-attachments/assets/c3e5dd24-e386-42db-b01c-bf195baabf43" />
-
-## Visueel communiceren:
-
-## Stijlgids:
-<img width="842" height="595" alt="stijlblad" src="https://github.com/user-attachments/assets/3b48e44a-1ae0-41d3-aad0-48136cbb7e6c" />
-
-## URL structuur
-- /events
-- /events/:eventId
-- /events/:eventId/matches
-- /events/:eventId/bezoekers
-
-- /about
-- /contact
-- /login
-- /register
-
-- /profile/:gebruikersnaam
-- /profile/:gebruikersnaam/edit
-- /profile/:gebruikersnaam/events
-- /profile/:gebruikersnaam/matches
-
-- /matches
-- /matches/:matchId
-
-- /matches/:matchId/chat
+* evenementen toevoegen
+* informatie aanpassen
+* media uploaden
 
 
-## interactie ontwerp:
-![Wireframes TECH1-01](https://github.com/user-attachments/assets/ec749851-dc45-4c49-b631-0d7af82c1fdc)
-![Wireframes TECH1-02](https://github.com/user-attachments/assets/589cfbbb-9cd2-41f9-8675-16b57b8b6729)
+# 2. Doelgroep & Gebruikers
+
+We hebben twee soorten gebruikers:
+
+## House feestganger
+
+De bezoeker wil snel een leuk feest vinden zonder lang te zoeken.
+
+Belangrijk voor deze gebruiker:
+
+* duidelijke website
+* snel events vinden
+* overzichtelijke informatie
+* makkelijk tickets kunnen kopen
+
+Informatie die belangrijk is:
+
+* datum
+* locatie
+* line-up
+* muziekstijl
+* prijs
+* ticket beschikbaarheid
+* sfeer van het event
+
+
+## Organisatoren / Eigenaren
+
+Organisatoren willen hun feesten makkelijk beheren.
+
+Belangrijk:
+
+* events toevoegen
+* events aanpassen of verwijderen
+* locaties kunnen toevoege
+* locaties kunnen aanpassen of verwijderen
+* nieuwe artiesten kunnen toevoegen
+* artiesten kunnen aanpassen of verwijderen
+* afbeeldingen uploaden
+* email-s opslaan voor de pre-register
+
+
+# 3. Job Stories
+
+### Eigenaar
+
+* Als eigenaar wil ik events toevoegen zodat bezoekers ze kunnen zien.
+* Als eigenaar wil ik informatie kunnen aanpassen zodat alles up-to-date blijft.
+* Als eigenaar wil ik media toevoegen om sfeer te laten zien.
+
+### Gebruiker
+
+* Als gebruiker wil ik een overzicht van feesten zien.
+* Als gebruiker wil ik kunnen filteren.
+* Als gebruiker wil ik details bekijken.
+* Als gebruiker wil ik tickets kunnen vinden/kopen.
+* Als gebruiker wil ik zien of een feest bijna uitverkocht is.
+
+
+# 4. Ontwerpproces (Wat – Hoe – Waarom)
+
+## Wat hebben we gemaakt?
+
+Een full-stack website met:
+
+* een frontend voor bezoekers
+* een backend/CMS voor organisatoren met inlog
+* een database met evenementen, artiesten en locaties
+
+
+## Hoe hebben we gewerkt?
+
+We werkten stap voor stap:
+
+1. Brainstorm & idee kiezen
+2. Wireframes maken
+3. Design maken in Figma
+4. Frontend bouwen
+5. Backend bouwen
+6. Alles koppelen
+7. Testen en verbeteren
+
+We werkten samen via GitHub met:
+
+* branches per feature
+* pull requests
+* samenwerken aan dezelfde repository
+
+
+## Waarom deze manier?
+
+We kozen voor deze aanpak omdat:
+
+* dit in de les werd gezegd dat het op deze manier moest
+* we regelmatig feedback kregen
+* we dingen konden aanpassen tijdens het bouwen
+* frontend en backend tegelijk ontwikkeld konden worden
+
+
+# 5. Designproces
+
+## Wireframes en huisstijlblad
+
+We begonnen met het maken van een huisstijlblad en hierna zin we verder gegaan met het maken van wireframes om eerst de structuur van de website te bepalen. 
+
+Doel:
+
+* snel ideeën testen
+* navigatie duidelijk maken
+* userflow bepalen
+
+(Zie wireframe afbeeldingen)
+
+
+## Visueel ontwerp
+
+Daarna maakten we samen een design in Figma.
+
+Belangrijke keuzes:
+
+* donkere stijl passend bij nightlife
+* grote afbeeldingen voor events
+* duidelijke knoppen
+* mobielvriendelijk ontwerp
+
+
+## Stijlgids
+
+We maakten een stijlgids zodat iedereen hetzelfde design gebruikte.
+
+Hierin stonden:
+
+* kleuren
+* fonts
+* lettertype groottes
+* spacing afspraken
+
+**Waarom?**
+zodat de website één geheel blijft ondanks meerdere teamleden.
+
+(Foto stijlgids)
+
+
+# 6. Technische Ontwikkeling
+
+## Frontend
+
+De frontend bestaat uit:
+
+* Home pagina
+* event overzicht
+* detailpagina’s
+* navigatie / hamburger menu
+* Pre register pagina
+* Complete artists pagina
+* FAQ pagina
+* Contact pagina
+* Huisregels pagina
+
+
+
+## Backend
+
+De backend bevat:
+
+* CMS voor events
+* CMS voor artiesten
+* CMS voor locaties
+* Inlog functie
+* Filter functie
+* database
+* gebruikersbeheer
+* CRUD functionaliteit
+
+**Waarom een CMS?**
+organisatoren moeten zelf events kunnen beheren zonder code aan te passen.
+
+
+# 7. Iteraties & Verbeteringen
+
+Tijdens het project hebben we meerdere dingen aangepast:
+
+* redesign van pagina’s
+* navigatie verbeterd
+* gebruikersflow duidelijker gemaakt
+* backend structuur aangepast
+* design consistenter gemaakt
+
+Feedbackmomenten hielpen hierbij.
+
+
+# 8. Samenwerking
+
+Binnen het team verdeelden we taken zoals:
+
+* design
+* frontend development
+* backend development
+* testen
+* documentatie
+
+We hielpen elkaar bij:
+
+* bugs oplossen
+* design keuzes maken
+* GitHub problemen
+* koppelen van frontend en backend
+
+Belangrijkste leerpunten:
+
+* veel communiceren
+* kleine commits maken
+* samen beslissingen nemen
+
+
+# 9. Teamafspraken & Standaarden
+
+We spraken af:
+
+* duidelijke commit messages
+* branch per teamlid
+* werken volgens stijlgids
+* documenteren in de wiki
+
+
+# 10. Eindresultaat
+
+Het eindproduct is een werkende webapp waarin:
+
+✔ gebruikers events ontdekken
+✔ organisatoren events beheren
+✔ frontend en backend samenwerken
 
