@@ -1,5 +1,5 @@
 ## Intro
-n deze wiki beschrijf ik mijn ontwikkeling tijdens het project Tech. Tijdens dit project heb ik samen met mijn team gewerkt aan een website voor CENDO, een house-evenementenorganisatie in Noord-Holland.
+In deze wiki beschrijf ik mijn ontwikkeling tijdens het project Tech. Tijdens dit project heb ik samen met mijn team gewerkt aan een website voor CENDO, een house-evenementenorganisatie in Noord-Holland.
 
 In deze wiki laat ik zien hoe ik de verschillende competenties heb toegepast binnen mijn proces, van onderzoek en conceptontwikkeling tot realisatie en evaluatie.
 
