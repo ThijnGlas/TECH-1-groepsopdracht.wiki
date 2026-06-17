@@ -23,68 +23,274 @@ Door hierover te praten kregen we een duidelijk beeld van wat we wilden bouwen.
 Mijn eerste idee voor de backend was om een weer-API toe te voegen. Bij dit idee had Ivo geholpen. Dat leek mij leuk, omdat het weer natuurlijk invloed heeft op evenementen. Bezoekers kunnen bijvoorbeeld vooraf zien wat voor weer het wordt op de dag van het evenement.
 Voordat ik dit idee verder uitwerkte, heb ik onderzocht hoe weer-API's werken. Ik heb gekeken naar diensten zoals OpenWeatherMap en WeatherAPI. Deze API's maken het mogelijk om via een request actuele weersinformatie op te halen, zoals temperatuur, neerslag en windkracht.
 
-Voordelen van een weer-API:
-* actuele informatie voor bezoekers
-* relatief eenvoudig te implementeren
-* koppeling met externe data
+### Technisch onderzoek 1: Weer-API's vergelijken
+Mijn eerste technische idee was om een weer-API toe te voegen aan de website. Omdat onze website gaat over evenementen, leek het mij handig als bezoekers konden zien wat voor weer het wordt op de dag van een evenement.
 
-Nadelen van een weer-API:
-* beperkt onderdeel van de website
-* afhankelijk van een externe dienst
-* als het weer slecht is, is dat geen goeie marketing voor de kaartverkoop van het event.
+**Mijn onderzoeksvraag was:**
+Welke weer-API is het meest geschikt voor een evenementenwebsite waarbij bezoekers snel weersinformatie kunnen bekijken?
 
-Na dit onderzoek kwamen we tot de conclusie dat dit te klein was als backendopdracht. Daarom ben ik opnieuw gaan nadenken over een functionaliteit die meer onderdeel zou worden van de website zelf.
+**Om dit te onderzoeken heb ik gekeken naar drie mogelijke oplossingen:**
+* OpenWeatherMap
+* WeatherAPI
+* Meteostat
+
+**Ik heb deze opties vergeleken op de volgende punten:**
+* hoe makkelijk de API te gebruiken is
+* of er duidelijke documentatie is
+* welke data je kunt ophalen
+* of het past bij ons project
+* wat de voor- en nadelen zijn
+
+**Wat bedoel ik met documentatie?**
+Met documentatie bedoel ik de uitleg die een API-aanbieder geeft over hoe je hun API moet gebruiken. Goede documentatie laat bijvoorbeeld zien:
+* welke URL je moet aanroepen
+* welke parameters je moet meesturen
+* hoe je een API-key gebruikt
+* hoe de data terugkomt
+* voorbeelden van requests en responses
+
+Voor mij was dit belangrijk, omdat backend development nog nieuw voor mij was. Als de documentatie duidelijk is, kan ik sneller begrijpen hoe ik de API moet koppelen aan mijn eigen project.
+
+### Wat is een API-key?
+Tijdens mijn onderzoek kwam ik erachter dat veel API's werken met een API-key. Zowel OpenWeatherMap als WeatherAPI maken hier gebruik van.
+
+Een API-key is een unieke code die je krijgt wanneer je een account aanmaakt bij een API-aanbieder. Deze code werkt als een soort digitale sleutel. Wanneer een website een verzoek naar de API stuurt, wordt de API-key meegestuurd. Op die manier weet de aanbieder wie de aanvraag doet en hoeveel aanvragen er worden gebruikt.
+
+**Een API-key wordt gebruikt om:**
+* gebruikers te identificeren
+* misbruik te voorkomen
+* het aantal aanvragen te beperken
+* onderscheid te maken tussen gratis en betaalde accounts
+
+**Een voorbeeld van een API-request met een API-key ziet er als volgt uit:**
+https://api.openweathermap.org/data/2.5/weather?q=Amsterdam&appid=JOUW_API_KEY
+In dit voorbeeld is appid=JOUW_API_KEY de sleutel waarmee OpenWeatherMap weet dat de aanvraag van mijn applicatie afkomstig is.
+
+**Mogelijke nadelen van een API-key**
+* Extra beveiliging nodig Een API-key moet geheim blijven. Als iemand anders jouw API-key gebruikt, kan die persoon aanvragen doen namens jouw applicatie. Daarom moet een API-key veilig worden opgeslagen, bijvoorbeeld in een .env bestand.
+* Limieten op gebruik Veel API-aanbieders hanteren een limiet op het aantal aanvragen dat je mag doen met een API-key. Bij gratis accounts is deze limiet vaak lager. Wanneer je deze limiet overschrijdt, werkt de API mogelijk tijdelijk niet meer.
+* Afhankelijkheid van een externe dienst Als de API-aanbieder problemen heeft of besluit zijn voorwaarden aan te passen, kan dit invloed hebben op jouw applicatie. Zonder geldige API-key krijg je vaak geen toegang meer tot de data.
+* Beheer van sleutels Wanneer een API-key uitlekt, moet deze vervangen worden. Dit betekent extra beheerwerk voor de ontwikkelaar.
+
+Tijdens dit onderzoek heb ik dus geleerd dat een API-key nooit openbaar in de frontend geplaatst moet worden. Wanneer een API-key zichtbaar is in de broncode van een website, kunnen anderen deze gebruiken. Daarom worden API-keys meestal opgeslagen in een .env bestand op de server.
+
+**Wat ik hiervan heb geleerd**
+Door dit onderzoek begreep ik beter hoe websites communiceren met externe diensten. Ik leerde niet alleen hoe een API werkt, maar ook waarom beveiliging belangrijk is bij het gebruik van externe data. Deze kennis kwam later ook van pas tijdens het werken met MongoDB en andere onderdelen waarbij we gebruikmaakten van omgevingsvariabelen in een .env bestand.
+
+## Vergelijking verschillende API’s
+### OpenWeatherMap
+OpenWeatherMap is een bekende weer-API waarmee je actuele weersinformatie en voorspellingen kunt ophalen. Je kunt bijvoorbeeld data ophalen zoals temperatuur, wind, neerslag en algemene weersomstandigheden.
+Een voordeel van OpenWeatherMap is dat er veel documentatie beschikbaar is. In de documentatie staan voorbeelden van API-calls, uitleg over parameters en voorbeelden van responses. Dit maakt het makkelijker om te begrijpen hoe je de API moet gebruiken.
+
+**Voordelen:**
+* veel documentatie beschikbaar
+* geschikt voor actuele weersinformatie
+* veel voorbeelden online te vinden
+* goed te gebruiken met JavaScript en Node.js
+
+**Nadelen:**
+* het gebruik van een API-key brengt extra beveiliging en beheer met zich mee.
+* sommige functies zitten achter betaalde plannen
+* je bent afhankelijk van een externe dienst
+
+Voor mijn project zou OpenWeatherMap een logische keuze zijn geweest als ik echt een weerfunctie had gebouwd. Het is duidelijk, bekend en goed gedocumenteerd.
+
+### WeatherAPI
+WeatherAPI is ook een weer-API waarmee je actuele weersinformatie en voorspellingen kunt ophalen. Deze API geeft data terug in JSON en XML. Dat is handig, omdat JSON goed te gebruiken is in JavaScript.
+WeatherAPI heeft duidelijke documentatie en laat goed zien welke endpoints je kunt gebruiken. Daardoor is deze API ook redelijk makkelijk te begrijpen voor iemand die nog niet veel ervaring heeft met API’s.
+
+**Voordelen:**
+* duidelijke documentatie
+* JSON-data is goed te gebruiken in JavaScript
+* geschikt voor actuele weersinformatie
+* relatief makkelijk op te zetten
+
+**Nadelen:**
+* Het gebruik van een API-key brengt extra beveiliging en beheer met zich mee.
+* gratis versie heeft beperkingen
+* je bent afhankelijk van een externe dienst
+
+WeatherAPI lijkt voor een schoolproject ook een goede optie. Het is iets simpeler en overzichtelijk, maar voor mijn gevoel is OpenWeatherMap bekender en daardoor makkelijker om extra voorbeelden of uitleg over te vinden.
+
+### Meteostat
+Meteostat is meer gericht op historische weer- en klimaatdata. Het wordt veel gebruikt om data uit het verleden te analyseren, bijvoorbeeld via Python en Pandas. Daardoor past Meteostat minder goed bij mijn oorspronkelijke idee, omdat ik vooral actuele weersinformatie voor bezoekers wilde tonen.
+
+Meteostat heeft wel documentatie, maar het voelt minder direct geschikt voor een simpele JavaScript/Node.js website. Een deel van de documentatie richt zich op Python, data-analyse en historische datasets. Daardoor is het voor mijn project minder makkelijk te gebruiken dan OpenWeatherMap of WeatherAPI.
+
+**Voordelen:**
+* goed voor historische weerdata
+* handig voor onderzoek en data-analyse
+* open databronnen
+
+**Nadelen:**
+**Minder gericht op simpele actuele weersinformatie voor bezoekers**
+Meteostat richt zich vooral op uitgebreide weer- en klimaatdata. Voor mijn idee wilde ik bezoekers van de website vooral snel laten zien wat het actuele weer of de weersverwachting voor een evenement was. API's zoals OpenWeatherMap en WeatherAPI zijn hier meer op gericht en bieden deze informatie direct aan.
+
+**Minder logisch voor een Node.js website**
+Ons project is gebouwd met JavaScript en Node.js. Meteostat wordt veel gebruikt binnen projecten die zijn gebouwd met Python. Python is een programmeertaal die vaak wordt gebruikt voor data-analyse, onderzoek en het verwerken van grote hoeveelheden gegevens. Omdat wij werkten met JavaScript en Node.js, sloten andere weer-API's beter aan op de technieken die wij al gebruikten.
+
+**Documentatie is meer gericht op Python en data-analyse**
+Tijdens mijn onderzoek zag ik dat veel voorbeelden in de documentatie van Meteostat geschreven zijn voor Python-gebruikers. Hierdoor moest ik meer zoeken naar informatie die bruikbaar was voor een JavaScript-project. Bij OpenWeatherMap en WeatherAPI vond ik sneller voorbeelden die direct toepasbaar waren binnen mijn eigen project.
+
+**Voor mijn doel minder snel te implementeren**
+Ik wilde een eenvoudige functie maken die actuele weersinformatie toont aan bezoekers van de website. Omdat Meteostat veel gericht is op historische weerdata en data-analyse, zou het meer tijd kosten om dit werkend te krijgen. Andere API's waren beter afgestemd op mijn doel en daardoor sneller te implementeren.
+
+Meteostat is dus niet slecht, maar minder geschikt voor mijn project. Als ik onderzoek wilde doen naar weerdata uit het verleden, zou Meteostat interessant zijn. Voor een evenementenwebsite waarbij bezoekers snel actuele informatie willen zien, zijn OpenWeatherMap en WeatherAPI logischer.
+
+### Vergelijkingstabel van me miro
+AFBEELDING
+
+### Conclusie
+Na het vergelijken van verschillende weer-API's zou ik voor een evenementenwebsite waarschijnlijk kiezen voor OpenWeatherMap. Deze API biedt actuele weersinformatie en weersvoorspellingen, heeft uitgebreide documentatie en wordt veel gebruikt binnen JavaScript- en Node.js-projecten. Daardoor leek dit voor mij de meest geschikte optie om verder mee te werken.
+
+Tijdens dit onderzoek heb ik niet alleen geleerd hoe verschillende weer-API's werken, maar ook hoe een API-key wordt gebruikt. Ik ontdekte dat externe diensten via een API-key kunnen controleren wie een aanvraag doet en hoeveel aanvragen er worden gebruikt. Ook heb ik geleerd dat API-keys veilig opgeslagen moeten worden, bijvoorbeeld in een .env bestand, zodat ze niet openbaar zichtbaar zijn in de broncode van een website.
+
+Tijdens het onderzoek realiseerde ik mij echter dat een weer-API vooral bestaat uit het ophalen en tonen van externe data. Hoewel dit technisch interessant is, zou ik hiermee relatief weinig nieuwe backendvaardigheden ontwikkelen. Voor deze opdracht wilde ik juist meer leren over onderwerpen zoals databases, routes, formulieren en het verwerken van gebruikersinvoer.
+Daarom heb ik uiteindelijk besloten om geen weer-API te bouwen, maar een Artists CMS te ontwikkelen. Met deze functionaliteit konden beheerders zelf artiesten toevoegen, aanpassen en verwijderen. Hierdoor moest ik werken met MongoDB, file uploads via 
+
+Terugkijkend denk ik dat dit de juiste keuze is geweest. Het Artists CMS sluit beter aan bij de website, omdat artiesten een belangrijk onderdeel zijn van een house-evenement. Daarnaast heeft deze keuze mij technisch meer uitgedaagd en meer leerervaring opgeleverd dan het implementeren van een weer-API. Hierdoor heb ik uiteindelijk meer kennis opgedaan van backend development dan wanneer ik alleen een weer-API had toegevoegd.
 
 ### Denken vanuit de gebruiker
-We dachten ook na over de bezoekers van de website. Bezoekers willen snel zien welke artiesten optreden en meteen een gevoel krijgen bij het evenement.
-Daarom wilde ik dat artiesten niet alleen als tekst zichtbaar waren, maar dat er ook iets interactiefs gebeurde wanneer je eroverheen hovert. Op die manier wordt de artiestenpagina niet alleen informatief, maar ook aantrekkelijker om te gebruiken.
+We dachten ook na over de bezoekers van de website. Bezoekers willen snel kunnen zien welke artiesten optreden en willen direct een indruk krijgen van het evenement. Daarom ontstond het idee om artiesten niet alleen als tekst weer te geven, maar ook visueel door middel van foto's en interactieve hover-effecten. Op die manier wordt de artiestenpagina niet alleen informatief, maar ook aantrekkelijker om te gebruiken.
 <img width="864" height="619" alt="Scherm­afbeelding 2026-03-31 om 15 01 40" src="https://github.com/user-attachments/assets/62f2f004-052e-4902-98e1-467937bdbe5a" />
 
 Zo ontstond het idee voor een Artists CMS. Hiermee kunnen beheerders zelf artiesten toevoegen, aanpassen en verwijderen. Dit sloot beter aan bij de wensen van de opdrachtgever en bood meer uitdaging op het gebied van backend development. Hier leerde ik dat je soms je eerste idee moet loslaten om uiteindelijk tot een betere oplossing te komen.
 
-### Onderzoek naar uploaden van artiestenfoto's
-Toen ik besloot een Artists CMS te bouwen, moest ik onderzoeken hoe gebruikers foto's konden uploaden. Hiervoor heb ik gekeken naar verschillende mogelijkheden binnen Node.js.
+### Technisch onderzoek 2: Uploadmethodes voor artiestenfoto's
+Voor het Artists CMS moest ik een manier vinden om foto's van artiesten te uploaden en op te slaan. Omdat ik nog geen ervaring had met file uploads in Node.js, heb ik onderzocht welke oplossingen hiervoor beschikbaar zijn.
 
-**Multer**
-Multer is een veelgebruikte package voor Express waarmee bestanden via formulieren geüpload kunnen worden.
+**Mijn onderzoeksvraag was:**
+Welke methode is het meest geschikt voor het uploaden en opslaan van artiestenfoto's binnen een Node.js- en Express-project?
 
-Voordelen:
-* werkt goed samen met Express
+**Ik heb de volgende oplossingen onderzocht:**
+* Multer
+* Express-fileupload
+* Cloudinary
+
+**Bij het vergelijken heb ik gekeken naar:**
+* gebruiksgemak
+* documentatie
+* opslag van bestanden
+* schaalbaarheid
+* geschiktheid voor ons project
+
+### Multer
+Multer is een middleware voor Express die speciaal is ontwikkeld voor het verwerken van bestanduploads. Het wordt veel gebruikt binnen Node.js-projecten en werkt goed samen met HTML-formulieren.
+
+Wanneer een gebruiker een afbeelding uploadt, kan Multer deze opslaan op de server en informatie over het bestand beschikbaar maken binnen de applicatie.
+
+**Voordelen**
+* speciaal ontwikkeld voor Express
 * veel documentatie beschikbaar
-* eenvoudig op te zetten
+* eenvoudig te implementeren
+* veel controle over opslaglocaties en bestandsnamen
+* veel gebruikt binnen Node.js-projecten
 
-Nadelen:
-* bestanden worden lokaal opgeslagen
-* minder geschikt voor grote projecten met veel uploads
+**Nadelen**
+**Bestanden worden lokaal opgeslagen op de server**
+Wanneer een gebruiker een afbeelding uploadt met Multer, wordt deze opgeslagen op de server waarop de website draait. Dit betekent dat alle afbeeldingen ruimte innemen op dezelfde server als de applicatie zelf. Voor een klein project is dit meestal geen probleem, maar bij grotere websites kan dit minder handig zijn omdat alle bestanden beheerd en geback-upt moeten worden.
 
-**Express-fileupload**
-Een alternatief dat ik heb onderzocht is Express-fileupload.
+**Opslagruimte kan snel toenemen bij veel uploads**
+Bij iedere upload wordt een nieuw bestand opgeslagen. Wanneer er veel gebruikers zijn of wanneer er veel afbeeldingen worden geüpload, kan de opslagruimte van de server snel vol raken. Dit kan invloed hebben op de prestaties van de website en kan ervoor zorgen dat er extra opslag nodig is. Voor grote projecten wordt daarom vaak gekozen voor cloud-opslag zoals Cloudinary, zodat afbeeldingen niet op de eigen server hoeven te worden opgeslagen.
 
-Voordelen:
+**Minder geschikt voor grote commerciële projecten**
+Multer werkt goed voor kleine tot middelgrote projecten waarbij niet heel veel bestanden worden geüpload. Bij grote commerciële websites kunnen er echter duizenden afbeeldingen worden opgeslagen. Omdat Multer bestanden lokaal op de server bewaart, kan dit zorgen voor veel opslaggebruik en extra belasting van de server.Daarnaast biedt Multer zelf geen functies zoals automatische compressie/ optimalisatie van afbeeldingen. 
+
+Voor ons schoolproject was Multer een goede keuze omdat we slechts een beperkt aantal artiestenfoto's hoefden op te slaan. Voor een professionele evenementenwebsite met veel gebruikers en uploads zou een cloud-oplossing waarschijnlijk beter schaalbaar zijn.
+
+### Express-fileupload
+Express-fileupload is een alternatief voor Multer waarmee bestanden geüpload kunnen worden via formulieren.
+Deze oplossing is eenvoudiger op te zetten dan Multer en vereist minder configuratie.
+
+**Voordelen**
 * eenvoudig te installeren
-* weinig configuratie nodig
+* snel werkend te krijgen
+* minder configuratie nodig
 
-Nadelen:
-* minder uitgebreide mogelijkheden
-* minder controle over bestanden
 
-**Cloudinary**
-Cloudinary is een oplossing waarbij afbeeldingen niet op de eigen server worden opgeslagen, maar in de cloud.
+**Nadelen**
+**Minder uitgebreide mogelijkheden**
+Express-fileupload is vooral bedoeld om snel bestanden te kunnen uploaden. Het biedt minder ingebouwde functies dan Multer. Bij complexere situaties, zoals het automatisch hernoemen van bestanden of het opslaan van verschillende bestandstypen in aparte mappen, moet je vaak zelf extra code schrijven.
 
-Voordelen:
-* geen opslagruimte nodig op de server
-* automatische optimalisatie van afbeeldingen
-* beter schaalbaar voor grotere projecten
+**Minder controle over uploads**
+Met Multer kun je precies bepalen waar bestanden worden opgeslagen en hoe bestandsnamen worden opgebouwd. Bij Express-fileupload zijn deze mogelijkheden beperkter. Hierdoor heb je als ontwikkelaar minder controle over hoe uploads worden verwerkt en opgeslagen.
 
-Nadelen:
-* afhankelijk van een externe dienst
-* ingewikkelder om op te zetten
+**Minder geschikt voor complexere projecten**
+Voor eenvoudige uploadfuncties werkt Express-fileupload prima. Wanneer een project groter wordt en bijvoorbeeld meerdere soorten bestanden, validatie of speciale opslagregels nodig heeft, wordt het lastiger om alles overzichtelijk te houden. In zulke situaties biedt Multer vaak meer mogelijkheden en flexibiliteit.
 
-### Mijn keuze
-Voor dit project heb ik gekozen voor Multer. Het was eenvoudig te implementeren en bood alles wat nodig was voor het uploaden van artiestenfoto's binnen ons CMS.
-Als deze website in de toekomst verder ontwikkeld zou worden en veel meer bezoekers en uploads zou krijgen, zou ik waarschijnlijk kiezen voor een oplossing zoals Cloudinary. Daarmee worden afbeeldingen automatisch geoptimaliseerd en blijft de server minder belast.
-(Screenshot van Multer-configuratie toevoegen)
 
+### Cloudinary
+Cloudinary werkt anders dan Multer en Express-fileupload. In plaats van bestanden lokaal op te slaan, worden afbeeldingen opgeslagen in de cloud.
+
+Hierdoor hoeft de eigen server geen afbeeldingen op te slaan en worden afbeeldingen automatisch geoptimaliseerd.
+
+**Voordelen**
+* afbeeldingen worden extern opgeslagen
+* minder belasting voor de server
+* automatische compressie van afbeeldingen
+* betere prestaties bij veel bezoekers
+* goed schaalbaar voor grotere projecten
+
+**Nadelen**
+**Afhankelijk van een externe dienst**
+Wanneer je Cloudinary gebruikt, worden afbeeldingen opgeslagen op de servers van Cloudinary in plaats van op je eigen server. Hierdoor ben je afhankelijk van een externe partij. Als Cloudinary een storing heeft of hun voorwaarden verandert, kan dit invloed hebben op jouw website. Je hebt minder controle dan wanneer je bestanden zelf beheert.
+
+**Ingewikkelder om op te zetten**
+Cloudinary vereist meer configuratie dan bijvoorbeeld Multer. Je moet een account aanmaken, API-sleutels instellen en een koppeling maken tussen je applicatie en Cloudinary. Voor een klein schoolproject kost dit meer tijd en moeite dan een lokale uploadoplossing.
+
+**Sommige functies zijn betaald**
+Cloudinary biedt een gratis versie, maar bepaalde functies zijn alleen beschikbaar in betaalde abonnementen. Denk bijvoorbeeld aan extra opslagruimte, meer bandbreedte of geavanceerde optimalisaties. Hierdoor kunnen de kosten oplopen wanneer een website veel afbeeldingen gebruikt.
+
+**Internetverbinding nodig om bestanden op te halen**
+Omdat afbeeldingen niet op de eigen server staan, moet de website deze ophalen via internet. Als er problemen zijn met de internetverbinding of de Cloudinary-servers, kunnen afbeeldingen mogelijk niet geladen worden. Bij lokale opslag staan de bestanden direct op de server van de website zelf.
+
+### Wat is cloud-opslag?
+Cloud-opslag betekent dat bestanden niet worden opgeslagen op je eigen server, maar op de servers van een externe dienst, zoals Cloudinary.
+
+Bij lokale opslag worden afbeeldingen bijvoorbeeld opgeslagen in een map binnen het project:
+
+public/
+└── uploads/
+    └── artists/
+        └── afbeelding.jpg
+
+
+Bij cloud-opslag wordt de afbeelding eerst geüpload naar een externe dienst. Die dienst bewaart het bestand en geeft een link terug. Die link sla je vervolgens op in je database.
+
+Website
+   ↓
+Cloudinary
+   ↓
+Afbeelding opgeslagen
+   ↓
+Link terug naar website
+
+Het voordeel hiervan is dat je eigen server minder opslagruimte nodig heeft en minder belast wordt. Daarnaast kunnen diensten zoals Cloudinary afbeeldingen automatisch verkleinen en optimaliseren, waardoor pagina's sneller laden.
+
+Het nadeel is dat je afhankelijk wordt van een externe partij. Als die dienst een storing heeft of zijn voorwaarden verandert, kan dit invloed hebben op jouw website.
+
+Voor ons schoolproject was cloud-opslag niet noodzakelijk, omdat we maar een beperkt aantal artiestenfoto's hadden. Daarom was lokale opslag met Multer voldoende. Voor een grotere commerciële website zou cloud-opslag wel interessant zijn vanwege de betere schaalbaarheid en prestaties.
+
+### Vergelijkingstabel van me Miro
+AFBEELDING
+
+### Conclusie
+Na het vergelijken van de verschillende oplossingen heb ik besloten om voor dit project Multer te gebruiken. De belangrijkste reden hiervoor was dat Multer goed samenwerkt met Express, veel documentatie heeft en relatief eenvoudig te implementeren is. Voor een schoolproject met een beperkt aantal uploads bood Multer alles wat nodig was.
+
+Tijdens het bouwen van het Artists CMS heb ik Multer gebruikt om foto's op te slaan in de map public/uploads/artists. Daarnaast heb ik ervoor gezorgd dat iedere afbeelding een unieke bestandsnaam krijgt, zodat bestanden elkaar niet kunnen overschrijven.
+
+Door dit onderzoek realiseerde ik mij ook dat lokale opslag niet altijd de beste oplossing is. Wanneer deze website in de toekomst verder ontwikkeld wordt en veel meer artiesten, evenementen en bezoekers krijgt, zou ik waarschijnlijk kiezen voor een oplossing zoals Cloudinary. Hierdoor worden afbeeldingen automatisch geoptimaliseerd en opgeslagen buiten de eigen server, wat beter schaalbaar is voor grotere projecten. Voor een schoolproject met een beperkt aantal artiestenfoto's vond ik de extra configuratie van Cloudinary niet nodig. Daarom heb ik gekozen voor Multer. Voor een grotere commerciële website zou Cloudinary echter interessant zijn vanwege de betere schaalbaarheid, automatische optimalisatie en lagere belasting van de server.
+
+Door dit onderzoek heb ik geleerd welke mogelijkheden er bestaan voor file uploads binnen Node.js en welke afwegingen ontwikkelaars moeten maken tussen eenvoud, prestaties en schaalbaarheid.
+
+# Bewijslast toevoegen
+# Hier zou ik screenshots plaatsen van:
+# 1. Multer configuratie (storage en filename)
+# 2. Upload route (upload.single("photo"))
+# 3. Map public/uploads/artists
+
+### Conclusie van de oriëntatiefase
+Door deze onderzoeken heb ik geleerd hoe belangrijk het is om niet direct voor de eerste oplossing te kiezen. Door verschillende API's en uploadmethodes met elkaar te vergelijken, kreeg ik een beter beeld van de mogelijkheden en de voor- en nadelen van iedere oplossing. Deze onderzoeken hebben uiteindelijk richting gegeven aan mijn ontwerpkeuzes. Hierdoor kwam ik uit bij het Artists CMS en de keuze voor Multer als uploadmethode.
 
 ## 2. Conceptualiseren & Verbeelden
 ### Wireframes en prototype maken
