@@ -10,23 +10,81 @@ In deze wiki beschrijf ik mijn ontwikkeling aan de hand van de competenties. Ik 
 * het ontwikkelen van het Artists CMS (backend gedeelte)
 
 ## Competenties;
-## 1. Oriënteren & Begrijpen
-Begin van het project
+##1. Oriënteren & Begrijpen
+###Begin van het project
 In het begin moesten we als team bedenken wat voor website we wilden maken. We waren hier eigenlijk vrij snel uit, omdat Thijn en ik al eerder hadden gesproken over een eigen house-event. Daardoor voelde het project meteen serieus en realistisch.
+
 We zijn samen gaan nadenken over vragen zoals:
 * Wat moet een bezoeker kunnen doen op de website?
 * Welke dingen moeten wij zelf kunnen aanpassen via een CMS?
-* Door hierover te praten kregen we een duidelijk beeld van wat we wilden bouwen.
+Door hierover te praten kregen we een duidelijk beeld van wat we wilden bouwen.
 
 ### Eerste technische idee
-Mijn eerste idee voor de backend was om een weer-API toe te voegen. Bij dit idee had Ivo geholpen. Dat leek mij leuk, omdat het weer natuurlijk invloed heeft op evenementen. Later kwamen we erachter dat dit eigenlijk te klein was als backendopdracht.
-Daarom heb ik opnieuw gekeken naar wat beter bij mijn rol zou passen. Ik wilde iets maken dat echt onderdeel werd van de website zelf. Zo ontstond het idee om een systeem te bouwen waarmee je artiesten kan toevoegen via een CMS.
-Hier leerde ik dat je soms je eerste idee moet loslaten om tot een betere oplossing te komen.
+Mijn eerste idee voor de backend was om een weer-API toe te voegen. Bij dit idee had Ivo geholpen. Dat leek mij leuk, omdat het weer natuurlijk invloed heeft op evenementen. Bezoekers kunnen bijvoorbeeld vooraf zien wat voor weer het wordt op de dag van het evenement.
+Voordat ik dit idee verder uitwerkte, heb ik onderzocht hoe weer-API's werken. Ik heb gekeken naar diensten zoals OpenWeatherMap en WeatherAPI. Deze API's maken het mogelijk om via een request actuele weersinformatie op te halen, zoals temperatuur, neerslag en windkracht.
+
+Voordelen van een weer-API:
+* actuele informatie voor bezoekers
+* relatief eenvoudig te implementeren
+* koppeling met externe data
+
+Nadelen van een weer-API:
+* beperkt onderdeel van de website
+* afhankelijk van een externe dienst
+* als het weer slecht is, is dat geen goeie marketing voor de kaartverkoop van het event.
+
+Na dit onderzoek kwamen we tot de conclusie dat dit te klein was als backendopdracht. Daarom ben ik opnieuw gaan nadenken over een functionaliteit die meer onderdeel zou worden van de website zelf.
 
 ### Denken vanuit de gebruiker
 We dachten ook na over de bezoekers van de website. Bezoekers willen snel zien welke artiesten optreden en meteen een gevoel krijgen bij het evenement.
-Daarom wilde ik dat artiesten niet alleen als tekst zichtbaar waren, maar dat er ook iets interactiefs gebeurde wanneer je eroverheen hovert.
+Daarom wilde ik dat artiesten niet alleen als tekst zichtbaar waren, maar dat er ook iets interactiefs gebeurde wanneer je eroverheen hovert. Op die manier wordt de artiestenpagina niet alleen informatief, maar ook aantrekkelijker om te gebruiken.
 <img width="864" height="619" alt="Scherm­afbeelding 2026-03-31 om 15 01 40" src="https://github.com/user-attachments/assets/62f2f004-052e-4902-98e1-467937bdbe5a" />
+
+Zo ontstond het idee voor een Artists CMS. Hiermee kunnen beheerders zelf artiesten toevoegen, aanpassen en verwijderen. Dit sloot beter aan bij de wensen van de opdrachtgever en bood meer uitdaging op het gebied van backend development. Hier leerde ik dat je soms je eerste idee moet loslaten om uiteindelijk tot een betere oplossing te komen.
+
+### Onderzoek naar uploaden van artiestenfoto's
+Toen ik besloot een Artists CMS te bouwen, moest ik onderzoeken hoe gebruikers foto's konden uploaden. Hiervoor heb ik gekeken naar verschillende mogelijkheden binnen Node.js.
+
+**Multer**
+Multer is een veelgebruikte package voor Express waarmee bestanden via formulieren geüpload kunnen worden.
+
+Voordelen:
+* werkt goed samen met Express
+* veel documentatie beschikbaar
+* eenvoudig op te zetten
+
+Nadelen:
+* bestanden worden lokaal opgeslagen
+* minder geschikt voor grote projecten met veel uploads
+
+**Express-fileupload**
+Een alternatief dat ik heb onderzocht is Express-fileupload.
+
+Voordelen:
+* eenvoudig te installeren
+* weinig configuratie nodig
+
+Nadelen:
+* minder uitgebreide mogelijkheden
+* minder controle over bestanden
+
+**Cloudinary**
+Cloudinary is een oplossing waarbij afbeeldingen niet op de eigen server worden opgeslagen, maar in de cloud.
+
+Voordelen:
+* geen opslagruimte nodig op de server
+* automatische optimalisatie van afbeeldingen
+* beter schaalbaar voor grotere projecten
+
+Nadelen:
+* afhankelijk van een externe dienst
+* ingewikkelder om op te zetten
+
+### Mijn keuze
+Voor dit project heb ik gekozen voor Multer. Het was eenvoudig te implementeren en bood alles wat nodig was voor het uploaden van artiestenfoto's binnen ons CMS.
+Als deze website in de toekomst verder ontwikkeld zou worden en veel meer bezoekers en uploads zou krijgen, zou ik waarschijnlijk kiezen voor een oplossing zoals Cloudinary. Daarmee worden afbeeldingen automatisch geoptimaliseerd en blijft de server minder belast.
+(Screenshot van Multer-configuratie toevoegen)
+
 
 ## 2. Conceptualiseren & Verbeelden
 ### Wireframes en prototype maken
