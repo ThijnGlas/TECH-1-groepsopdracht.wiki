@@ -342,8 +342,11 @@ Het pad naar de afbeelding wordt opgeslagen in het veld `photoPath`. Hierdoor ka
 Deze route vormt een belangrijk onderdeel van het Artists CMS, omdat hier de koppeling wordt gemaakt tussen de uploadfunctie van Multer en de opslag van gegevens in MongoDB.
 
 
-# 3. Map public/uploads/artists
+### 3. Map public/uploads/artists
 <img width="298" height="668" alt="Scherm­afbeelding 2026-06-17 om 12 21 45" src="https://github.com/user-attachments/assets/a1f8b927-2fc6-41ea-a71c-edecc7b3c68f" />
+
+**Beschrijving:**
+In deze afbeelding is te zien dat de artiestenfoto's worden opgeslagen in de map public/uploads/artists. Ook is zichtbaar dat iedere afbeelding een unieke bestandsnaam heeft gekregen. Dit bevestigt dat de Multer-configuratie correct werkt en voorkomt dat bestanden met dezelfde naam elkaar overschrijven.
 
 ### Conclusie van de oriëntatiefase
 Door deze onderzoeken heb ik geleerd hoe belangrijk het is om niet direct voor de eerste oplossing te kiezen. Door verschillende API's en uploadmethodes met elkaar te vergelijken, kreeg ik een beter beeld van de mogelijkheden en de voor- en nadelen van iedere oplossing. Deze onderzoeken hebben uiteindelijk richting gegeven aan mijn ontwerpkeuzes. Hierdoor kwam ik uit bij het Artists CMS en de keuze voor Multer als uploadmethode.
