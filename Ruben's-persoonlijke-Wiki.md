@@ -269,19 +269,28 @@ Cloud-opslag betekent dat bestanden niet worden opgeslagen op je eigen server, m
 Bij lokale opslag worden afbeeldingen bijvoorbeeld opgeslagen in een map binnen het project:
 
 public/
-└── uploads/
-    └── artists/
-        └── afbeelding.jpg
+
+       uploads/
+
+               artists/
+
+                       afbeelding.jpg
 
 
 Bij cloud-opslag wordt de afbeelding eerst geüpload naar een externe dienst. Die dienst bewaart het bestand en geeft een link terug. Die link sla je vervolgens op in je database.
 
 Website
+
    ↓
+
 Cloudinary
+
    ↓
+
 Afbeelding opgeslagen
+
    ↓
+
 Link terug naar website
 
 Het voordeel hiervan is dat je eigen server minder opslagruimte nodig heeft en minder belast wordt. Daarnaast kunnen diensten zoals Cloudinary afbeeldingen automatisch verkleinen en optimaliseren, waardoor pagina's sneller laden.
