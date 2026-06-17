@@ -189,6 +189,7 @@ Wanneer een gebruiker een afbeelding uploadt, kan Multer deze opslaan op de serv
 * veel gebruikt binnen Node.js-projecten
 
 **Nadelen**
+
 **Bestanden worden lokaal opgeslagen op de server**
 Wanneer een gebruiker een afbeelding uploadt met Multer, wordt deze opgeslagen op de server waarop de website draait. Dit betekent dat alle afbeeldingen ruimte innemen op dezelfde server als de applicatie zelf. Voor een klein project is dit meestal geen probleem, maar bij grotere websites kan dit minder handig zijn omdat alle bestanden beheerd en geback-upt moeten worden.
 
@@ -211,6 +212,7 @@ Deze oplossing is eenvoudiger op te zetten dan Multer en vereist minder configur
 
 
 **Nadelen**
+
 **Minder uitgebreide mogelijkheden**
 Express-fileupload is vooral bedoeld om snel bestanden te kunnen uploaden. Het biedt minder ingebouwde functies dan Multer. Bij complexere situaties, zoals het automatisch hernoemen van bestanden of het opslaan van verschillende bestandstypen in aparte mappen, moet je vaak zelf extra code schrijven.
 
@@ -234,6 +236,7 @@ Hierdoor hoeft de eigen server geen afbeeldingen op te slaan en worden afbeeldin
 * goed schaalbaar voor grotere projecten
 
 **Nadelen**
+
 **Afhankelijk van een externe dienst**
 Wanneer je Cloudinary gebruikt, worden afbeeldingen opgeslagen op de servers van Cloudinary in plaats van op je eigen server. Hierdoor ben je afhankelijk van een externe partij. Als Cloudinary een storing heeft of hun voorwaarden verandert, kan dit invloed hebben op jouw website. Je hebt minder controle dan wanneer je bestanden zelf beheert.
 
