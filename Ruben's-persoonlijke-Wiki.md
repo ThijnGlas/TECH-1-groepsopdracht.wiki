@@ -64,6 +64,7 @@ Een API-key is een unieke code die je krijgt wanneer je een account aanmaakt bij
 
 **Een voorbeeld van een API-request met een API-key ziet er als volgt uit:**
 https://api.openweathermap.org/data/2.5/weather?q=Amsterdam&appid=JOUW_API_KEY
+
 In dit voorbeeld is appid=JOUW_API_KEY de sleutel waarmee OpenWeatherMap weet dat de aanvraag van mijn applicatie afkomstig is.
 
 **Mogelijke nadelen van een API-key**
