@@ -517,7 +517,7 @@ Tijdens het ontwikkelen van het Artists CMS heb ik regelmatig getest of alle ond
 Door dit regelmatig te controleren ontdekte ik fouten snel en voorkwam ik dat problemen zich verder door het project verspreidden.
 
 ### Gebruikersevaluatie
-Naast het technisch testen wilde ik ook weten hoe andere gebruikers mijn artiestenpagina ervaarden. Daarom heb ik mijn feature laten bekijken door drie mensen van de doelgroep: Sophia van Doornik, Nikki Rosenboom & Nadine Luycks.
+Naast het technisch testen wilde ik ook weten hoe andere gebruikers mijn artiestenpagina ervaarden. Daarom heb ik mijn feature laten bekijken door drie mensen van de doelgroep: Sophia van Doornik, Nikki Rosenboom (CMD Student) & Nadine Luycks (CMD Student).
 
 Ik heb bewust gekozen voor mensen die binnen de doelgroep van een house-evenement vallen, want ze gaan zelf ook redelijk vaak naar festivals. Zo konden ze goed naar de gebruikerservaring kijken.
 Ik gaf de testers geen uitleg over de werking van de pagina. Hierdoor kon ik observeren of de functionaliteit ook zonder uitleg duidelijk was.
@@ -600,9 +600,9 @@ Toen Nadine het hover-effect ontdekte, reageerde ze enthousiast. Ze vond het een
 
 Daarnaast gaf ze aan dat de foto's helpen om artiesten sneller te herkennen. Bij sommige artiesten kende ze de naam niet direct, maar door de afbeelding kreeg ze toch een beter beeld van wie het was. Hierdoor vond ze de pagina informatiever dan een standaard lijst met alleen namen.
 
-Tijdens de test kwamen ook enkele verbeterpunten naar voren. Nadine merkte op dat sommige gebruikers mogelijk te snel langs de artiestennamen scrollen en daardoor het hover-effect helemaal missen. Ze gaf aan dat een kleine aanwijzing of animatie bij het laden van de pagina gebruikers kan helpen om de interactieve functie sneller te ontdekken.
+Tijdens de test kwamen ook enkele verbeterpunten naar voren. Nadine merkte op dat sommige gebruikers mogelijk het hover-effect helemaal missen. Ze gaf aan dat een kleine aanwijzing of animatie bij het laden van de pagina gebruikers kan helpen om de interactieve functie sneller te ontdekken.
 
-Ook gaf ze aan dat de pagina op desktop goed werkt, maar dat mobiele bezoekers een andere ervaring hebben omdat hover daar niet beschikbaar is. Volgens haar zou een tik- of klikfunctie op mobiele apparaten een goede oplossing kunnen zijn.
+Ook gaf ze aan dat de pagina op desktop goed werkt, maar dat mobiele bezoekers een andere ervaring hebben omdat hover daar niet beschikbaar is. Volgens haar zou dan de feature een beetje wegvallen omdat de meeste mensen vaak tickets kopen op zo'n website via de telefoon dus ook Nadine zegt denk daar nog is goed over na.
 
 ### Belangrijkste feedback van Nadine
 
