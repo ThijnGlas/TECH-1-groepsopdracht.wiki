@@ -790,21 +790,17 @@ In een grotere productieomgeving zou ik daarom:
 * moderne formaten zoals WebP gebruiken.
 
 ### Accessibility
+Lighthouse controleert ook de toegankelijkheid van een website. Dit laat zien hoe goed de website te gebruiken is voor alle bezoekers, ook mensen die bijvoorbeeld een schermlezer gebruiken of moeite hebben met het lezen van tekst.
 
-Lighthouse controleert ook de toegankelijkheid van een website.
+Lighthouse kijkt hierbij naar zaken zoals kleurcontrast, alternatieve teksten bij afbeeldingen, toetsenbordnavigatie en de leesbaarheid van tekst.
 
-Accessibility onderzoekt bijvoorbeeld:
+De artiestenpagina scoorde een 90 op 100, wat een groene score is. Dit betekent dat de toegankelijkheid over het algemeen goed is.
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-06-17 om 21 39 18" src="https://github.com/user-attachments/assets/9e7efdf9-f08e-46c9-9c23-58569ea91ea5" />
 
-* kleurcontrast
-* alternatieve teksten bij afbeeldingen
-* toetsenbordnavigatie
-* leesbaarheid van tekst
 
-Tijdens dit project heb ik geprobeerd voldoende contrast te gebruiken tussen tekst en achtergrond zodat informatie goed leesbaar blijft.
+Lighthouse gaf wel twee verbeterpunten aan. Het eerste punt is het kleurcontrast — de achtergrondkleur en tekstkleur hebben niet genoeg verschil, waardoor tekst voor sommige bezoekers moeilijker leesbaar kan zijn. Het tweede punt is dat sommige links geen duidelijke naam hebben, waardoor het voor schermlezers onduidelijk is waar een link naartoe gaat.
 
-Ook heb ik gelet op duidelijke koppen en een logische structuur binnen de HTML.
-
-*(Screenshot Lighthouse Accessibility toevoegen)*
+Tijdens dit project heb ik geprobeerd voldoende contrast te gebruiken tussen tekst en achtergrond. Ook heb ik gelet op een logische HTML-structuur met duidelijke koppen. De twee verbeterpunten die Lighthouse aangeeft zijn aandachtspunten voor een volgende versie van de website.
 
 ### Waarom dit belangrijk is
 
