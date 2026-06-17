@@ -709,13 +709,162 @@ Belangrijke keuzes en resultaten werden vastgelegd in commits, pull requests en 
 <img width="1136" height="702" alt="Scherm­afbeelding 2026-04-06 om 20 27 05" src="https://github.com/user-attachments/assets/d796ea54-288f-48a1-99ed-4826362dbda6" />
 
 ## 7. Onderzoekend & Vakkundig Ontwerpen
-Backend development was voor mij nieuw tijdens dit project. Ik moest daarom veel zelf uitzoeken. Als ik ergens niet uitkwam, keek ik eerst in de lesstof, probeerde ik verschillende oplossingen en overlegde daarna met teamgenoten.
-We maakten met het team afspraken over de kwaliteit van de code en gebruikten ESLint om fouten sneller te zien en de code netjes te houden 
+Tijdens dit project wilde ik niet alleen een werkende website bouwen, maar ook onderzoeken hoe ik de kwaliteit en gebruiksvriendelijkheid kon verbeteren. Omdat backend development voor mij nieuw was, heb ik regelmatig onderzoek gedaan naar technieken, standaarden en tools die helpen bij het maken van een professioneel product.
+
+### Codekwaliteit met ESLint
+Tijdens het programmeren maakten we gebruik van ESLint. Dit is een tool die automatisch controleert of code voldoet aan bepaalde programmeerstandaarden.
+
+Door ESLint te gebruiken ontdekte ik fouten sneller, zoals ontbrekende puntkomma's, ongebruikte variabelen en onduidelijke code. Hierdoor bleef de code overzichtelijker en werd het makkelijker om samen te werken met andere teamleden.
+
+**Wat ik hiervan heb geleerd**
+* consistenter programmeren
+* fouten eerder ontdekken
+* beter leesbare code schrijven
 
 <img width="711" height="806" alt="Scherm­afbeelding 2026-04-06 om 22 22 05" src="https://github.com/user-attachments/assets/263557bf-3c0f-4cdd-9d24-dcd14a6f53e9" />
 
-Ook dacht ik na over gebruiksvriendelijkheid: duidelijke structuur in HTML, overzichtelijke pagina’s en genoeg witruimte.
-Door dit project heb ik geleerd om niet zomaar iets te bouwen, maar eerst te bedenken hoe en waarom iets werkt. Vooral omdat dit mijn eerste keer backend was, heb ik veel nieuwe dingen geleerd en uitgeprobeerd.
+### Onderzoek naar performance met Lighthouse
+
+Tijdens het ontwikkelen van het Artists CMS ben ik gaan nadenken over de prestaties van de website. Mijn feature maakt gebruik van afbeeldingen die door gebruikers worden geüpload. Omdat afbeeldingen vaak één van de grootste bestanden op een website zijn, wilde ik onderzoeken welke invloed dit heeft op de snelheid van de website.
+
+Om dit te onderzoeken heb ik gebruik gemaakt van Lighthouse in Google Chrome Developer Tools.
+
+Lighthouse is een analysetool van Google die websites controleert op verschillende onderdelen:
+
+* Performance
+* Accessibility
+* Best Practices
+* SEO
+
+Deze onderdelen geven inzicht in hoe goed een website technisch presteert en waar verbeteringen mogelijk zijn.
+
+### Waarom performance belangrijk is
+
+Een snelle website zorgt voor een betere gebruikerservaring. Wanneer pagina's langzaam laden, kunnen bezoekers afhaken voordat de inhoud zichtbaar wordt.
+
+Voor een evenementenwebsite is dit extra belangrijk, omdat bezoekers snel informatie willen vinden over artiesten, tickets en het evenement zelf.
+
+Daarnaast houdt Google bij zoekresultaten ook rekening met de prestaties van een website. Een snelle website heeft daarom voordelen voor zowel gebruikers als vindbaarheid.
+
+### Lighthouse resultaten
+
+Na het uitvoeren van de Lighthouse-test kreeg ik verschillende scores te zien.
+
+### Performance
+
+De Performance-score laat zien hoe snel de website wordt geladen en hoe soepel de pagina reageert op gebruikers.
+
+Lighthouse kijkt hierbij onder andere naar:
+
+* laadtijd van afbeeldingen
+* hoeveelheid JavaScript
+* render-snelheid van de pagina
+* bestandsgrootte
+
+Bij mijn onderzoek viel op dat afbeeldingen de grootste invloed hebben op de prestaties van de website.
+
+Dit is logisch, omdat bezoekers via het CMS afbeeldingen kunnen uploaden. Hoe groter deze bestanden zijn, hoe meer data een browser moet downloaden voordat de pagina volledig zichtbaar is.
+
+*(Screenshot Lighthouse Performance toevoegen)*
+
+### Largest Contentful Paint (LCP)
+
+Een onderdeel dat Lighthouse meet is Largest Contentful Paint (LCP).
+
+LCP kijkt naar hoe lang het duurt voordat het grootste zichtbare element op de pagina geladen is.
+
+Dit kan bijvoorbeeld zijn:
+
+* een grote afbeelding
+* een banner
+* een groot tekstblok
+
+Voor mijn artiestenpagina is dit interessant omdat de artiestenfoto's een belangrijk onderdeel vormen van de gebruikerservaring.
+
+Wanneer gebruikers zeer grote afbeeldingen uploaden, kan de LCP-score verslechteren doordat afbeeldingen langer nodig hebben om te laden.
+
+### Wat ik hiervan heb geleerd
+
+Ik realiseerde mij dat een werkende uploadfunctie niet automatisch betekent dat een website ook optimaal presteert.
+
+In een grotere productieomgeving zou ik daarom:
+
+* maximale bestandsgroottes instellen;
+* afbeeldingen automatisch comprimeren;
+* moderne formaten zoals WebP gebruiken.
+
+### Accessibility
+
+Lighthouse controleert ook de toegankelijkheid van een website.
+
+Accessibility onderzoekt bijvoorbeeld:
+
+* kleurcontrast
+* alternatieve teksten bij afbeeldingen
+* toetsenbordnavigatie
+* leesbaarheid van tekst
+
+Tijdens dit project heb ik geprobeerd voldoende contrast te gebruiken tussen tekst en achtergrond zodat informatie goed leesbaar blijft.
+
+Ook heb ik gelet op duidelijke koppen en een logische structuur binnen de HTML.
+
+*(Screenshot Lighthouse Accessibility toevoegen)*
+
+### Waarom dit belangrijk is
+
+Niet iedere gebruiker ervaart een website op dezelfde manier. Een toegankelijke website zorgt ervoor dat meer mensen de informatie kunnen gebruiken.
+
+Door rekening te houden met toegankelijkheid wordt de website gebruiksvriendelijker voor een grotere groep bezoekers.
+
+
+### Best Practices
+
+Lighthouse controleert daarnaast technische best practices.
+
+Hieronder vallen bijvoorbeeld:
+
+* veilige verbindingen
+* correcte afbeeldingsformaten
+* moderne webstandaarden
+* foutloze code
+
+Dit onderdeel gaf mij inzicht in hoe professioneel de website technisch is opgebouwd.
+
+### SEO
+
+SEO staat voor Search Engine Optimization.
+
+Lighthouse controleert bijvoorbeeld:
+
+* paginatitels
+* meta descriptions
+* structuur van koppen
+* mobiele bruikbaarheid
+
+Hoewel SEO geen hoofdonderdeel van mijn feature was, liet dit onderzoek zien dat technische keuzes invloed hebben op hoe goed een website gevonden kan worden.
+
+
+### Relatie met mijn Artists CMS
+
+Het onderzoek naar performance heeft mij laten nadenken over de gevolgen van gebruikersuploads.
+
+Ik heb uiteindelijk gekozen voor Multer omdat dit eenvoudig te implementeren was binnen het project. Tijdens mijn onderzoek ontdekte ik echter dat grotere websites vaak gebruikmaken van cloud-oplossingen zoals Cloudinary.
+
+**Cloudinary biedt voordelen zoals:**
+
+* automatische compressie van afbeeldingen;
+* automatische omzetting naar moderne bestandsformaten;
+* minder belasting van de eigen server;
+* betere prestaties bij grote hoeveelheden uploads.
+
+Als deze website verder ontwikkeld zou worden tot een echt evenementenplatform, zou ik daarom waarschijnlijk overstappen op een cloud-oplossing.
+
+### Conclusie
+
+Door Lighthouse te gebruiken heb ik geleerd dat professioneel ontwikkelen verder gaat dan het bouwen van een werkende functionaliteit. Ook prestaties, toegankelijkheid, onderhoudbaarheid en schaalbaarheid spelen een belangrijke rol.
+
+Het onderzoek liet zien dat mijn huidige oplossing goed werkt voor een schoolproject, maar dat grotere websites aanvullende technieken gebruiken om prestaties verder te optimaliseren. Vooral het omgaan met afbeeldingen is daarbij een belangrijk aandachtspunt voor de toekomst.
+
 
 ## Feedback teamgenoten
 
