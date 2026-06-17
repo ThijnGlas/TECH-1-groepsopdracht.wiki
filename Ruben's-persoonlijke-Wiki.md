@@ -124,6 +124,7 @@ Meteostat heeft wel documentatie, maar het voelt minder direct geschikt voor een
 * open databronnen
 
 **Nadelen:**
+
 **Minder gericht op simpele actuele weersinformatie voor bezoekers**
 Meteostat richt zich vooral op uitgebreide weer- en klimaatdata. Voor mijn idee wilde ik bezoekers van de website vooral snel laten zien wat het actuele weer of de weersverwachting voor een evenement was. API's zoals OpenWeatherMap en WeatherAPI zijn hier meer op gericht en bieden deze informatie direct aan.
 
