@@ -559,10 +559,104 @@ Ook gaf ze aan dat afbeeldingen vrij groot in beeld verschijnen. Hierdoor wordt 
 De feedback van Sophia bevestigde dat het hover-effect een sterke toevoeging is aan de artiestenpagina. Tegelijkertijd liet de test zien dat nieuwe gebruikers niet altijd direct begrijpen dat de artiestennamen interactief zijn. De opmerkingen over de grootte van de afbeeldingen en de mobiele ervaring neem ik mee als verbeterpunten voor een toekomstige versie van de website. Omdat het project zich inmiddels in de afrondende fase bevindt, was het niet meer haalbaar om deze wijzigingen nog volledig door te voeren voor de eindoplevering.
 
 ### Resultaten van de test met Nikki Rosenboom
+Nikki Rosenboom heeft de artiestenpagina getest om feedback te geven op de gebruiksvriendelijkheid en uitstraling van de feature. Tijdens de test vroeg ik haar om zelfstandig door de pagina te navigeren en haar eerste indrukken te delen.
+
+Nikki gaf aan dat de pagina direct overzichtelijk aanvoelde. Volgens haar was het makkelijk om snel door de lijst met artiesten heen te kijken. Ze vond het prettig dat de artiestennamen veel ruimte kregen, waardoor de pagina niet druk of rommelig oogde.
+
+Toen ze het hover-effect ontdekte, gaf ze aan dat dit goed aansloot bij de sfeer van een house-evenement. De combinatie van grote artiestennamen en bewegende afbeeldingen maakte de pagina volgens haar dynamischer dan veel andere evenementenwebsites die zij eerder had gezien.
+
+Wat Nikki vooral positief vond, was dat de artiestenfoto's direct meer herkenning geven. Ze gaf aan dat bezoekers vaak eerder een gezicht herkennen dan alleen een naam. Hierdoor kan de pagina volgens haar beter de aandacht vasthouden van gebruikers die nog niet alle artiesten kennen.
+
+Tijdens het testen merkte Nikki ook enkele verbeterpunten op. Ze gaf aan dat wanneer je snel met de muis over meerdere artiestennamen beweegt, er veel beweging op het scherm ontstaat. Hierdoor kan het voor sommige gebruikers iets druk aanvoelen.
+
+Daarnaast gaf ze aan dat zij graag meer informatie over een artiest zou willen zien wanneer ze geïnteresseerd raakt door de afbeelding. Op dit moment ziet een gebruiker alleen de naam en de foto. Volgens Nikki zou een korte beschrijving, muziekgenre of link naar een artiestenpagina de ervaring nog completer maken.
+
+### Belangrijkste feedback van Nikki
+
+**Positief**
+
+* Overzichtelijke opbouw van de artiestenpagina.
+* Foto's zorgen voor meer herkenning van artiesten.
+* De interactieve elementen passen goed bij de sfeer van een house-evenement.
+* De pagina voelt dynamisch en modern aan.
+
+**Verbeterpunten**
+
+* Bij snel bewegen van de muis kan de pagina wat druk aanvoelen.
+* Extra informatie over artiesten zou een waardevolle toevoeging zijn.
+* Gebruikers kunnen nog meer uit de artiestenpagina halen als er vervolgacties mogelijk zijn.
+
+### Mijn conclusie
+
+De feedback van Nikki liet zien dat de basis van de artiestenpagina goed werkt en aansluit bij de doelgroep. Vooral de combinatie van artiestennamen en afbeeldingen werd positief ontvangen. Haar opmerkingen maakten mij er wel van bewust dat gebruikers soms behoefte hebben aan extra context of informatie. Voor een toekomstige versie van de website zou ik daarom onderzoeken of artiesten gekoppeld kunnen worden aan een detailpagina met meer informatie over hun muziek, achtergrond en optreden tijdens het evenement.
 
 
 ### Resultaten van de test met Nadine Luycks
+Nadine Luycks heeft de artiestenpagina getest met als doel feedback te geven op de gebruiksvriendelijkheid en de werking van de interactieve onderdelen. Tijdens de test liet ik haar zelfstandig door de pagina navigeren, zodat ik kon observeren hoe een nieuwe gebruiker de feature ervaart.
 
+Als eerste viel het Nadine op dat de pagina overzichtelijk was opgebouwd. Ze gaf aan dat de artiestennamen duidelijk zichtbaar zijn en dat de opmaak goed past bij de uitstraling van een festival- of evenementenwebsite. Volgens haar zorgden de grote teksten ervoor dat je snel kunt zien welke artiesten optreden.
+
+Toen Nadine het hover-effect ontdekte, reageerde ze enthousiast. Ze vond het een leuke toevoeging dat de artiestenfoto verschijnt wanneer je met de muis over een naam beweegt. Volgens haar voelt de pagina hierdoor minder statisch aan en wordt het bekijken van de line-up interessanter voor bezoekers.
+
+Daarnaast gaf ze aan dat de foto's helpen om artiesten sneller te herkennen. Bij sommige artiesten kende ze de naam niet direct, maar door de afbeelding kreeg ze toch een beter beeld van wie het was. Hierdoor vond ze de pagina informatiever dan een standaard lijst met alleen namen.
+
+Tijdens de test kwamen ook enkele verbeterpunten naar voren. Nadine merkte op dat sommige gebruikers mogelijk te snel langs de artiestennamen scrollen en daardoor het hover-effect helemaal missen. Ze gaf aan dat een kleine aanwijzing of animatie bij het laden van de pagina gebruikers kan helpen om de interactieve functie sneller te ontdekken.
+
+Ook gaf ze aan dat de pagina op desktop goed werkt, maar dat mobiele bezoekers een andere ervaring hebben omdat hover daar niet beschikbaar is. Volgens haar zou een tik- of klikfunctie op mobiele apparaten een goede oplossing kunnen zijn.
+
+### Belangrijkste feedback van Nadine
+
+**Positief**
+
+* Overzichtelijke en rustige indeling.
+* De artiestenfoto's maken de pagina interessanter.
+* Het hover-effect geeft de website een professionele uitstraling.
+* De feature past goed bij de sfeer van een house-evenement.
+
+**Verbeterpunten**
+
+* Niet iedere gebruiker zal het hover-effect direct ontdekken.
+* Een visuele aanwijzing zou de interactie duidelijker maken.
+* Voor mobiele apparaten zou een alternatief voor hover ontwikkeld kunnen worden.
+
+### Mijn conclusie
+
+De feedback van Nadine bevestigde opnieuw dat het hover-effect een sterke toevoeging is aan de artiestenpagina. De combinatie van artiestennamen en afbeeldingen maakt de pagina aantrekkelijker en zorgt voor meer betrokkenheid bij de gebruiker. Tegelijkertijd liet de test zien dat de interactie nog duidelijker gemaakt kan worden voor nieuwe bezoekers. Ook de mobiele ervaring blijft een belangrijk aandachtspunt voor een toekomstige versie van de website. Omdat het project zich in de afrondende fase bevindt, heb ik deze verbeterpunten vastgelegd als aanbevelingen voor verdere ontwikkeling.
+
+### Algemene analyse van de testresultaten
+
+Na het uitvoeren van de drie gebruikerstesten heb ik alle feedback naast elkaar gelegd om te kijken welke opmerkingen meerdere keren terugkwamen. Hierdoor kon ik onderscheid maken tussen persoonlijke voorkeuren en verbeterpunten die door meerdere gebruikers werden genoemd.
+
+Wat opviel was dat alle drie de testers positief waren over het hover-effect. Zij vonden dat de artiestenpagina hierdoor beter aansloot bij de sfeer van een house-evenement en minder statisch aanvoelde dan een standaard overzicht van artiestennamen. Ook werd meerdere keren genoemd dat de artiestenfoto's zorgen voor meer herkenning en gebruikers stimuleren om langer naar de line-up te kijken.
+
+Daarnaast kwamen er een aantal verbeterpunten meerdere keren terug. Zowel Sophia als Nadine gaven aan dat niet direct duidelijk is dat de artiestennamen interactief zijn. Ook werd door meerdere testers genoemd dat mobiele gebruikers momenteel niet dezelfde ervaring hebben als desktopgebruikers omdat hover-functionaliteit daar niet beschikbaar is.
+
+De resultaten laten zien dat de basis van de feature goed werkt, maar dat de gebruikerservaring nog verder verbeterd kan worden.
+
+### Verwerking van de feedbacke feedback
+
+Na het analyseren van de feedback heb ik gekeken welke verbeteringen haalbaar waren binnen de resterende projecttijd. Omdat het project zich op dat moment in de afrondende fase bevond, was het niet meer realistisch om grote wijzigingen door te voeren zonder risico op nieuwe bugs of vertraging.
+
+Daarom heb ik ervoor gekozen om de ontvangen feedback te documenteren en te gebruiken als aanbevelingen voor een toekomstige versie van de website.
+
+De belangrijkste verbeterpunten die ik in een vervolgversie zou willen doorvoeren zijn:
+
+* een visuele aanwijzing toevoegen zodat gebruikers sneller ontdekken dat artiestennamen interactief zijn;
+* een mobiele versie ontwikkelen waarbij gebruikers kunnen tikken op een artiest om dezelfde ervaring te krijgen als bij hover op desktop;
+* afbeeldingen automatisch schalen op basis van schermgrootte;
+* extra informatie over artiesten toevoegen via een detailpagina of pop-up.
+
+Hoewel deze verbeteringen niet meer binnen de planning van dit project pasten, hebben de gebruikerstesten wel duidelijk gemaakt welke onderdelen prioriteit zouden krijgen bij verdere ontwikkeling.
+
+## Reflectie op het evaluatieproces
+
+Voor dit project heb ik geleerd dat evalueren veel meer is dan controleren of code technisch werkt. In eerste instantie richtte ik mij vooral op het testen van functionaliteiten, zoals het toevoegen van artiesten, het uploaden van afbeeldingen en het ophalen van gegevens uit de database.
+
+Door de feedback van echte gebruikers ontdekte ik echter dat een technisch werkende oplossing niet automatisch betekent dat de gebruikerservaring optimaal is. Gebruikers kijken op een andere manier naar een website dan een ontwikkelaar en merken vaak dingen op die je zelf over het hoofd ziet.
+
+Deze evaluatie heeft mij geleerd dat gebruikerstesten eigenlijk al eerder in het ontwikkelproces uitgevoerd zouden moeten worden. Daardoor kunnen inzichten direct worden meegenomen tijdens het ontwerpen en bouwen van een feature.
+
+In toekomstige projecten wil ik daarom vaker tussentijdse gebruikerstesten uitvoeren en feedback verzamelen voordat een functionaliteit volledig is afgerond. Hierdoor kunnen verbeteringen eerder worden doorgevoerd en sluit het eindproduct beter aan bij de behoeften van de gebruiker.
 
 ## 5. Samen Ontwerpen
 ### Samenwerking binnen het team
