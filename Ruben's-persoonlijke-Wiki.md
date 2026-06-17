@@ -754,7 +754,7 @@ Na het uitvoeren van de Lighthouse-test kreeg ik verschillende scores te zien.
 De Performance-score laat zien hoe snel de website laadt en hoe snel een gebruiker er iets mee kan doen. Lighthouse meet dit aan de hand van een aantal onderdelen, zoals hoe snel de eerste inhoud zichtbaar is, hoe groot de bestanden zijn die geladen worden en hoeveel JavaScript er wordt uitgevoerd.
 De pagina /artists scoorde een 77 op 100, wat valt in de categorie "needs improvement" (50–89). De website werkt, maar laadt nog niet zo snel als het zou kunnen.
 
-<img width="1440" height="900" alt="Scherm­afbeelding 2026-06-17 om 20 55 12" src="https://github.com/user-attachments/assets/8e258b2a-4c58-41c0-b4c0-4b4d7094899b" />
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-06-17 om 20 55 12" src="https://github.com/user-attachments/assets/8e258b2a-4c58-41c0-b4c0-4b4d7094899b" />
 
 Lighthouse meet dit via een aantal onderdelen: 
 * De First Contentful Paint was 0.8 seconden, dit is hoe snel de eerste inhoud op het scherm verschijnt. 
@@ -763,10 +763,10 @@ Lighthouse meet dit via een aantal onderdelen:
 Twee onderdelen scoorden minder goed:
 * De Largest Contentful Paint was 1.5 seconden, dit is hoe lang het duurt voordat het grootste element op de pagina zichtbaar is. 
 * De Total Blocking Time was 390 milliseconden, wat betekent dat de pagina even niet reageert tijdens het laden.
-<img width="1440" height="900" alt="Scherm­afbeelding 2026-06-17 om 20 55 27" src="https://github.com/user-attachments/assets/d7f6454b-eef4-4862-90bf-47197c862f9f" />
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-06-17 om 20 55 27" src="https://github.com/user-attachments/assets/d7f6454b-eef4-4862-90bf-47197c862f9f" />
 
 Lighthouse gaf ook aan waar de meeste winst te behalen is. Het grootste probleem waren de afbeeldingen, met een mogelijke besparing van 879 KiB. Verder waren er render-blocking requests (520ms tijdwinst) en een font display probleem (160ms tijdwinst).
-<img width="1440" height="900" alt="Scherm­afbeelding 2026-06-17 om 20 55 39" src="https://github.com/user-attachments/assets/5797d00f-4570-4f5f-a6aa-b68bc0ffb080" />
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-06-17 om 20 55 39" src="https://github.com/user-attachments/assets/5797d00f-4570-4f5f-a6aa-b68bc0ffb080" />
 
 De afbeeldingen hebben de grootste invloed op de score. Dit komt doordat ik Multer gebruik om afbeeldingen te uploaden. Multer slaat bestanden gewoon op zoals ze zijn, zonder ze te verkleinen of te optimaliseren. Daardoor worden grote afbeeldingen direct ingeladen, wat de pagina langzamer maakt.
 
