@@ -144,7 +144,7 @@ Ik wilde een eenvoudige functie maken die actuele weersinformatie toont aan bezo
 Meteostat is dus niet slecht, maar minder geschikt voor mijn project. Als ik onderzoek wilde doen naar weerdata uit het verleden, zou Meteostat interessant zijn. Voor een evenementenwebsite waarbij bezoekers snel actuele informatie willen zien, zijn OpenWeatherMap en WeatherAPI logischer.
 
 ### Vergelijkingstabel van me miro
-AFBEELDING
+<img width="862" height="263" alt="Scherm­afbeelding 2026-06-17 om 13 57 11" src="https://github.com/user-attachments/assets/6cb07ea9-fdb4-4ceb-a98a-20ef7b621a3b" />
 
 ### Conclusie
 Na het vergelijken van verschillende weer-API's zou ik voor een evenementenwebsite waarschijnlijk kiezen voor OpenWeatherMap. Deze API biedt actuele weersinformatie en weersvoorspellingen, heeft uitgebreide documentatie en wordt veel gebruikt binnen JavaScript- en Node.js-projecten. Daardoor leek dit voor mij de meest geschikte optie om verder mee te werken.
