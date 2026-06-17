@@ -916,22 +916,40 @@ Hierdoor kijk ik nu niet alleen naar hoe iets gebouwd wordt, maar ook naar hoe g
 
 
 ## Eindreflectie
-Het project TECH was voor mij een waardevolle ervaring waarin ik veel heb geleerd over zowel frontend als backend development, samenwerken in een team, en het ontwerpen van een gebruiksvriendelijke website.
 
-Tijdens dit project heb ik ontdekt hoe belangrijk het is om een duidelijk ontwerp en plan te hebben voordat je begint met coderen. Door eerst wireframes en een Hi-Fi prototype te maken, konden we structuur aanbrengen en voorkwamen we dat we dubbel werk deden of verkeerde aannames maakten. Het koppelen van ontwerp aan techniek, bijvoorbeeld bij het Artists CMS, was een belangrijke stap waarbij ik leerde hoe een idee uit Figma kan uitgroeien tot een werkende functionaliteit op de website.
+Het project TECH was voor mij een waardevolle ervaring waarin ik veel heb geleerd over frontend en backend development, samenwerken in een team en het ontwerpen van een gebruiksvriendelijke website.
 
-Technisch gezien heb ik veel geleerd over backend development, zoals het werken met MongoDB, Multer, en het maken van dynamische routes. Het hover-effect voor artiesten was een uitdaging waarin ik ervaring heb opgedaan met animaties en interactieve functionaliteit. Daarnaast heb ik veel geleerd over gestructureerd debuggen en het oplossen van problemen door gebruik te maken van developer tools.
+Tijdens dit project heb ik ontdekt hoe belangrijk het is om eerst een goed ontwerp en plan te maken voordat je begint met coderen. Door samen wireframes en een Hi-Fi prototype te ontwikkelen, kregen we een duidelijk beeld van de website en voorkwamen we onnodig dubbel werk. Het koppelen van ontwerp aan techniek was voor mij een belangrijk leerpunt. Vooral bij het Artists CMS zag ik hoe een idee uit Figma uiteindelijk kon uitgroeien tot een werkende functionaliteit binnen de website.
 
-Wat samenwerking betreft, heb ik ervaren hoe belangrijk communicatie is binnen een team. Door regelmatig contact via WhatsApp en het bespreken van voortgang, problemen en oplossingen, konden we efficiënt samenwerken en van elkaar leren. Het werken met GitHub leerde me hoe belangrijk het is om overzicht te houden over branches, pull requests en merge conflicts, ook als je niet de leiding hebt.
+Technisch gezien heb ik veel geleerd over backend development. Voor dit project had ik nog weinig ervaring met onderwerpen zoals MongoDB, Multer en het bouwen van dynamische routes. Door het ontwikkelen van het Artists CMS heb ik geleerd hoe frontend, backend en database met elkaar samenwerken. Ook het hover-effect op de artiestenpagina was een interessante uitdaging, omdat ik hierbij werkte met animaties, JavaScript en interactieve gebruikerservaringen.
+
+Daarnaast heb ik veel geleerd over het oplossen van technische problemen. Door gebruik te maken van developer tools en gestructureerd te debuggen kon ik fouten beter analyseren en oplossen. Hierdoor ben ik zelfstandiger geworden tijdens het ontwikkelen.
+
+Op het gebied van samenwerking heb ik ervaren hoe belangrijk communicatie binnen een project is. Door regelmatig contact te hebben via WhatsApp, samen te werken in Figma en gebruik te maken van GitHub, konden we elkaar helpen en bleef het project overzichtelijk. Ik heb geleerd hoe belangrijk het is om duidelijke afspraken te maken over taken en verantwoordelijkheden.
+
+Na het inleveren van mijn eerste versie van de wiki kreeg ik feedback op de competenties Oriënteren & Begrijpen, Evalueren en Onderzoekend & Vakkundig Ontwerpen. Vervolgens heb ik deze feedback ook 1 op 1 besproken met Sonja. Tijdens dat gesprek werd duidelijk dat ik bepaalde onderdelen wel had uitgevoerd, maar deze onvoldoende had onderbouwd en beschreven in mijn wiki. En ik nog wat onderdelen misten zoals een technisch onderzoek naar Multer & andere mogelijkheden om afbeeldingen op te slaan voor mijn feature.
+
+Bij Oriënteren & Begrijpen miste bijvoorbeeld technisch onderzoek naar mogelijke oplossingen. Daarom heb ik aanvullend onderzoek gedaan naar verschillende weer-API's en uploadmethodes voor afbeeldingen, waarbij ik de voor- en nadelen met elkaar heb vergeleken en mijn keuzes beter heb onderbouwd.
+
+Bij Evalueren werd duidelijk dat ik vooral had beschreven hoe ik mijn eigen code testte, terwijl evalueren ook draait om het verzamelen van feedback van anderen. Daarom heb ik gebruikerstesten uitgevoerd met verschillende personen en de resultaten geanalyseerd. Hierdoor kreeg ik nieuwe inzichten in de gebruiksvriendelijkheid van mijn feature.
+
+Bij Onderzoekend & Vakkundig Ontwerpen heb ik aanvullend onderzoek gedaan naar codekwaliteit, performance en gebruiksvriendelijkheid. Hiervoor heb ik onder andere gekeken naar ESLint, visuele hiërarchie en Lighthouse-resultaten om de kwaliteit van de website beter te kunnen beoordelen.
+
+Achteraf begrijp ik goed waarom deze drie competenties in mijn eerste versie nog niet voldoende waren uitgewerkt. Ik was vooral gefocust op het bouwen van de website en minder op het onderbouwen van mijn keuzes en onderzoek. Door de feedback van mijn docent serieus te nemen en de competenties verder uit te werken, heb ik een beter beeld gekregen van wat er verwacht wordt binnen het ontwerpproces.
 
 **Wat goed ging:**
-* Zelfstandig testen en debuggen van code
-* Ideeën uit ontwerp omzetten naar werkende functionaliteit
-* Samenwerken en elkaar helpen bij technische problemen
+
+* Ideeën uit ontwerpen omzetten naar werkende functionaliteiten
+* Zelfstandig testen en debuggen
+* Nieuwe backendtechnieken leren en toepassen
+* Samenwerken en communiceren binnen het team
 
 **Wat beter kan:**
-* Vroeger starten met documentatie en wiki
-* Duidelijkere taakverdeling en planning vooraf
-* Regelmatig tussentijdse feedbackmomenten inplannen
 
-Al met al heeft dit project mij niet alleen nieuwe technische vaardigheden bijgebracht, maar ook inzicht gegeven in hoe je effectief samenwerkt, problemen oplost en een project van begin tot eind organiseert. Voor toekomstige projecten neem ik deze ervaringen mee om nog gestructureerder te werken, feedback sneller te verwerken, en mijn werk beter te documenteren.
+* Eerder starten met documentatie
+* Regelmatiger feedback ophalen tijdens het project
+* Onderzoek en ontwerpkeuzes direct vastleggen tijdens het ontwikkelproces
+
+Terugkijkend ben ik tevreden met het eindresultaat dat ik heb neergezet. Niet alleen omdat de website en mijn feature werken, maar vooral omdat ik de feedback heb gebruikt om mijn werk verder te verbeteren. Hierdoor laat deze wiki beter zien wat ik heb onderzocht, waarom ik bepaalde keuzes heb gemaakt en wat ik tijdens het project heb geleerd.
+
+Al met al heeft dit project mij niet alleen nieuwe technische vaardigheden bijgebracht, maar ook inzicht gegeven in hoe je onderzoek doet, ontwerpkeuzes onderbouwt, feedback verwerkt en een project van begin tot eind documenteert. Deze ervaringen neem ik mee naar toekomstige projecten, zodat ik nog gestructureerder en professioneler kan werken.
