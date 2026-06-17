@@ -300,7 +300,7 @@ Het nadeel is dat je afhankelijk wordt van een externe partij. Als die dienst ee
 Voor ons schoolproject was cloud-opslag niet noodzakelijk, omdat we maar een beperkt aantal artiestenfoto's hadden. Daarom was lokale opslag met Multer voldoende. Voor een grotere commerciële website zou cloud-opslag wel interessant zijn vanwege de betere schaalbaarheid en prestaties.
 
 ### Vergelijkingstabel van me Miro
-AFBEELDING
+<img width="894" height="232" alt="Scherm­afbeelding 2026-06-17 om 13 43 29" src="https://github.com/user-attachments/assets/7f257fb2-f912-4f9c-bb2b-819f50423ed7" />
 
 ### Conclusie
 Na het vergelijken van de verschillende oplossingen heb ik besloten om voor dit project Multer te gebruiken. De belangrijkste reden hiervoor was dat Multer goed samenwerkt met Express, veel documentatie heeft en relatief eenvoudig te implementeren is. Voor een schoolproject met een beperkt aantal uploads bood Multer alles wat nodig was.
