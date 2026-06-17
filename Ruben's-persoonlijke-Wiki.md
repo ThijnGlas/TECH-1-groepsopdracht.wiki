@@ -865,6 +865,46 @@ Door Lighthouse te gebruiken heb ik geleerd dat professioneel ontwikkelen verder
 
 Het onderzoek liet zien dat mijn huidige oplossing goed werkt voor een schoolproject, maar dat grotere websites aanvullende technieken gebruiken om prestaties verder te optimaliseren. Vooral het omgaan met afbeeldingen is daarbij een belangrijk aandachtspunt voor de toekomst.
 
+### Onderzoek naar gebruiksvriendelijkheid
+Naast de technische kant heb ik ook gekeken naar principes van gebruiksvriendelijkheid.
+
+**Bij het ontwerpen van de artiestenpagina heb ik rekening gehouden met:**
+
+duidelijke structuur
+voldoende witruimte
+logische navigatie
+herkenbare interactieve elementen
+
+Ik wilde dat bezoekers direct konden zien welke artiesten aanwezig zijn zonder eerst veel tekst te hoeven lezen.
+Daarom heb ik gekozen voor een grote typografische weergave van de artiestennamen en een hover-effect waarbij direct een afbeelding verschijnt.
+
+Hierdoor krijgt de gebruiker snel informatie en ontstaat tegelijkertijd een sterkere beleving van het evenement.
+
+### Visuele hiërarchie
+Tijdens het ontwerpen heb ik ook rekening gehouden met visuele hiërarchie.
+Visuele hiërarchie betekent dat belangrijke informatie meer aandacht krijgt dan minder belangrijke informatie.
+
+**Op de website heb ik dit toegepast door:**
+* grote koppen te gebruiken voor belangrijke informatie
+* duidelijke verschillen tussen titels en gewone tekst
+* voldoende contrast tussen tekst en achtergrond
+* artiestennamen centraal op de pagina te plaatsen
+
+Hierdoor kunnen bezoekers sneller begrijpen waar de belangrijkste informatie staat.
+(Voeg hier een screenshot van de artiestenpagina toe)
+
+### Wat ik heb geleerd
+Door dit onderzoek heb ik geleerd dat professioneel ontwerpen verder gaat dan alleen iets werkend maken.
+
+**Ik heb geleerd om na te denken over:**
+* codekwaliteit
+* performance
+* gebruiksvriendelijkheid
+* visuele hiërarchie
+* schaalbaarheid van een systeem
+
+Hierdoor kijk ik nu niet alleen naar hoe iets gebouwd wordt, maar ook naar hoe goed een oplossing werkt voor gebruikers en hoe toekomstbestendig deze is.
+
 
 ## Feedback teamgenoten
 
