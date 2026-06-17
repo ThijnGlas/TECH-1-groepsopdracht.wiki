@@ -315,11 +315,35 @@ Door dit onderzoek heb ik geleerd welke mogelijkheden er bestaan voor file uploa
 ### 1. Multer configuratie (storage en filename)
 <img width="574" height="259" alt="Scherm­afbeelding 2026-06-17 om 12 29 17" src="https://github.com/user-attachments/assets/f5cdaac0-d9cb-4ca9-9b88-7c132eabd656" />
 
-Beschrijving:
-In deze configuratie heb ik vastgelegd waar geüploade artiestenfoto's worden opgeslagen en hoe de bestandsnamen worden opgebouwd. Door gebruik te maken van een unieke tijdstempel voorkom ik dat bestanden elkaar overschrijven.
+**Beschrijving:**
+Voor het uploaden van artiestenfoto's heb ik gebruikgemaakt van Multer. In deze configuratie stel ik in waar de bestanden worden opgeslagen en hoe de bestandsnaam wordt aangemaakt.
 
-# 2. Upload route (upload.single("photo"))
+Met destination worden alle uploads opgeslagen in de map:
+public/uploads/artists/
+
+Met filename krijgt iedere upload een unieke naam op basis van de huidige tijd (Date.now()) en een willekeurig nummer (Math.random()).
+Hierdoor voorkom ik dat bestanden elkaar overschrijven wanneer twee afbeeldingen dezelfde naam hebben.
+
+Deze configuratie vormt de basis van het Artists CMS, omdat gebruikers hierdoor veilig foto's kunnen uploaden die vervolgens gekoppeld worden aan een artiest in de database.
+
+### 2. Upload route
+<img width="524" height="442" alt="Scherm­afbeelding 2026-06-17 om 12 32 04" src="https://github.com/user-attachments/assets/80c2abfc-b839-48eb-939c-9f38ed4ce35f" />
+
+**Beschrijving:**
+
+In deze route wordt een nieuwe artiest toegevoegd aan de database. De upload van de afbeelding wordt verwerkt met `upload.single("photo")`, waardoor Multer eerst de afbeelding opslaat voordat de overige gegevens worden verwerkt.
+
+Vervolgens controleert de applicatie of zowel een naam als een afbeelding zijn ingevuld. Als één van deze gegevens ontbreekt, krijgt de gebruiker een foutmelding.
+
+Wanneer alles correct is ingevuld, wordt een nieuw document toegevoegd aan de MongoDB-database. Hierbij worden de naam van de artiest, het pad naar de geüploade afbeelding en de aanmaakdatum opgeslagen.
+
+Het pad naar de afbeelding wordt opgeslagen in het veld `photoPath`. Hierdoor kan de afbeelding later automatisch worden opgehaald en weergegeven op de artiestenpagina.
+
+Deze route vormt een belangrijk onderdeel van het Artists CMS, omdat hier de koppeling wordt gemaakt tussen de uploadfunctie van Multer en de opslag van gegevens in MongoDB.
+
+
 # 3. Map public/uploads/artists
+<img width="298" height="668" alt="Scherm­afbeelding 2026-06-17 om 12 21 45" src="https://github.com/user-attachments/assets/a1f8b927-2fc6-41ea-a71c-edecc7b3c68f" />
 
 ### Conclusie van de oriëntatiefase
 Door deze onderzoeken heb ik geleerd hoe belangrijk het is om niet direct voor de eerste oplossing te kiezen. Door verschillende API's en uploadmethodes met elkaar te vergelijken, kreeg ik een beter beeld van de mogelijkheden en de voor- en nadelen van iedere oplossing. Deze onderzoeken hebben uiteindelijk richting gegeven aan mijn ontwerpkeuzes. Hierdoor kwam ik uit bij het Artists CMS en de keuze voor Multer als uploadmethode.
