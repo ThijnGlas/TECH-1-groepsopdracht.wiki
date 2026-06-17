@@ -311,9 +311,13 @@ Door dit onderzoek realiseerde ik mij ook dat lokale opslag niet altijd de beste
 
 Door dit onderzoek heb ik geleerd welke mogelijkheden er bestaan voor file uploads binnen Node.js en welke afwegingen ontwikkelaars moeten maken tussen eenvoud, prestaties en schaalbaarheid.
 
-# Bewijslast toevoegen
-# Hier zou ik screenshots plaatsen van:
-# 1. Multer configuratie (storage en filename)
+### Bewijslast
+### 1. Multer configuratie (storage en filename)
+<img width="574" height="259" alt="Scherm­afbeelding 2026-06-17 om 12 29 17" src="https://github.com/user-attachments/assets/f5cdaac0-d9cb-4ca9-9b88-7c132eabd656" />
+
+Beschrijving:
+In deze configuratie heb ik vastgelegd waar geüploade artiestenfoto's worden opgeslagen en hoe de bestandsnamen worden opgebouwd. Door gebruik te maken van een unieke tijdstempel voorkom ik dat bestanden elkaar overschrijven.
+
 # 2. Upload route (upload.single("photo"))
 # 3. Map public/uploads/artists
 
