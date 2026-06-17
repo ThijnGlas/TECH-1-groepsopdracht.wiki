@@ -810,30 +810,23 @@ Door rekening te houden met toegankelijkheid wordt de website gebruiksvriendelij
 
 
 ### Best Practices
+Lighthouse controleert ook een aantal technische best practices. Dit laat zien hoe professioneel en veilig de website technisch is opgebouwd. Lighthouse kijkt hierbij naar zaken zoals veilige verbindingen, correcte afbeeldingsformaten en moderne webstandaarden.
+De artiestenpagina scoorde een 96 op 100, wat een groene score is en betekent dat de website technisch goed in elkaar zit.
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-06-17 om 21 49 04" src="https://github.com/user-attachments/assets/2ce335cc-1382-4bbb-ab51-2a3fb12b755b" />
 
-Lighthouse controleert daarnaast technische best practices.
+Lighthouse gaf één verbeterpunt aan onder User Experience: sommige afbeeldingen worden weergegeven met een verkeerde verhouding. Dit betekent dat een afbeelding breder of smaller wordt weergegeven dan de originele afmetingen, waardoor deze er uitgerekt of samengedrukt uitziet. Dit komt waarschijnlijk doordat de afbeeldingen die via het CMS worden geüpload verschillende afmetingen hebben en ik daar in de CSS nog geen vaste verhouding voor heb ingesteld.
 
-Hieronder vallen bijvoorbeeld:
-
-* veilige verbindingen
-* correcte afbeeldingsformaten
-* moderne webstandaarden
-* foutloze code
-
-Dit onderdeel gaf mij inzicht in hoe professioneel de website technisch is opgebouwd.
+Daarnaast toonde Lighthouse een aantal punten onder Trust and Safety, zoals het ontbreken van een CSP-policy en HSTS. Dit zijn beveiligingsmaatregelen die normaal gesproken op de server worden ingesteld. Omdat de website lokaal draait op localhost, zijn deze punten voor nu niet van toepassing.
 
 ### SEO
+SEO staat voor Search Engine Optimization, oftewel zoekmachineoptimalisatie. Lighthouse controleert of de website voldoet aan de basisregels die zoekmachines zoals Google gebruiken om een pagina te begrijpen en te indexeren. Dit gaat bijvoorbeeld over paginatitels, meta descriptions, de structuur van koppen en mobiele bruikbaarheid.
 
-SEO staat voor Search Engine Optimization.
+De artiestenpagina scoorde een 91 op 100, wat een groene score is.
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-06-17 om 22 05 37" src="https://github.com/user-attachments/assets/1589c671-1b32-49b2-bac9-cb28299b5c2d" />
 
-Lighthouse controleert bijvoorbeeld:
+Lighthouse gaf één verbeterpunt aan: de pagina heeft geen meta description. Een meta description is een korte omschrijving van de pagina die zoekmachines gebruiken om te bepalen wat de pagina inhoudt. Zonder deze omschrijving kan Google zelf een tekst kiezen, wat niet altijd de meest relevante beschrijving oplevert.
 
-* paginatitels
-* meta descriptions
-* structuur van koppen
-* mobiele bruikbaarheid
-
-Hoewel SEO geen hoofdonderdeel van mijn feature was, liet dit onderzoek zien dat technische keuzes invloed hebben op hoe goed een website gevonden kan worden.
+Hoewel SEO geen hoofdonderdeel was van mijn feature, laat dit resultaat zien dat kleine technische aanpassingen, zoals het toevoegen van een meta description, al een verschil kunnen maken in hoe goed een website gevonden wordt.
 
 
 ### Relatie met mijn Artists CMS
