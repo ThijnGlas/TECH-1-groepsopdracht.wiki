@@ -771,20 +771,13 @@ Lighthouse gaf ook aan waar de meeste winst te behalen is. Het grootste probleem
 De afbeeldingen hebben de grootste invloed op de score. Dit komt doordat ik Multer gebruik om afbeeldingen te uploaden. Multer slaat bestanden gewoon op zoals ze zijn, zonder ze te verkleinen of te optimaliseren. Daardoor worden grote afbeeldingen direct ingeladen, wat de pagina langzamer maakt.
 
 ### Largest Contentful Paint (LCP)
+Een onderdeel dat Lighthouse meet is de Largest Contentful Paint (LCP). LCP laat zien hoe lang het duurt voordat het grootste zichtbare element op de pagina geladen is. Dit kan een grote afbeelding zijn, maar ook een banner of een groot tekstblok.
 
-Een onderdeel dat Lighthouse meet is Largest Contentful Paint (LCP).
+Voor de artiestenpagina is dit een belangrijk meetpunt, omdat elke artiest een eigen foto heeft. Hoe groter deze afbeeldingen zijn, hoe langer het duurt voordat de pagina volledig zichtbaar is.
 
-LCP kijkt naar hoe lang het duurt voordat het grootste zichtbare element op de pagina geladen is.
+Uit de Lighthouse-test kwam een LCP van 1.4 seconden. Dit valt net binnen de categorie "needs improvement". De ideale LCP is onder de 2.5 seconden, maar Google raadt aan om onder de 1.2 seconden te blijven voor een goede gebruikerservaring.
 
-Dit kan bijvoorbeeld zijn:
-
-* een grote afbeelding
-* een banner
-* een groot tekstblok
-
-Voor mijn artiestenpagina is dit interessant omdat de artiestenfoto's een belangrijk onderdeel vormen van de gebruikerservaring.
-
-Wanneer gebruikers zeer grote afbeeldingen uploaden, kan de LCP-score verslechteren doordat afbeeldingen langer nodig hebben om te laden.
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-06-17 om 21 16 58" src="https://github.com/user-attachments/assets/34fa0fa6-cedf-4738-bde2-2c093b563264" />
 
 ### Wat ik hiervan heb geleerd
 
@@ -849,7 +842,7 @@ Hoewel SEO geen hoofdonderdeel van mijn feature was, liet dit onderzoek zien dat
 
 ### Relatie met mijn Artists CMS
 
-Het onderzoek naar performance heeft mij laten nadenken over de gevolgen van gebruikersuploads.
+Het onderzoek naar performance heeft mij laten nadenken over de gevolgen van foto uploads.
 
 Ik heb uiteindelijk gekozen voor Multer omdat dit eenvoudig te implementeren was binnen het project. Tijdens mijn onderzoek ontdekte ik echter dat grotere websites vaak gebruikmaken van cloud-oplossingen zoals Cloudinary.
 
@@ -860,7 +853,7 @@ Ik heb uiteindelijk gekozen voor Multer omdat dit eenvoudig te implementeren was
 * minder belasting van de eigen server;
 * betere prestaties bij grote hoeveelheden uploads.
 
-Als deze website verder ontwikkeld zou worden tot een echt evenementenplatform, zou ik daarom waarschijnlijk overstappen op een cloud-oplossing.
+Als deze website verder ontwikkeld zou worden tot een echt evenementenplatform, zou ik daarom waarschijnlijk overstappen op een cloud oplossing.
 
 ### Conclusie
 
@@ -873,10 +866,10 @@ Naast de technische kant heb ik ook gekeken naar principes van gebruiksvriendeli
 
 **Bij het ontwerpen van de artiestenpagina heb ik rekening gehouden met:**
 
-duidelijke structuur
-voldoende witruimte
-logische navigatie
-herkenbare interactieve elementen
+* duidelijke structuur
+* voldoende witruimte
+* logische navigatie
+* herkenbare interactieve elementen
 
 Ik wilde dat bezoekers direct konden zien welke artiesten aanwezig zijn zonder eerst veel tekst te hoeven lezen.
 Daarom heb ik gekozen voor een grote typografische weergave van de artiestennamen en een hover-effect waarbij direct een afbeelding verschijnt.
