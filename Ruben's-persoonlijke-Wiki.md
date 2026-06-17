@@ -10,8 +10,8 @@ In deze wiki beschrijf ik mijn ontwikkeling aan de hand van de competenties. Ik 
 * het ontwikkelen van het Artists CMS (backend gedeelte)
 
 ## Competenties;
-##1. Oriënteren & Begrijpen
-###Begin van het project
+## 1. Oriënteren & Begrijpen
+### Begin van het project
 In het begin moesten we als team bedenken wat voor website we wilden maken. We waren hier eigenlijk vrij snel uit, omdat Thijn en ik al eerder hadden gesproken over een eigen house-event. Daardoor voelde het project meteen serieus en realistisch.
 
 We zijn samen gaan nadenken over vragen zoals:
