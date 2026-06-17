@@ -503,29 +503,66 @@ Ik loste dit op door een aparte class te maken zodat de styling alleen op de jui
 * layoutproblemen analyseren
 
 ## 4. Evalueren
-Tijdens het ontwikkelen van mijn onderdelen heb ik regelmatig getest of alles goed bleef werken. Vooral bij het bouwen van het Artists CMS was dit belangrijk, omdat frontend, backend en database allemaal met elkaar verbonden zijn.
+### Technisch testen
+Tijdens het ontwikkelen van het Artists CMS heb ik regelmatig getest of alle onderdelen goed bleven werken. Mijn feature bestond uit meerdere onderdelen die met elkaar verbonden waren: het CMS, de database, de uploadfunctie en de artiestenpagina op de website. Daarom controleerde ik na iedere wijziging of alles nog correct werkte.
 
-### Testen tijdens ontwikkeling
-**Ik testte onder andere:**
-* een artiest toevoegen met en zonder foto
-* een artiest aanpassen zonder nieuwe afbeelding
-* controleren of artiesten correct uit de database werden opgehaald
-* kijken of de artiestenpagina automatisch werd bijgewerkt
+**Ik testte onder andere of:**
+* een artiest toegevoegd kon worden met een foto;
+* een artiest aangepast kon worden zonder een nieuwe foto te uploaden;
+* een artiest verwijderd kon worden;
+* afbeeldingen correct werden opgeslagen in de uploads-map;
+* gegevens goed werden opgeslagen in MongoDB;
+* nieuwe artiesten automatisch zichtbaar werden op de website.
 
-Hierdoor ontdekte ik fouten snel.
+Door dit regelmatig te controleren ontdekte ik fouten snel en voorkwam ik dat problemen zich verder door het project verspreidden.
 
-### Feedback verwerken
-Tijdens feedbackmomenten kreeg ik te horen dat documentatie en de wiki belangrijker waren dan ik eerst dacht. Ik was vooral bezig met coderen en begon daardoor te laat aan mijn wiki.
-Na deze feedback ben ik mijn werk beter gaan documenteren en ben ik mijn proces gaan beschrijven.
+### Gebruikersevaluatie
+Naast het technisch testen wilde ik ook weten hoe andere gebruikers mijn artiestenpagina ervaarden. Daarom heb ik mijn feature laten bekijken door drie mensen van de doelgroep: Sophia van Doornik, Nikki Rosenboom & Nadine Luycks.
 
-### Reflectie
-**Wat ging goed:**
-* zelfstandig testen tijdens het bouwen
-* fouten opsporen via inspect tools
-* een complete feature werkend krijgen
-* Wat kan beter:
-* eerder starten met documentatie
-* vaker tussentijdse feedback vragen
+Ik heb bewust gekozen voor mensen die binnen de doelgroep van een house-evenement vallen, want ze gaan zelf ook redelijk vaak naar festivals. Zo konden ze goed naar de gebruikerservaring kijken.
+Ik gaf de testers geen uitleg over de werking van de pagina. Hierdoor kon ik observeren of de functionaliteit ook zonder uitleg duidelijk was.
+
+De testers kregen de volgende opdrachten:
+* Bekijk de artiestenpagina.
+* Zoek uit welke artiesten optreden.
+* Beweeg over verschillende artiestennamen.
+* Vertel wat je opvalt.
+* Geef aan wat goed werkt en wat beter kan.
+* Tijdens deze test noteerde ik hun opmerkingen.
+
+### Resultaten van de test met Sophia van Doornik
+Sophia van Doornik heeft de artiestenpagina getest zonder dat ik vooraf uitleg gaf over de werking van de feature. Ik wilde namelijk zien of de pagina ook voor nieuwe gebruikers duidelijk en intuïtief was.
+Als eerste keek Sophia naar de lijst met artiestennamen. Ze gaf aan dat de pagina er overzichtelijk uitzag en dat de namen direct de aandacht trokken door de grote typografie en de manier waarop ze waren geplaatst. Volgens haar paste dit goed bij de uitstraling van een house-evenement.
+
+Tijdens het bekijken van de pagina ontdekte ze het hover-effect. Toen ze met haar muis over een artiestennaam bewoog, verscheen automatisch een afbeelding van de artiest die de cursor volgde. Sophia gaf aan dat dit haar positief verraste, omdat ze dit niet verwachtte op basis van de eerste indruk van de pagina.
+
+Volgens haar zorgde het effect ervoor dat de artiestenpagina veel levendiger aanvoelde dan een standaard overzicht van namen. Ze gaf aan dat bezoekers hierdoor sneller geneigd zijn om verschillende artiesten te bekijken en langer op de pagina blijven hangen.
+Daarnaast vond ze het prettig dat de afbeelding soepel verscheen en de beweging van de cursor volgde. Hierdoor voelde de interactie volgens haar modern en professioneel aan.
+
+Tijdens het testen merkte Sophia ook enkele verbeterpunten op. Ze gaf aan dat niet direct zichtbaar is dat de artiestennamen interactief zijn. Pas nadat ze toevallig met haar muis over een naam bewoog, ontdekte ze het effect. Volgens haar zou een kleine visuele aanwijzing gebruikers kunnen helpen om sneller te begrijpen dat er meer gebeurt wanneer je over een artiest beweegt.
+
+Ook gaf ze aan dat afbeeldingen vrij groot in beeld verschijnen. Hierdoor wordt de aandacht volledig naar de afbeelding getrokken, terwijl de rest van de pagina tijdelijk minder zichtbaar wordt. Een iets kleinere afbeelding zou volgens haar voor meer balans zorgen.
+
+### Belangrijkste feedback van Sophia
+**Positief**
+* Het hover-effect maakt de pagina aantrekkelijker en interactiever.
+* De artiestenpagina voelt professioneler aan dan een standaard lijst met namen.
+* De animatie verloopt vloeiend en reageert prettig op de beweging van de cursor.
+* De uitstraling past goed bij een house-evenement.
+
+**Verbeterpunten**
+* Het is niet direct duidelijk dat de artiestennamen interactief zijn.
+* Sommige afbeeldingen mogen iets kleiner worden weergegeven.
+* Op mobiele apparaten gaat een deel van de ervaring verloren omdat daar geen hover-effect beschikbaar is dus denk hier in het vervolg over na.
+
+### Mijn conclusie
+De feedback van Sophia bevestigde dat het hover-effect een sterke toevoeging is aan de artiestenpagina. Tegelijkertijd liet de test zien dat nieuwe gebruikers niet altijd direct begrijpen dat de artiestennamen interactief zijn. De opmerkingen over de grootte van de afbeeldingen en de mobiele ervaring neem ik mee als verbeterpunten voor een toekomstige versie van de website. Omdat het project zich inmiddels in de afrondende fase bevindt, was het niet meer haalbaar om deze wijzigingen nog volledig door te voeren voor de eindoplevering.
+
+### Resultaten van de test met Nikki Rosenboom
+
+
+### Resultaten van de test met Nadine Luycks
+
 
 ## 5. Samen Ontwerpen
 ### Samenwerking binnen het team
