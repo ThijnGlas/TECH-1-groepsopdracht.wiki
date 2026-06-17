@@ -126,15 +126,19 @@ Meteostat heeft wel documentatie, maar het voelt minder direct geschikt voor een
 **Nadelen:**
 
 **Minder gericht op simpele actuele weersinformatie voor bezoekers**
+
 Meteostat richt zich vooral op uitgebreide weer- en klimaatdata. Voor mijn idee wilde ik bezoekers van de website vooral snel laten zien wat het actuele weer of de weersverwachting voor een evenement was. API's zoals OpenWeatherMap en WeatherAPI zijn hier meer op gericht en bieden deze informatie direct aan.
 
 **Minder logisch voor een Node.js website**
+
 Ons project is gebouwd met JavaScript en Node.js. Meteostat wordt veel gebruikt binnen projecten die zijn gebouwd met Python. Python is een programmeertaal die vaak wordt gebruikt voor data-analyse, onderzoek en het verwerken van grote hoeveelheden gegevens. Omdat wij werkten met JavaScript en Node.js, sloten andere weer-API's beter aan op de technieken die wij al gebruikten.
 
 **Documentatie is meer gericht op Python en data-analyse**
+
 Tijdens mijn onderzoek zag ik dat veel voorbeelden in de documentatie van Meteostat geschreven zijn voor Python-gebruikers. Hierdoor moest ik meer zoeken naar informatie die bruikbaar was voor een JavaScript-project. Bij OpenWeatherMap en WeatherAPI vond ik sneller voorbeelden die direct toepasbaar waren binnen mijn eigen project.
 
 **Voor mijn doel minder snel te implementeren**
+
 Ik wilde een eenvoudige functie maken die actuele weersinformatie toont aan bezoekers van de website. Omdat Meteostat veel gericht is op historische weerdata en data-analyse, zou het meer tijd kosten om dit werkend te krijgen. Andere API's waren beter afgestemd op mijn doel en daardoor sneller te implementeren.
 
 Meteostat is dus niet slecht, maar minder geschikt voor mijn project. Als ik onderzoek wilde doen naar weerdata uit het verleden, zou Meteostat interessant zijn. Voor een evenementenwebsite waarbij bezoekers snel actuele informatie willen zien, zijn OpenWeatherMap en WeatherAPI logischer.
@@ -191,12 +195,15 @@ Wanneer een gebruiker een afbeelding uploadt, kan Multer deze opslaan op de serv
 **Nadelen**
 
 **Bestanden worden lokaal opgeslagen op de server**
+
 Wanneer een gebruiker een afbeelding uploadt met Multer, wordt deze opgeslagen op de server waarop de website draait. Dit betekent dat alle afbeeldingen ruimte innemen op dezelfde server als de applicatie zelf. Voor een klein project is dit meestal geen probleem, maar bij grotere websites kan dit minder handig zijn omdat alle bestanden beheerd en geback-upt moeten worden.
 
 **Opslagruimte kan snel toenemen bij veel uploads**
+
 Bij iedere upload wordt een nieuw bestand opgeslagen. Wanneer er veel gebruikers zijn of wanneer er veel afbeeldingen worden geüpload, kan de opslagruimte van de server snel vol raken. Dit kan invloed hebben op de prestaties van de website en kan ervoor zorgen dat er extra opslag nodig is. Voor grote projecten wordt daarom vaak gekozen voor cloud-opslag zoals Cloudinary, zodat afbeeldingen niet op de eigen server hoeven te worden opgeslagen.
 
 **Minder geschikt voor grote commerciële projecten**
+
 Multer werkt goed voor kleine tot middelgrote projecten waarbij niet heel veel bestanden worden geüpload. Bij grote commerciële websites kunnen er echter duizenden afbeeldingen worden opgeslagen. Omdat Multer bestanden lokaal op de server bewaart, kan dit zorgen voor veel opslaggebruik en extra belasting van de server.Daarnaast biedt Multer zelf geen functies zoals automatische compressie/ optimalisatie van afbeeldingen. 
 
 Voor ons schoolproject was Multer een goede keuze omdat we slechts een beperkt aantal artiestenfoto's hoefden op te slaan. Voor een professionele evenementenwebsite met veel gebruikers en uploads zou een cloud-oplossing waarschijnlijk beter schaalbaar zijn.
@@ -214,12 +221,15 @@ Deze oplossing is eenvoudiger op te zetten dan Multer en vereist minder configur
 **Nadelen**
 
 **Minder uitgebreide mogelijkheden**
+
 Express-fileupload is vooral bedoeld om snel bestanden te kunnen uploaden. Het biedt minder ingebouwde functies dan Multer. Bij complexere situaties, zoals het automatisch hernoemen van bestanden of het opslaan van verschillende bestandstypen in aparte mappen, moet je vaak zelf extra code schrijven.
 
 **Minder controle over uploads**
+
 Met Multer kun je precies bepalen waar bestanden worden opgeslagen en hoe bestandsnamen worden opgebouwd. Bij Express-fileupload zijn deze mogelijkheden beperkter. Hierdoor heb je als ontwikkelaar minder controle over hoe uploads worden verwerkt en opgeslagen.
 
 **Minder geschikt voor complexere projecten**
+
 Voor eenvoudige uploadfuncties werkt Express-fileupload prima. Wanneer een project groter wordt en bijvoorbeeld meerdere soorten bestanden, validatie of speciale opslagregels nodig heeft, wordt het lastiger om alles overzichtelijk te houden. In zulke situaties biedt Multer vaak meer mogelijkheden en flexibiliteit.
 
 
@@ -238,15 +248,19 @@ Hierdoor hoeft de eigen server geen afbeeldingen op te slaan en worden afbeeldin
 **Nadelen**
 
 **Afhankelijk van een externe dienst**
+
 Wanneer je Cloudinary gebruikt, worden afbeeldingen opgeslagen op de servers van Cloudinary in plaats van op je eigen server. Hierdoor ben je afhankelijk van een externe partij. Als Cloudinary een storing heeft of hun voorwaarden verandert, kan dit invloed hebben op jouw website. Je hebt minder controle dan wanneer je bestanden zelf beheert.
 
 **Ingewikkelder om op te zetten**
+
 Cloudinary vereist meer configuratie dan bijvoorbeeld Multer. Je moet een account aanmaken, API-sleutels instellen en een koppeling maken tussen je applicatie en Cloudinary. Voor een klein schoolproject kost dit meer tijd en moeite dan een lokale uploadoplossing.
 
 **Sommige functies zijn betaald**
+
 Cloudinary biedt een gratis versie, maar bepaalde functies zijn alleen beschikbaar in betaalde abonnementen. Denk bijvoorbeeld aan extra opslagruimte, meer bandbreedte of geavanceerde optimalisaties. Hierdoor kunnen de kosten oplopen wanneer een website veel afbeeldingen gebruikt.
 
 **Internetverbinding nodig om bestanden op te halen**
+
 Omdat afbeeldingen niet op de eigen server staan, moet de website deze ophalen via internet. Als er problemen zijn met de internetverbinding of de Cloudinary-servers, kunnen afbeeldingen mogelijk niet geladen worden. Bij lokale opslag staan de bestanden direct op de server van de website zelf.
 
 ### Wat is cloud-opslag?
