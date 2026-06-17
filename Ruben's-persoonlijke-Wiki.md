@@ -876,7 +876,7 @@ Visuele hiërarchie betekent dat belangrijke informatie meer aandacht krijgt dan
 * artiestennamen centraal op de pagina te plaatsen
 
 Hierdoor kunnen bezoekers sneller begrijpen waar de belangrijkste informatie staat.
-<img width="1440" height="900" alt="Scherm­afbeelding 2026-06-17 om 22 08 58" src="https://github.com/user-attachments/assets/3c2c51db-616c-451e-ad52-b7e192bd9600" />
+<img width="1000" height="auto" alt="Scherm­afbeelding 2026-06-17 om 22 08 58" src="https://github.com/user-attachments/assets/3c2c51db-616c-451e-ad52-b7e192bd9600" />
 
 ### Wat ik heb geleerd
 Door dit onderzoek heb ik geleerd dat professioneel ontwerpen verder gaat dan alleen iets werkend maken.
