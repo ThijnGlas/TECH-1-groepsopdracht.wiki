@@ -725,7 +725,7 @@ Door ESLint te gebruiken ontdekte ik fouten sneller, zoals ontbrekende puntkomma
 
 ### Onderzoek naar performance met Lighthouse
 
-Tijdens het ontwikkelen van het Artists CMS ben ik gaan nadenken over de prestaties van de website. Mijn feature maakt gebruik van afbeeldingen die door de admins worden geüpload. Omdat afbeeldingen vaak één van de grootste bestanden op een website zijn, wilde ik onderzoeken welke invloed dit heeft op de snelheid van de website.
+Tijdens het ontwikkelen van het Artists CMS ben ik gaan nadenken over de prestaties van de website. Mijn feature maakt gebruik van afbeeldingen die die ik via Multer upload. Omdat afbeeldingen vaak één van de grootste bestanden op een website zijn, wilde ik onderzoeken welke invloed dit heeft op de snelheid van de website.
 
 Om dit te onderzoeken heb ik gebruik gemaakt van Lighthouse in Google Chrome Developer Tools.
 
