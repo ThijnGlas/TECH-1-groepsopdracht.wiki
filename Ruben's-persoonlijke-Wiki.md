@@ -922,6 +922,8 @@ Bij Onderzoekend & Vakkundig Ontwerpen heb ik aanvullend onderzoek gedaan naar c
 
 Achteraf begrijp ik goed waarom deze drie competenties in mijn eerste versie nog niet voldoende waren uitgewerkt. Ik was vooral gefocust op het bouwen van de website en minder op het onderbouwen van mijn keuzes en onderzoek. Door de feedback van mijn docent serieus te nemen en de competenties verder uit te werken, heb ik een beter beeld gekregen van wat er verwacht wordt binnen het ontwerpproces.
 
+Voor me 2e feedback ronde kreeg ik als feedback dat ik me wiki nog in de wij vorm had geschreven en dat dat inderdaad niet klopten, omdat voor mijn feature ik dat heb uitgevoerd niet wij! Dat heb ik dus ook aangepast. En me onderzoek misten nog bronnen, die heb ik dus ook toegevoegd!
+
 **Wat goed ging:**
 
 * Ideeën uit ontwerpen omzetten naar werkende functionaliteiten
