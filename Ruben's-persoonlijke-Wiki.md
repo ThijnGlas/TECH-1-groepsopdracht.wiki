@@ -17,7 +17,7 @@ In het begin moesten we als team bedenken wat voor website we wilden maken. We w
 Ik heb nagedacht over vragen zoals:
 * Wat moet een bezoeker kunnen doen op de website?
 * Welke dingen moeten wij als admin zelf kunnen aanpassen via een CMS?
-Door hierover te praten kregen ik een duidelijk beeld van wat we wilden bouwen.
+Door hierover te praten kreeg ik een duidelijk beeld van wat we wilden bouwen.
 
 ### Eerste technische idee
 Mijn eerste idee voor de backend was om een weer-API toe te voegen. Bij dit idee had Ivo geholpen. Dat leek mij leuk, omdat het weer natuurlijk invloed heeft op evenementen. Bezoekers kunnen bijvoorbeeld vooraf zien wat voor weer het wordt op de dag van het evenement.
