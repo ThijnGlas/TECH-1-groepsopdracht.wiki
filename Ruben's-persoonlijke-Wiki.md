@@ -21,7 +21,7 @@ Door hierover te praten kreeg ik een duidelijk beeld van wat we wilden bouwen.
 
 ### Eerste technische idee
 Mijn eerste idee voor de backend was om een weer-API toe te voegen. Bij dit idee had Ivo geholpen. Dat leek mij leuk, omdat het weer natuurlijk invloed heeft op evenementen. Bezoekers kunnen bijvoorbeeld vooraf zien wat voor weer het wordt op de dag van het evenement.
-Voordat ik dit idee verder uitwerkte, heb ik onderzocht hoe weer-API's werken. Ik heb gekeken naar diensten zoals OpenWeatherMap en WeatherAPI. Deze API's maken het mogelijk om via een request actuele weersinformatie op te halen, zoals temperatuur, neerslag en windkracht.
+Voordat ik dit idee verder uitwerkte, heb ik onderzocht hoe weer-API's werken. Ik heb gekeken naar diensten zoals OpenWeatherMap en WeatherAPI. Deze API's maken het mogelijk om via een request actuele weersinformatie op te halen, zoals temperatuur, neerslag en windkracht (OpenWeatherMap, z.d.; WeatherAPI, z.d.).
 
 ### Technisch onderzoek 1: Weer-API's vergelijken
 Mijn eerste technische idee was om een weer-API toe te voegen aan de website. Omdat onze website gaat over evenementen, leek het mij handig als bezoekers konden zien wat voor weer het wordt op de dag van een evenement.
@@ -52,7 +52,7 @@ Met documentatie bedoel ik de uitleg die een API-aanbieder geeft over hoe je hun
 Voor mij was dit belangrijk, omdat backend development nog nieuw voor mij was. Als de documentatie duidelijk is, kan ik sneller begrijpen hoe ik de API moet koppelen aan mijn eigen project.
 
 ### Wat is een API-key?
-Tijdens mijn onderzoek kwam ik erachter dat veel API's werken met een API-key. Zowel OpenWeatherMap als WeatherAPI maken hier gebruik van.
+Tijdens mijn onderzoek kwam ik erachter dat veel API's werken met een API-key. Zowel OpenWeatherMap als WeatherAPI maken gebruik van een API-key om aanvragen te identificeren en te beheren (OpenWeatherMap, z.d.; WeatherAPI, z.d.).
 
 Een API-key is een unieke code die je krijgt wanneer je een account aanmaakt bij een API-aanbieder. Deze code werkt als een soort digitale sleutel. Wanneer een website een verzoek naar de API stuurt, wordt de API-key meegestuurd. Op die manier weet de aanbieder wie de aanvraag doet en hoeveel aanvragen er worden gebruikt.
 
@@ -80,8 +80,8 @@ Door dit onderzoek begreep ik beter hoe websites communiceren met externe dienst
 
 ## Vergelijking verschillende API’s
 ### OpenWeatherMap
-OpenWeatherMap is een bekende weer-API waarmee je actuele weersinformatie en voorspellingen kunt ophalen. Je kunt bijvoorbeeld data ophalen zoals temperatuur, wind, neerslag en algemene weersomstandigheden.
-Een voordeel van OpenWeatherMap is dat er veel documentatie beschikbaar is. In de documentatie staan voorbeelden van API-calls, uitleg over parameters en voorbeelden van responses. Dit maakt het makkelijker om te begrijpen hoe je de API moet gebruiken.
+OpenWeatherMap is een bekende weer-API waarmee actuele weersinformatie, voorspellingen en andere weergegevens kunnen worden opgehaald (OpenWeatherMap, z.d.). Je kunt bijvoorbeeld data ophalen zoals temperatuur, wind, neerslag en algemene weersomstandigheden.
+Een voordeel van OpenWeatherMap is dat er uitgebreide documentatie beschikbaar is (OpenWeatherMap, z.d.). In de documentatie staan voorbeelden van API-calls, uitleg over parameters en voorbeelden van responses. Dit maakt het makkelijker om te begrijpen hoe je de API moet gebruiken.
 
 **Voordelen:**
 * veel documentatie beschikbaar
@@ -97,8 +97,8 @@ Een voordeel van OpenWeatherMap is dat er veel documentatie beschikbaar is. In d
 Voor mijn project zou OpenWeatherMap een logische keuze zijn geweest als ik echt een weerfunctie had gebouwd. Het is duidelijk, bekend en goed gedocumenteerd.
 
 ### WeatherAPI
-WeatherAPI is ook een weer-API waarmee je actuele weersinformatie en voorspellingen kunt ophalen. Deze API geeft data terug in JSON en XML. Dat is handig, omdat JSON goed te gebruiken is in JavaScript.
-WeatherAPI heeft duidelijke documentatie en laat goed zien welke endpoints je kunt gebruiken. Daardoor is deze API ook redelijk makkelijk te begrijpen voor iemand die nog niet veel ervaring heeft met API’s.
+WeatherAPI is een weer-API waarmee actuele weersinformatie, voorspellingen en aanvullende weergegevens kunnen worden opgehaald (WeatherAPI, z.d.). Deze API geeft data terug in JSON en XML. Dat is handig, omdat JSON goed te gebruiken is in JavaScript.
+Volgens de documentatie biedt WeatherAPI duidelijke uitleg over beschikbare endpoints en de structuur van de teruggegeven data (WeatherAPI, z.d.). Daardoor is deze API ook redelijk makkelijk te begrijpen voor iemand die nog niet veel ervaring heeft met API’s.
 
 **Voordelen:**
 * duidelijke documentatie
@@ -114,7 +114,7 @@ WeatherAPI heeft duidelijke documentatie en laat goed zien welke endpoints je ku
 WeatherAPI lijkt voor een schoolproject ook een goede optie. Het is iets simpeler en overzichtelijk, maar voor mijn gevoel is OpenWeatherMap bekender en daardoor makkelijker om extra voorbeelden of uitleg over te vinden.
 
 ### Meteostat
-Meteostat is meer gericht op historische weer- en klimaatdata. Het wordt veel gebruikt om data uit het verleden te analyseren, bijvoorbeeld via Python en Pandas. Daardoor past Meteostat minder goed bij mijn oorspronkelijke idee, omdat ik vooral actuele weersinformatie voor bezoekers wilde tonen.
+Meteostat richt zich voornamelijk op historische weer- en klimaatdata afkomstig van weerstations wereldwijd (Meteostat, z.d.). De documentatie van Meteostat richt zich sterk op gebruik binnen Python voor data-analyse en onderzoekstoepassingen (Meteostat, z.d.). Daardoor past Meteostat minder goed bij mijn oorspronkelijke idee, omdat ik vooral actuele weersinformatie voor bezoekers wilde tonen.
 
 Meteostat heeft wel documentatie, maar het voelt minder direct geschikt voor een simpele JavaScript/Node.js website. Een deel van de documentatie richt zich op Python, data-analyse en historische datasets. Daardoor is het voor mijn project minder makkelijk te gebruiken dan OpenWeatherMap of WeatherAPI.
 
@@ -181,7 +181,7 @@ Welke methode is het meest geschikt voor het uploaden en opslaan van artiestenfo
 * geschiktheid voor ons project
 
 ### Multer
-Multer is een middleware voor Express die speciaal is ontwikkeld voor het verwerken van bestanduploads. Het wordt veel gebruikt binnen Node.js-projecten en werkt goed samen met HTML-formulieren.
+Multer is een middleware voor Express die speciaal is ontwikkeld voor het verwerken van bestanduploads (Multer, z.d.). Volgens de documentatie werkt Multer goed samen met Express-applicaties en HTML-formulieren voor bestandsuploads (Multer, z.d.).
 
 Wanneer een gebruiker een afbeelding uploadt, kan Multer deze opslaan op de server en informatie over het bestand beschikbaar maken binnen de applicatie.
 
@@ -209,8 +209,8 @@ Multer werkt goed voor kleine tot middelgrote projecten waarbij niet heel veel b
 Voor mijn schoolproject was Multer een goede keuze omdat ik slechts een beperkt aantal artiestenfoto's hoefden op te slaan. Voor een professionele evenementenwebsite met veel gebruikers en uploads zou een cloud-oplossing waarschijnlijk beter schaalbaar zijn.
 
 ### Express-fileupload
-Express-fileupload is een alternatief voor Multer waarmee bestanden geüpload kunnen worden via formulieren.
-Deze oplossing is eenvoudiger op te zetten dan Multer en vereist minder configuratie.
+Express-fileupload is een alternatief voor Multer waarmee bestanden geüpload kunnen worden via formulieren (express-fileupload, z.d.).
+Deze oplossing is eenvoudiger op te zetten dan Multer en vereist minder configuratie. (express-fileupload, z.d.)
 
 **Voordelen**
 * eenvoudig te installeren
@@ -234,9 +234,9 @@ Voor eenvoudige uploadfuncties werkt Express-fileupload prima. Wanneer een proje
 
 
 ### Cloudinary
-Cloudinary werkt anders dan Multer en Express-fileupload. In plaats van bestanden lokaal op te slaan, worden afbeeldingen opgeslagen in de cloud.
+Cloudinary werkt anders dan Multer en Express-fileupload. In plaats van bestanden lokaal op te slaan, worden afbeeldingen opgeslagen in de cloud (Cloudinary, z.d.).
 
-Hierdoor hoeft de eigen server geen afbeeldingen op te slaan en worden afbeeldingen automatisch geoptimaliseerd.
+Hierdoor hoeft de eigen server geen afbeeldingen op te slaan en worden afbeeldingen automatisch geoptimaliseerd (Cloudinary, z.d.).
 
 **Voordelen**
 * afbeeldingen worden extern opgeslagen
@@ -264,7 +264,7 @@ Cloudinary biedt een gratis versie, maar bepaalde functies zijn alleen beschikba
 Omdat afbeeldingen niet op de eigen server staan, moet de website deze ophalen via internet. Als er problemen zijn met de internetverbinding of de Cloudinary-servers, kunnen afbeeldingen mogelijk niet geladen worden. Bij lokale opslag staan de bestanden direct op de server van de website zelf.
 
 ### Wat is cloud-opslag?
-Cloud-opslag betekent dat bestanden niet worden opgeslagen op je eigen server, maar op de servers van een externe dienst, zoals Cloudinary.
+Cloud-opslag betekent dat bestanden niet worden opgeslagen op je eigen server, maar op de servers van een externe dienst, zoals Cloudinary (Cloudinary, z.d.).
 
 Bij lokale opslag worden afbeeldingen bijvoorbeeld opgeslagen in een map binnen het project:
 
@@ -940,3 +940,16 @@ Voor me 2e feedback ronde kreeg ik als feedback dat ik me wiki nog in de wij vor
 Terugkijkend ben ik tevreden met het eindresultaat dat ik heb neergezet. Niet alleen omdat de website en mijn feature werken, maar vooral omdat ik de feedback heb gebruikt om mijn werk verder te verbeteren. Hierdoor laat deze wiki beter zien wat ik heb onderzocht, waarom ik bepaalde keuzes heb gemaakt en wat ik tijdens het project heb geleerd.
 
 Al met al heeft dit project mij niet alleen nieuwe technische vaardigheden bijgebracht, maar ook inzicht gegeven in hoe je onderzoek doet, ontwerpkeuzes onderbouwt, feedback verwerkt en een project van begin tot eind documenteert. Deze ervaringen neem ik mee naar toekomstige projecten, zodat ik nog gestructureerder en professioneler kan werken.
+
+## Bronnenlijst
+* Cloudinary. (z.d.). Cloudinary documentation. https://cloudinary.com/documentation
+
+* express-fileupload. (z.d.). express-fileupload. npm. https://www.npmjs.com/package/express-fileupload
+
+* Meteostat. (z.d.). Meteostat Python documentation. https://dev.meteostat.net/
+
+* Multer. (z.d.). multer. npm. https://www.npmjs.com/package/multer
+
+* OpenWeatherMap. (z.d.). API documentation. https://openweathermap.org/api
+
+* WeatherAPI. (z.d.). API documentation. https://www.weatherapi.com/docs/
