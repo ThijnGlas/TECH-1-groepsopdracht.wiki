@@ -14,10 +14,10 @@ In deze wiki beschrijf ik mijn ontwikkeling aan de hand van de competenties. Ik 
 ### Begin van het project
 In het begin moesten we als team bedenken wat voor website we wilden maken. We waren hier eigenlijk vrij snel uit, omdat Thijn en ik al eerder hadden gesproken over een eigen house-event. Daardoor voelde het project meteen serieus en realistisch.
 
-We zijn samen gaan nadenken over vragen zoals:
+Ik heb nagedacht over vragen zoals:
 * Wat moet een bezoeker kunnen doen op de website?
-* Welke dingen moeten wij zelf kunnen aanpassen via een CMS?
-Door hierover te praten kregen we een duidelijk beeld van wat we wilden bouwen.
+* Welke dingen moeten wij als admin zelf kunnen aanpassen via een CMS?
+Door hierover te praten kregen ik een duidelijk beeld van wat we wilden bouwen.
 
 ### Eerste technische idee
 Mijn eerste idee voor de backend was om een weer-API toe te voegen. Bij dit idee had Ivo geholpen. Dat leek mij leuk, omdat het weer natuurlijk invloed heeft op evenementen. Bezoekers kunnen bijvoorbeeld vooraf zien wat voor weer het wordt op de dag van het evenement.
@@ -157,7 +157,7 @@ Daarom heb ik uiteindelijk besloten om geen weer-API te bouwen, maar een Artists
 Terugkijkend denk ik dat dit de juiste keuze is geweest. Het Artists CMS sluit beter aan bij de website, omdat artiesten een belangrijk onderdeel zijn van een house-evenement. Daarnaast heeft deze keuze mij technisch meer uitgedaagd en meer leerervaring opgeleverd dan het implementeren van een weer-API. Hierdoor heb ik uiteindelijk meer kennis opgedaan van backend development dan wanneer ik alleen een weer-API had toegevoegd.
 
 ### Denken vanuit de gebruiker
-We dachten ook na over de bezoekers van de website. Bezoekers willen snel kunnen zien welke artiesten optreden en willen direct een indruk krijgen van het evenement. Daarom ontstond het idee om artiesten niet alleen als tekst weer te geven, maar ook visueel door middel van foto's en interactieve hover-effecten. Op die manier wordt de artiestenpagina niet alleen informatief, maar ook aantrekkelijker om te gebruiken.
+Ik dacht ook na over de bezoekers van de website. Bezoekers willen snel kunnen zien welke artiesten optreden en willen direct een indruk krijgen van het evenement. Daarom ontstond het idee om artiesten niet alleen als tekst weer te geven, maar ook visueel door middel van foto's en interactieve hover-effecten. Op die manier wordt de artiestenpagina niet alleen informatief, maar ook aantrekkelijker om te gebruiken.
 <img width="864" height="619" alt="Scherm­afbeelding 2026-03-31 om 15 01 40" src="https://github.com/user-attachments/assets/62f2f004-052e-4902-98e1-467937bdbe5a" />
 
 Zo ontstond het idee voor een Artists CMS. Hiermee kunnen beheerders zelf artiesten toevoegen, aanpassen en verwijderen. Dit sloot beter aan bij de wensen van de opdrachtgever en bood meer uitdaging op het gebied van backend development. Hier leerde ik dat je soms je eerste idee moet loslaten om uiteindelijk tot een betere oplossing te komen.
@@ -206,7 +206,7 @@ Bij iedere upload wordt een nieuw bestand opgeslagen. Wanneer er veel gebruikers
 
 Multer werkt goed voor kleine tot middelgrote projecten waarbij niet heel veel bestanden worden geüpload. Bij grote commerciële websites kunnen er echter duizenden afbeeldingen worden opgeslagen. Omdat Multer bestanden lokaal op de server bewaart, kan dit zorgen voor veel opslaggebruik en extra belasting van de server.Daarnaast biedt Multer zelf geen functies zoals automatische compressie/ optimalisatie van afbeeldingen. 
 
-Voor ons schoolproject was Multer een goede keuze omdat we slechts een beperkt aantal artiestenfoto's hoefden op te slaan. Voor een professionele evenementenwebsite met veel gebruikers en uploads zou een cloud-oplossing waarschijnlijk beter schaalbaar zijn.
+Voor mijn schoolproject was Multer een goede keuze omdat ik slechts een beperkt aantal artiestenfoto's hoefden op te slaan. Voor een professionele evenementenwebsite met veel gebruikers en uploads zou een cloud-oplossing waarschijnlijk beter schaalbaar zijn.
 
 ### Express-fileupload
 Express-fileupload is een alternatief voor Multer waarmee bestanden geüpload kunnen worden via formulieren.
@@ -297,7 +297,7 @@ Het voordeel hiervan is dat je eigen server minder opslagruimte nodig heeft en m
 
 Het nadeel is dat je afhankelijk wordt van een externe partij. Als die dienst een storing heeft of zijn voorwaarden verandert, kan dit invloed hebben op jouw website.
 
-Voor ons schoolproject was cloud-opslag niet noodzakelijk, omdat we maar een beperkt aantal artiestenfoto's hadden. Daarom was lokale opslag met Multer voldoende. Voor een grotere commerciële website zou cloud-opslag wel interessant zijn vanwege de betere schaalbaarheid en prestaties.
+Voor mijn schoolproject was cloud-opslag niet noodzakelijk, omdat ik maar een beperkt aantal artiestenfoto's had. Daarom was lokale opslag met Multer voldoende. Voor een grotere commerciële website zou cloud-opslag wel interessant zijn vanwege de betere schaalbaarheid en prestaties.
 
 ### Vergelijkingstabel van me Miro
 <img width="894" height="232" alt="Scherm­afbeelding 2026-06-17 om 13 43 29" src="https://github.com/user-attachments/assets/7f257fb2-f912-4f9c-bb2b-819f50423ed7" />
@@ -725,7 +725,7 @@ Door ESLint te gebruiken ontdekte ik fouten sneller, zoals ontbrekende puntkomma
 
 ### Onderzoek naar performance met Lighthouse
 
-Tijdens het ontwikkelen van het Artists CMS ben ik gaan nadenken over de prestaties van de website. Mijn feature maakt gebruik van afbeeldingen die door gebruikers worden geüpload. Omdat afbeeldingen vaak één van de grootste bestanden op een website zijn, wilde ik onderzoeken welke invloed dit heeft op de snelheid van de website.
+Tijdens het ontwikkelen van het Artists CMS ben ik gaan nadenken over de prestaties van de website. Mijn feature maakt gebruik van afbeeldingen die door de admins worden geüpload. Omdat afbeeldingen vaak één van de grootste bestanden op een website zijn, wilde ik onderzoeken welke invloed dit heeft op de snelheid van de website.
 
 Om dit te onderzoeken heb ik gebruik gemaakt van Lighthouse in Google Chrome Developer Tools.
 
@@ -798,7 +798,7 @@ De artiestenpagina scoorde een 90 op 100, wat een groene score is. Dit betekent 
 <img width="1000" height="auto" alt="Scherm­afbeelding 2026-06-17 om 21 39 18" src="https://github.com/user-attachments/assets/9e7efdf9-f08e-46c9-9c23-58569ea91ea5" />
 
 
-Lighthouse gaf wel twee verbeterpunten aan. Het eerste punt is het kleurcontrast — de achtergrondkleur en tekstkleur hebben niet genoeg verschil, waardoor tekst voor sommige bezoekers moeilijker leesbaar kan zijn. Het tweede punt is dat sommige links geen duidelijke naam hebben, waardoor het voor schermlezers onduidelijk is waar een link naartoe gaat.
+Lighthouse gaf wel twee verbeterpunten aan. Het eerste punt is het kleurcontrast, de achtergrondkleur en tekstkleur hebben niet genoeg verschil, waardoor tekst voor sommige bezoekers moeilijker leesbaar kan zijn. Het tweede punt is dat sommige links geen duidelijke naam hebben, waardoor het voor schermlezers onduidelijk is waar een link naartoe gaat.
 
 Tijdens dit project heb ik geprobeerd voldoende contrast te gebruiken tussen tekst en achtergrond. Ook heb ik gelet op een logische HTML-structuur met duidelijke koppen. De twee verbeterpunten die Lighthouse aangeeft zijn aandachtspunten voor een volgende versie van de website.
 
